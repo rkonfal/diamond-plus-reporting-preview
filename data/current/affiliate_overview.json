@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-10-12T08:00:06.496617+02:00",
+  "generatedAt": "2026-12-12T16:18:07.223093+01:00",
   "source": {
     "status": "live_api",
     "message": "Affiliate přehled se skládá přímo z živých API endpointů affiliate portálu, bez závislosti na HTML exportech.",
@@ -7,8 +7,8 @@
   },
   "period": {
     "dateFrom": "2026-10-01",
-    "dateTo": "2026-10-12",
-    "label": "2026-10-01 až 2026-10-12"
+    "dateTo": "2026-12-12",
+    "label": "2026-10-01 až 2026-12-12"
   },
   "reports": {
     "novice": {
@@ -16,34 +16,181 @@
       "url": null,
       "available": true,
       "error": null,
-      "partners": 3,
+      "partners": 30,
       "totals": {
-        "contacts": 0.0,
+        "contacts": 1.0,
         "orderingContacts": 0.0,
         "orders": 0.0,
         "revenueCzkEquiv": 0.0
       },
-      "monthly": [],
+      "monthly": [
+        {
+          "key": "prosinec_2026",
+          "label": "Prosinec 2026",
+          "contacts": 1.0,
+          "orderingContacts": 0.0,
+          "networkCustomers": 0.0,
+          "orderingCustomers": 0.0,
+          "orders": 0.0,
+          "revenueCzkEquiv": 0.0
+        }
+      ],
       "topPartners": [
         {
-          "partnerCode": "pqopo3",
-          "partnerName": "tarabovamilka66@gmail.com",
+          "partnerCode": "ubj6dv",
+          "partnerName": "mtesakova@seznam.cz",
           "contacts": 0.0,
           "orderingContacts": 0.0,
           "orders": 0.0,
           "revenueCzkEquiv": 0.0
         },
         {
-          "partnerCode": "7q6lzy",
-          "partnerName": "Monika Rezková",
+          "partnerCode": "77qpe3",
+          "partnerName": "Lucie Maryšková",
           "contacts": 0.0,
           "orderingContacts": 0.0,
           "orders": 0.0,
           "revenueCzkEquiv": 0.0
         },
         {
-          "partnerCode": "yn8wxm",
-          "partnerName": "Iveta Liptayová",
+          "partnerCode": "nfljek",
+          "partnerName": "irenaprichystalova@seznam.cz",
+          "contacts": 0.0,
+          "orderingContacts": 0.0,
+          "orders": 0.0,
+          "revenueCzkEquiv": 0.0
+        },
+        {
+          "partnerCode": "45e50v",
+          "partnerName": "jskrbkova@seznam.cz",
+          "contacts": 0.0,
+          "orderingContacts": 0.0,
+          "orders": 0.0,
+          "revenueCzkEquiv": 0.0
+        },
+        {
+          "partnerCode": "1dmvp2",
+          "partnerName": "anulka.bacovska@email.cz",
+          "contacts": 0.0,
+          "orderingContacts": 0.0,
+          "orders": 0.0,
+          "revenueCzkEquiv": 0.0
+        },
+        {
+          "partnerCode": "6grpup",
+          "partnerName": "postrihac@seznam.cz",
+          "contacts": 0.0,
+          "orderingContacts": 0.0,
+          "orders": 0.0,
+          "revenueCzkEquiv": 0.0
+        },
+        {
+          "partnerCode": "pr6qy8",
+          "partnerName": "m.postrihacova@icloud.com",
+          "contacts": 0.0,
+          "orderingContacts": 0.0,
+          "orders": 0.0,
+          "revenueCzkEquiv": 0.0
+        },
+        {
+          "partnerCode": "kgz3ao",
+          "partnerName": "evalazorova@seznam.cz",
+          "contacts": 0.0,
+          "orderingContacts": 0.0,
+          "orders": 0.0,
+          "revenueCzkEquiv": 0.0
+        },
+        {
+          "partnerCode": "wfo2eg",
+          "partnerName": "Soňa Adamcová",
+          "contacts": 0.0,
+          "orderingContacts": 0.0,
+          "orders": 0.0,
+          "revenueCzkEquiv": 0.0
+        },
+        {
+          "partnerCode": "xgn01b",
+          "partnerName": "vlckova.martina@centrum.cz",
+          "contacts": 0.0,
+          "orderingContacts": 0.0,
+          "orders": 0.0,
+          "revenueCzkEquiv": 0.0
+        },
+        {
+          "partnerCode": "mykltv",
+          "partnerName": "olcasvo@post.cz",
+          "contacts": 0.0,
+          "orderingContacts": 0.0,
+          "orders": 0.0,
+          "revenueCzkEquiv": 0.0
+        },
+        {
+          "partnerCode": "4t7i2a",
+          "partnerName": "jitka.haslerova@seznam.cz",
+          "contacts": 0.0,
+          "orderingContacts": 0.0,
+          "orders": 0.0,
+          "revenueCzkEquiv": 0.0
+        },
+        {
+          "partnerCode": "95mq9f",
+          "partnerName": "Michaela Šindlerová",
+          "contacts": 0.0,
+          "orderingContacts": 0.0,
+          "orders": 0.0,
+          "revenueCzkEquiv": 0.0
+        },
+        {
+          "partnerCode": "agbmxj",
+          "partnerName": "DAGMAR Najkrová",
+          "contacts": 0.0,
+          "orderingContacts": 0.0,
+          "orders": 0.0,
+          "revenueCzkEquiv": 0.0
+        },
+        {
+          "partnerCode": "rvsj6r",
+          "partnerName": "Zdeňka Šebestová",
+          "contacts": 0.0,
+          "orderingContacts": 0.0,
+          "orders": 0.0,
+          "revenueCzkEquiv": 0.0
+        },
+        {
+          "partnerCode": "yb5tfo",
+          "partnerName": "Kateřina Mrnková",
+          "contacts": 0.0,
+          "orderingContacts": 0.0,
+          "orders": 0.0,
+          "revenueCzkEquiv": 0.0
+        },
+        {
+          "partnerCode": "m982jp",
+          "partnerName": "jn.havlinova@gmail.com",
+          "contacts": 0.0,
+          "orderingContacts": 0.0,
+          "orders": 0.0,
+          "revenueCzkEquiv": 0.0
+        },
+        {
+          "partnerCode": "sqjei0",
+          "partnerName": "dagmar.kopickova@seznam.cz",
+          "contacts": 0.0,
+          "orderingContacts": 0.0,
+          "orders": 0.0,
+          "revenueCzkEquiv": 0.0
+        },
+        {
+          "partnerCode": "dkrgy3",
+          "partnerName": "Lucia Štěpová",
+          "contacts": 1.0,
+          "orderingContacts": 0.0,
+          "orders": 0.0,
+          "revenueCzkEquiv": 0.0
+        },
+        {
+          "partnerCode": "apsee7",
+          "partnerName": "Ivana Moravcová",
           "contacts": 0.0,
           "orderingContacts": 0.0,
           "orders": 0.0,
@@ -58,10 +205,10 @@
       "error": null,
       "partners": 50,
       "totals": {
-        "networkCustomers": 17288.0,
-        "orderingCustomers": 4603.0,
-        "orders": 18390.0,
-        "revenueCzkEquiv": 29753397.0
+        "networkCustomers": 22596.0,
+        "orderingCustomers": 5472.0,
+        "orders": 24067.0,
+        "revenueCzkEquiv": 39661682.0
       },
       "monthly": [
         {
@@ -71,8 +218,8 @@
           "orderingContacts": 0.0,
           "networkCustomers": 0.0,
           "orderingCustomers": 0.0,
-          "orders": 126.0,
-          "revenueCzkEquiv": 192576.0
+          "orders": 119.0,
+          "revenueCzkEquiv": 188169.0
         },
         {
           "key": "rijen_2025",
@@ -91,8 +238,8 @@
           "orderingContacts": 0.0,
           "networkCustomers": 0.0,
           "orderingCustomers": 0.0,
-          "orders": 680.0,
-          "revenueCzkEquiv": 1111652.0
+          "orders": 685.0,
+          "revenueCzkEquiv": 1123551.0
         },
         {
           "key": "prosinec_2025",
@@ -101,8 +248,8 @@
           "orderingContacts": 0.0,
           "networkCustomers": 0.0,
           "orderingCustomers": 0.0,
-          "orders": 440.0,
-          "revenueCzkEquiv": 584168.0
+          "orders": 442.0,
+          "revenueCzkEquiv": 585165.0
         },
         {
           "key": "leden_2026",
@@ -111,8 +258,8 @@
           "orderingContacts": 0.0,
           "networkCustomers": 0.0,
           "orderingCustomers": 0.0,
-          "orders": 1240.0,
-          "revenueCzkEquiv": 2174020.0
+          "orders": 1229.0,
+          "revenueCzkEquiv": 2147956.0
         },
         {
           "key": "unor_2026",
@@ -121,8 +268,8 @@
           "orderingContacts": 0.0,
           "networkCustomers": 0.0,
           "orderingCustomers": 0.0,
-          "orders": 1269.0,
-          "revenueCzkEquiv": 2002353.0
+          "orders": 1267.0,
+          "revenueCzkEquiv": 1991789.0
         },
         {
           "key": "brezen_2026",
@@ -131,8 +278,8 @@
           "orderingContacts": 0.0,
           "networkCustomers": 0.0,
           "orderingCustomers": 0.0,
-          "orders": 1960.0,
-          "revenueCzkEquiv": 3257318.0
+          "orders": 1967.0,
+          "revenueCzkEquiv": 3265321.0
         },
         {
           "key": "duben_2026",
@@ -141,8 +288,8 @@
           "orderingContacts": 0.0,
           "networkCustomers": 0.0,
           "orderingCustomers": 0.0,
-          "orders": 2126.0,
-          "revenueCzkEquiv": 3472645.0
+          "orders": 2131.0,
+          "revenueCzkEquiv": 3476117.0
         },
         {
           "key": "kveten_2026",
@@ -152,7 +299,7 @@
           "networkCustomers": 0.0,
           "orderingCustomers": 0.0,
           "orders": 2093.0,
-          "revenueCzkEquiv": 3478884.0
+          "revenueCzkEquiv": 3475161.0
         },
         {
           "key": "cerven_2026",
@@ -161,8 +308,8 @@
           "orderingContacts": 0.0,
           "networkCustomers": 0.0,
           "orderingCustomers": 0.0,
-          "orders": 1739.0,
-          "revenueCzkEquiv": 2808931.0
+          "orders": 1743.0,
+          "revenueCzkEquiv": 2815994.0
         },
         {
           "key": "cervenec_2026",
@@ -171,8 +318,8 @@
           "orderingContacts": 0.0,
           "networkCustomers": 0.0,
           "orderingCustomers": 0.0,
-          "orders": 1710.0,
-          "revenueCzkEquiv": 2697997.0
+          "orders": 1712.0,
+          "revenueCzkEquiv": 2699358.0
         },
         {
           "key": "srpen_2026",
@@ -181,8 +328,8 @@
           "orderingContacts": 0.0,
           "networkCustomers": 0.0,
           "orderingCustomers": 0.0,
-          "orders": 1572.0,
-          "revenueCzkEquiv": 2511908.0
+          "orders": 1574.0,
+          "revenueCzkEquiv": 2512769.0
         },
         {
           "key": "zari_2026",
@@ -191,8 +338,8 @@
           "orderingContacts": 0.0,
           "networkCustomers": 0.0,
           "orderingCustomers": 0.0,
-          "orders": 2339.0,
-          "revenueCzkEquiv": 3855199.0
+          "orders": 2366.0,
+          "revenueCzkEquiv": 3851321.0
         },
         {
           "key": "rijen_2026",
@@ -201,8 +348,28 @@
           "orderingContacts": 0.0,
           "networkCustomers": 0.0,
           "orderingCustomers": 0.0,
-          "orders": 741.0,
-          "revenueCzkEquiv": 1082054.0
+          "orders": 2161.0,
+          "revenueCzkEquiv": 3392086.0
+        },
+        {
+          "key": "listopad_2026",
+          "label": "Listopad 2026",
+          "contacts": 0.0,
+          "orderingContacts": 0.0,
+          "networkCustomers": 0.0,
+          "orderingCustomers": 0.0,
+          "orders": 3397.0,
+          "revenueCzkEquiv": 6380823.0
+        },
+        {
+          "key": "prosinec_2026",
+          "label": "Prosinec 2026",
+          "contacts": 0.0,
+          "orderingContacts": 0.0,
+          "networkCustomers": 0.0,
+          "orderingCustomers": 0.0,
+          "orders": 826.0,
+          "revenueCzkEquiv": 1232410.0
         }
       ],
       "topPartners": [
@@ -210,203 +377,203 @@
           "partnerCode": "ESHOP",
           "partnerName": "E-shop (interní)",
           "partnerTiandeId": null,
-          "networkCustomers": 4569.0,
-          "orderingCustomers": 1277.0,
-          "orders": 4751.0,
-          "revenueCzkEquiv": 7782376.0
+          "networkCustomers": 6326.0,
+          "orderingCustomers": 1461.0,
+          "orders": 6533.0,
+          "revenueCzkEquiv": 11012317.0
         },
         {
           "partnerCode": "g73ps2",
           "partnerName": "Jiřina Radová",
           "partnerTiandeId": null,
-          "networkCustomers": 959.0,
-          "orderingCustomers": 300.0,
-          "orders": 1035.0,
-          "revenueCzkEquiv": 1904197.0
-        },
-        {
-          "partnerCode": "ffhdir",
-          "partnerName": "Michaela Krásová",
-          "partnerTiandeId": null,
-          "networkCustomers": 807.0,
-          "orderingCustomers": 169.0,
-          "orders": 871.0,
-          "revenueCzkEquiv": 1572974.0
-        },
-        {
-          "partnerCode": "5uzst8",
-          "partnerName": "Iveta Houšťová",
-          "partnerTiandeId": null,
-          "networkCustomers": 960.0,
-          "orderingCustomers": 232.0,
-          "orders": 983.0,
-          "revenueCzkEquiv": 1442291.0
+          "networkCustomers": 1420.0,
+          "orderingCustomers": 375.0,
+          "orders": 1510.0,
+          "revenueCzkEquiv": 2756471.0
         },
         {
           "partnerCode": "ihcwc1",
           "partnerName": "Natalie Szmeková",
           "partnerTiandeId": null,
-          "networkCustomers": 764.0,
-          "orderingCustomers": 195.0,
-          "orders": 829.0,
-          "revenueCzkEquiv": 1407359.0
+          "networkCustomers": 1032.0,
+          "orderingCustomers": 272.0,
+          "orders": 1113.0,
+          "revenueCzkEquiv": 1929754.0
+        },
+        {
+          "partnerCode": "ffhdir",
+          "partnerName": "Michaela Krásová",
+          "partnerTiandeId": null,
+          "networkCustomers": 965.0,
+          "orderingCustomers": 182.0,
+          "orders": 1117.0,
+          "revenueCzkEquiv": 1898486.0
+        },
+        {
+          "partnerCode": "5uzst8",
+          "partnerName": "Iveta Houšťová",
+          "partnerTiandeId": null,
+          "networkCustomers": 1110.0,
+          "orderingCustomers": 235.0,
+          "orders": 1137.0,
+          "revenueCzkEquiv": 1688381.0
         },
         {
           "partnerCode": "b0to1x",
           "partnerName": "Renata",
           "partnerTiandeId": null,
-          "networkCustomers": 718.0,
+          "networkCustomers": 828.0,
           "orderingCustomers": 93.0,
-          "orders": 736.0,
-          "revenueCzkEquiv": 1307665.0
+          "orders": 846.0,
+          "revenueCzkEquiv": 1528946.0
         },
         {
           "partnerCode": "r88ri8",
           "partnerName": "Andrea Svitáková",
           "partnerTiandeId": null,
-          "networkCustomers": 416.0,
-          "orderingCustomers": 105.0,
-          "orders": 441.0,
-          "revenueCzkEquiv": 807501.0
-        },
-        {
-          "partnerCode": "mjd0x9",
-          "partnerName": "Jana Bařinková",
-          "partnerTiandeId": null,
-          "networkCustomers": 444.0,
-          "orderingCustomers": 110.0,
-          "orders": 455.0,
-          "revenueCzkEquiv": 741772.0
+          "networkCustomers": 549.0,
+          "orderingCustomers": 121.0,
+          "orders": 575.0,
+          "revenueCzkEquiv": 1080369.0
         },
         {
           "partnerCode": "oj1slw",
           "partnerName": "Eva Štěpová",
           "partnerTiandeId": null,
-          "networkCustomers": 350.0,
-          "orderingCustomers": 76.0,
-          "orders": 357.0,
-          "revenueCzkEquiv": 704504.0
+          "networkCustomers": 456.0,
+          "orderingCustomers": 82.0,
+          "orders": 467.0,
+          "revenueCzkEquiv": 954328.0
         },
         {
           "partnerCode": "3xkqnt",
           "partnerName": "Věra Hauerová",
           "partnerTiandeId": null,
-          "networkCustomers": 355.0,
-          "orderingCustomers": 79.0,
-          "orders": 370.0,
-          "revenueCzkEquiv": 650587.0
+          "networkCustomers": 493.0,
+          "orderingCustomers": 122.0,
+          "orders": 519.0,
+          "revenueCzkEquiv": 949607.0
         },
         {
           "partnerCode": "y9qnc3",
           "partnerName": "Hanka Netoličková",
           "partnerTiandeId": null,
-          "networkCustomers": 412.0,
-          "orderingCustomers": 111.0,
-          "orders": 437.0,
-          "revenueCzkEquiv": 644209.0
+          "networkCustomers": 539.0,
+          "orderingCustomers": 122.0,
+          "orders": 570.0,
+          "revenueCzkEquiv": 891510.0
+        },
+        {
+          "partnerCode": "mjd0x9",
+          "partnerName": "Jana Bařinková",
+          "partnerTiandeId": null,
+          "networkCustomers": 505.0,
+          "orderingCustomers": 120.0,
+          "orders": 519.0,
+          "revenueCzkEquiv": 845722.0
         },
         {
           "partnerCode": "098luz",
           "partnerName": "Věra Václavíková",
           "partnerTiandeId": null,
-          "networkCustomers": 384.0,
-          "orderingCustomers": 89.0,
-          "orders": 403.0,
-          "revenueCzkEquiv": 592523.0
+          "networkCustomers": 465.0,
+          "orderingCustomers": 104.0,
+          "orders": 489.0,
+          "revenueCzkEquiv": 747888.0
         },
         {
           "partnerCode": "t37qey",
           "partnerName": "Pavlína Macháčková",
           "partnerTiandeId": null,
-          "networkCustomers": 351.0,
-          "orderingCustomers": 109.0,
-          "orders": 378.0,
-          "revenueCzkEquiv": 581843.0
-        },
-        {
-          "partnerCode": "4jl9i8",
-          "partnerName": "Pavla Kavinová",
-          "partnerTiandeId": null,
-          "networkCustomers": 342.0,
-          "orderingCustomers": 82.0,
-          "orders": 359.0,
-          "revenueCzkEquiv": 563662.0
+          "networkCustomers": 450.0,
+          "orderingCustomers": 113.0,
+          "orders": 479.0,
+          "revenueCzkEquiv": 743238.0
         },
         {
           "partnerCode": "kliz70",
           "partnerName": "Alena Mikulášková",
           "partnerTiandeId": null,
-          "networkCustomers": 349.0,
-          "orderingCustomers": 76.0,
-          "orders": 369.0,
-          "revenueCzkEquiv": 561209.0
+          "networkCustomers": 443.0,
+          "orderingCustomers": 80.0,
+          "orders": 466.0,
+          "revenueCzkEquiv": 735062.0
         },
         {
-          "partnerCode": "db8csr",
-          "partnerName": "Michaela Holinská",
+          "partnerCode": "4jl9i8",
+          "partnerName": "Pavla Kavinová",
           "partnerTiandeId": null,
-          "networkCustomers": 297.0,
-          "orderingCustomers": 84.0,
-          "orders": 323.0,
-          "revenueCzkEquiv": 507336.0
+          "networkCustomers": 418.0,
+          "orderingCustomers": 87.0,
+          "orders": 436.0,
+          "revenueCzkEquiv": 725929.0
         },
         {
           "partnerCode": "xd9b8y",
           "partnerName": "Hana Lafatová",
           "partnerTiandeId": null,
-          "networkCustomers": 273.0,
-          "orderingCustomers": 75.0,
-          "orders": 285.0,
-          "revenueCzkEquiv": 504749.0
+          "networkCustomers": 353.0,
+          "orderingCustomers": 94.0,
+          "orders": 370.0,
+          "revenueCzkEquiv": 650794.0
         },
         {
           "partnerCode": "yoj4id",
           "partnerName": "Ivana Rajsiglová",
           "partnerTiandeId": null,
-          "networkCustomers": 285.0,
-          "orderingCustomers": 66.0,
-          "orders": 292.0,
-          "revenueCzkEquiv": 491500.0
+          "networkCustomers": 361.0,
+          "orderingCustomers": 75.0,
+          "orders": 371.0,
+          "revenueCzkEquiv": 635976.0
+        },
+        {
+          "partnerCode": "db8csr",
+          "partnerName": "Michaela Holinská",
+          "partnerTiandeId": null,
+          "networkCustomers": 361.0,
+          "orderingCustomers": 87.0,
+          "orders": 390.0,
+          "revenueCzkEquiv": 634327.0
         },
         {
           "partnerCode": "7kevst",
           "partnerName": "Marie Krupková",
           "partnerTiandeId": null,
-          "networkCustomers": 274.0,
-          "orderingCustomers": 67.0,
-          "orders": 290.0,
-          "revenueCzkEquiv": 485965.0
+          "networkCustomers": 348.0,
+          "orderingCustomers": 77.0,
+          "orders": 367.0,
+          "revenueCzkEquiv": 620961.0
         },
         {
-          "partnerCode": "zfh4az",
-          "partnerName": "Petra Darebniková",
+          "partnerCode": "v4c4j4",
+          "partnerName": "Monika Nevečeřalová",
           "partnerTiandeId": null,
-          "networkCustomers": 247.0,
-          "orderingCustomers": 47.0,
-          "orders": 255.0,
-          "revenueCzkEquiv": 466028.0
+          "networkCustomers": 345.0,
+          "orderingCustomers": 102.0,
+          "orders": 401.0,
+          "revenueCzkEquiv": 602541.0
         }
       ]
     }
   },
   "summary": {
     "noviceRevenueCzkEquiv": 0.0,
-    "networkRevenueCzkEquiv": 29753397.0,
-    "novicePartners": 3,
+    "networkRevenueCzkEquiv": 39661682.0,
+    "novicePartners": 30,
     "networkPartners": 50,
     "noviceOrders": 0.0,
-    "networkOrders": 18390.0,
+    "networkOrders": 24067.0,
     "noviceOrderingContacts": 0.0,
-    "networkOrderingCustomers": 4603.0,
+    "networkOrderingCustomers": 5472.0,
     "topNovicePartner": {
-      "partnerCode": "pqopo3",
-      "partnerName": "tarabovamilka66@gmail.com",
+      "partnerCode": "ubj6dv",
+      "partnerName": "mtesakova@seznam.cz",
       "revenueCzkEquiv": 0.0
     },
     "topNetworkPartner": {
       "partnerCode": "ESHOP",
       "partnerName": "E-shop (interní)",
-      "revenueCzkEquiv": 7782376.0
+      "revenueCzkEquiv": 11012317.0
     }
   }
 }

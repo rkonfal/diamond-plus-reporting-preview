@@ -482,6 +482,15 @@
 
     (async () => {
       const summary = await DP.loadJson('../data/current/ceo_inventory_expiry_summary.json');
+      const age = Date.now() - Date.parse(summary.sourceGeneratedAt.crosscheck);
+      if (!summary.crosscheckFresh || !(age >= 0 && age <= 7 * 86400000)) {
+        document.querySelectorAll('main > section').forEach(section => { section.hidden = true; section.style.display = 'none'; });
+        DP.renderStatusStrip('ceo-status-strip', [{label:'Porovnání WPJ ↔ 4PX', value:'Stav neověřen – zopakovat kontrolu', tone:'warn'}]);
+        const urgent = summary.expiry.windows.within30d;
+        document.getElementById('ceo-hero').innerHTML = ['CZ','SK'].map(market => `<div class="ux-hero-metric"><div class="label">${market} · expirace do 30 dní</div><div class="value">${fmt(urgent[market].stock)} ks</div><div class="sub">Stav expirací: ${shortTs(summary.sourceGeneratedAt.expiry)}</div></div>`).join('');
+        document.getElementById('ceo-date-note').textContent = `Poslední porovnání: ${shortTs(summary.sourceGeneratedAt.crosscheck)}. Platnost: 7 dní. Aktuální sklad a expirace najdeš v detailech výše.`;
+        return;
+      }
       const crosscheck = summary.inventory.crosscheck;
       const windows = summary.expiry.windows;
       const mismatchTop = summary.inventory.mismatch.topVisible;
