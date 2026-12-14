@@ -27,7 +27,7 @@
       </div>
       <section class="ux-hero-metrics" id="inventory-hero"></section>
       <div class="status-strip" id="inventory-status-strip"></div>
-      <div class="ux-date-note"><strong>Období:</strong> sklad a nesoulady jsou aktuální stav po refreshi, prodeje včerejší kontext, pohyby proti minulému snapshotu.</div>
+      <div class="ux-date-note"><strong>Období:</strong> sklad a nesoulady jsou aktuální stav po refreshi, prodeje včerejší kontext, pohyby proti minulému snapshotu. Skladové kusy jsou stav k prodeji po odečtení rezervací.</div>
     </header>
 
     <section class="layer-shell" id="inventory-step-1" data-section-nav-label="Krok 1: co řešit dnes" data-section-nav-order="1">
@@ -208,7 +208,7 @@
               <th><button type="button" class="table-sort" data-sort-table="priority-shortlist" data-sort-key="product">Priorita / produkt <span class="table-sort-arrow">↕</span></button></th>
               <th class="num"><button type="button" class="table-sort" data-sort-table="priority-shortlist" data-sort-key="score">Score <span class="table-sort-arrow">↕</span></button></th>
               <th class="num"><button type="button" class="table-sort" data-sort-table="priority-shortlist" data-sort-key="wpj4pxStock">WPJ 4PX <span class="table-sort-arrow">↕</span></button></th>
-              <th class="num"><button type="button" class="table-sort" data-sort-table="priority-shortlist" data-sort-key="fourpxAvailable">4PX available <span class="table-sort-arrow">↕</span></button></th>
+              <th class="num"><button type="button" class="table-sort" data-sort-table="priority-shortlist" data-sort-key="fourpxAvailable">4PX k prodeji <span class="table-sort-arrow">↕</span></button></th>
               <th>Důvod / doporučení</th>
             </tr>
           </thead>
@@ -343,7 +343,7 @@
           <tr>
             <th><button type="button" class="table-sort" data-sort-table="mismatch" data-sort-key="product">Kód / produkt <span class="table-sort-arrow">↕</span></button></th>
             <th class="num"><button type="button" class="table-sort" data-sort-table="mismatch" data-sort-key="wpj4pxStoreTotal">WPJ 4PX sklady <span class="table-sort-arrow">↕</span></button></th>
-            <th class="num"><button type="button" class="table-sort" data-sort-table="mismatch" data-sort-key="fourpxAvailable">4PX available <span class="table-sort-arrow">↕</span></button></th>
+            <th class="num"><button type="button" class="table-sort" data-sort-table="mismatch" data-sort-key="fourpxAvailable">4PX k prodeji <span class="table-sort-arrow">↕</span></button></th>
             <th class="num"><button type="button" class="table-sort" data-sort-table="mismatch" data-sort-key="stockDelta">Delta <span class="table-sort-arrow">↕</span></button></th>
             <th>Flagy</th>
           </tr>

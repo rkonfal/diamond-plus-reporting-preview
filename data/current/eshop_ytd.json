@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-10-12T08:00:06.496617+02:00",
-  "currentCutoff": "2026-10-12T08:00:06.496617+02:00",
-  "previousCutoff": "2025-10-12T08:00:06.496617+02:00",
+  "generatedAt": "2026-12-14T09:01:25.360539+01:00",
+  "currentCutoff": "2026-12-14T09:01:25.360539+01:00",
+  "previousCutoff": "2025-12-14T09:01:25.360539+01:00",
   "years": {
     "previous": 2025,
     "current": 2026
@@ -138,36 +138,66 @@
       },
       "current": {
         "year": 2026,
-        "count": 10120,
-        "revenueWithVat": 17451126.77
+        "count": 10110,
+        "revenueWithVat": 17432424.24
       }
     },
     {
       "month": 10,
       "label": "Říjen",
-      "partial": true,
+      "partial": false,
       "previous": {
         "year": 2025,
-        "count": 4526,
-        "revenueWithVat": 7285116.4
+        "count": 11102,
+        "revenueWithVat": 18522738.64
       },
       "current": {
         "year": 2026,
-        "count": 3416,
-        "revenueWithVat": 5380755.54
+        "count": 9010,
+        "revenueWithVat": 14907245.79
+      }
+    },
+    {
+      "month": 11,
+      "label": "Listopad",
+      "partial": false,
+      "previous": {
+        "year": 2025,
+        "count": 16233,
+        "revenueWithVat": 30254706.84
+      },
+      "current": {
+        "year": 2026,
+        "count": 14487,
+        "revenueWithVat": 27843358.51
+      }
+    },
+    {
+      "month": 12,
+      "label": "Prosinec",
+      "partial": true,
+      "previous": {
+        "year": 2025,
+        "count": 4821,
+        "revenueWithVat": 7612646.54
+      },
+      "current": {
+        "year": 2026,
+        "count": 3795,
+        "revenueWithVat": 6244365.56
       }
     }
   ],
   "totals": {
     "previous": {
-      "count": 112940,
-      "revenueWithVat": 175662827.61,
-      "averageOrderValue": 1555.36
+      "count": 140570,
+      "revenueWithVat": 224767803.23,
+      "averageOrderValue": 1598.97
     },
     "current": {
-      "count": 93951,
-      "revenueWithVat": 156270908.29,
-      "averageOrderValue": 1663.32
+      "count": 117817,
+      "revenueWithVat": 199866420.08,
+      "averageOrderValue": 1696.41
     }
   }
 }

@@ -88,7 +88,7 @@
         <div>
           <div class="layer-label">Krok 2</div>
           <h2 class="layer-title">Pracovní pohled na expirace podle trhu</h2>
-          <p class="layer-subtitle">Kompletní operativní seznamy pro CZ a SK, aby bylo hned jasné kde je datumový tlak a kde jen zásobový tlak.</p>
+          <p class="layer-subtitle">Odhad neprodaných kusů vychází z posledních 30 dní pro stejný kód a trh. Přednost má nejbližší expirace; šarže se stejným datem jsou sloučené. Kč = odhad kusů × průměrná nákupní cena ABRA.</p>
         </div>
       </div>
       <section class="grid two-col">
@@ -530,6 +530,17 @@
       });
       const sortedExpiringRows = [...expiringRows]
         .sort((a, b) => (a.daysToExpiry ?? 999999) - (b.daysToExpiry ?? 999999) || (b.datedStock || 0) - (a.datedStock || 0) || String(a.sku || '').localeCompare(String(b.sku || '')));
+      const consumed = new Map();
+      for (const row of sortedExpiringRows) {
+        const key = `${row.account}:${row.sku}`;
+        const match = marketAnalyticsMaps[row.account]?.[row.sku];
+        if (match?.units30d == null || match.units30d < 0) { row.lossLabel = 'Bez prodejních dat'; continue; }
+        const capacity = Math.floor(Math.max(0, row.daysToExpiry) * match.units30d / 30);
+        const sold = Math.min(row.datedStock, Math.max(0, capacity - (consumed.get(key) || 0)));
+        consumed.set(key, (consumed.get(key) || 0) + sold);
+        const left = row.datedStock - sold;
+        row.lossLabel = `${fmtUnits(left)} · ${match.unitCostAbraAvg > 0 ? fmt(left * match.unitCostAbraAvg) + ' Kč' : 'cena neznámá'}`;
+      }
       const halfYearRows = sortedExpiringRows.filter(isWithinHalfYear);
       const listedExpiringRows = halfYearRows;
       const listedExpiringRowsCz = halfYearRows.filter(row => row.account === 'CZ');
@@ -716,7 +727,7 @@
             <td data-label="SKU / produkt">${row.sku} · ${row.title}</td>
             <td class="num" data-label="Expirace">${fmtShortDate(row.dateExpiry)}</td>
             <td class="num" data-label="Dní do expirace">${fmtDays(row.daysToExpiry)}</td>
-            <td class="num" data-label="Expirační sklad">${fmtUnits(row.datedStock)}</td>
+            <td class="num" data-label="Expirační sklad">${fmtUnits(row.datedStock)}<br><small>Odhad neprodaných: ${row.lossLabel}</small></td>
             <td class="num" data-label="Batchů">${fmt(row.batchCount || 0)}</td>
             <td class="num" data-label="Prodej 30d">${sales30d}</td>
             <td class="num" data-label="Pokrytí">${cover}</td>
