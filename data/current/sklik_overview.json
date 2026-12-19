@@ -29,6 +29,10 @@
       "status": "complete"
     },
     {
+      "date": "20261218T00:00:00+0000",
+      "status": "preparing"
+    },
+    {
       "date": "20261208T00:00:00+0000",
       "status": "complete"
     },
@@ -41,7 +45,15 @@
       "status": "complete"
     },
     {
+      "date": "20261214T00:00:00+0000",
+      "status": "complete"
+    },
+    {
       "date": "20261204T00:00:00+0000",
+      "status": "complete"
+    },
+    {
+      "date": "20261215T00:00:00+0000",
       "status": "complete"
     },
     {
@@ -49,7 +61,15 @@
       "status": "complete"
     },
     {
+      "date": "20261216T00:00:00+0000",
+      "status": "complete"
+    },
+    {
       "date": "20261206T00:00:00+0000",
+      "status": "complete"
+    },
+    {
+      "date": "20261217T00:00:00+0000",
       "status": "complete"
     },
     {
@@ -74,23 +94,23 @@
     },
     {
       "date": "20261213T00:00:00+0000",
-      "status": "preparing"
+      "status": "complete"
     }
   ],
   "currentMonth": {
     "dateFrom": "2026-12-01",
-    "dateTo": "2026-12-13",
+    "dateTo": "2026-12-18",
     "total": {
       "date": "20261201T00:00:00+0000",
-      "impressions": 35772,
-      "clicks": 1127,
-      "ctr": 3.15,
-      "cpcCzk": 1.96,
-      "priceCzk": 2210.4,
-      "conversions": 484.0,
-      "conversionValueCzk": 610294.0,
-      "transactions": 472,
-      "avgPosition": 1.48
+      "impressions": 49643,
+      "clicks": 1611,
+      "ctr": 3.25,
+      "cpcCzk": 1.97,
+      "priceCzk": 3180.66,
+      "conversions": 702.0,
+      "conversionValueCzk": 833571.0,
+      "transactions": 683,
+      "avgPosition": 1.46
     },
     "daily": [
       {
@@ -239,15 +259,75 @@
       },
       {
         "date": "20261213T00:00:00+0000",
-        "impressions": 2236,
-        "clicks": 74,
-        "ctr": 3.31,
-        "cpcCzk": 2.43,
-        "priceCzk": 179.57,
-        "conversions": 42.0,
-        "conversionValueCzk": 57790.0,
+        "impressions": 2354,
+        "clicks": 77,
+        "ctr": 3.27,
+        "cpcCzk": 2.4,
+        "priceCzk": 184.67,
+        "conversions": 50.0,
+        "conversionValueCzk": 67678.0,
+        "transactions": 48,
+        "avgPosition": 1.52
+      },
+      {
+        "date": "20261214T00:00:00+0000",
+        "impressions": 3246,
+        "clicks": 116,
+        "ctr": 3.57,
+        "cpcCzk": 2.07,
+        "priceCzk": 239.55,
+        "conversions": 43.0,
+        "conversionValueCzk": 43975.0,
         "transactions": 42,
-        "avgPosition": 1.47
+        "avgPosition": 1.45
+      },
+      {
+        "date": "20261215T00:00:00+0000",
+        "impressions": 3096,
+        "clicks": 110,
+        "ctr": 3.55,
+        "cpcCzk": 2.02,
+        "priceCzk": 221.94,
+        "conversions": 60.0,
+        "conversionValueCzk": 56208.0,
+        "transactions": 58,
+        "avgPosition": 1.38
+      },
+      {
+        "date": "20261216T00:00:00+0000",
+        "impressions": 2595,
+        "clicks": 95,
+        "ctr": 3.66,
+        "cpcCzk": 1.7,
+        "priceCzk": 161.06,
+        "conversions": 45.0,
+        "conversionValueCzk": 49578.0,
+        "transactions": 44,
+        "avgPosition": 1.45
+      },
+      {
+        "date": "20261217T00:00:00+0000",
+        "impressions": 2799,
+        "clicks": 100,
+        "ctr": 3.57,
+        "cpcCzk": 2.09,
+        "priceCzk": 209.45,
+        "conversions": 40.0,
+        "conversionValueCzk": 42106.0,
+        "transactions": 39,
+        "avgPosition": 1.29
+      },
+      {
+        "date": "20261218T00:00:00+0000",
+        "impressions": 2017,
+        "clicks": 60,
+        "ctr": 2.97,
+        "cpcCzk": 2.22,
+        "priceCzk": 133.16,
+        "conversions": 22.0,
+        "conversionValueCzk": 21522.0,
+        "transactions": 22,
+        "avgPosition": 1.37
       }
     ]
   },
@@ -258,13 +338,13 @@
       "status": "active",
       "type": "fulltext",
       "date": "20261201",
-      "impressions": 1366,
-      "clicks": 821,
+      "impressions": 2098,
+      "clicks": 1222,
       "ctr": 0.0,
       "cpcCzk": 0.0,
-      "priceCzk": 976.09,
-      "conversions": 393.0,
-      "conversionValueCzk": 5015.16,
+      "priceCzk": 1561.0,
+      "conversions": 602.0,
+      "conversionValueCzk": 7303.71,
       "transactions": 0,
       "avgPosition": 0.0
     },
@@ -274,13 +354,13 @@
       "status": "active",
       "type": "zbozi",
       "date": "20261201",
-      "impressions": 2137,
-      "clicks": 48,
+      "impressions": 2826,
+      "clicks": 65,
       "ctr": 0.0,
       "cpcCzk": 0.0,
-      "priceCzk": 208.37,
-      "conversions": 3.0,
-      "conversionValueCzk": 61.34,
+      "priceCzk": 282.08,
+      "conversions": 4.0,
+      "conversionValueCzk": 68.84,
       "transactions": 0,
       "avgPosition": 0.0
     },
@@ -290,13 +370,13 @@
       "status": "active",
       "type": "fulltext",
       "date": "20261201",
-      "impressions": 60,
-      "clicks": 7,
+      "impressions": 118,
+      "clicks": 15,
       "ctr": 0.0,
       "cpcCzk": 0.0,
-      "priceCzk": 8.29,
-      "conversions": 4.0,
-      "conversionValueCzk": 30.14,
+      "priceCzk": 18.94,
+      "conversions": 10.0,
+      "conversionValueCzk": 122.3,
       "transactions": 0,
       "avgPosition": 0.0
     },
@@ -306,11 +386,11 @@
       "status": "active",
       "type": "fulltext",
       "date": "20261201",
-      "impressions": 179,
-      "clicks": 16,
+      "impressions": 229,
+      "clicks": 19,
       "ctr": 0.0,
       "cpcCzk": 0.0,
-      "priceCzk": 47.3,
+      "priceCzk": 58.03,
       "conversions": 0.0,
       "conversionValueCzk": 0.0,
       "transactions": 0,
@@ -322,13 +402,13 @@
       "status": "active",
       "type": "product",
       "date": "20261201",
-      "impressions": 29794,
-      "clicks": 161,
+      "impressions": 42355,
+      "clicks": 230,
       "ctr": 0.0,
       "cpcCzk": 0.0,
-      "priceCzk": 790.78,
-      "conversions": 42.0,
-      "conversionValueCzk": 418.4,
+      "priceCzk": 1127.45,
+      "conversions": 64.0,
+      "conversionValueCzk": 625.64,
       "transactions": 0,
       "avgPosition": 0.0
     }

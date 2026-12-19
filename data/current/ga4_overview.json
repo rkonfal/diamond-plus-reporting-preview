@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14",
+  "generatedAt": "2026-12-19",
   "source": {
     "status": "live_api",
     "message": "GA4 data tečou přes Google Analytics Data API jako sloučený bundle přes více properties."
@@ -13,68 +13,68 @@
     "mode": "combined"
   },
   "yesterday": {
-    "label": "2026-12-13",
-    "dateFrom": "2026-12-13",
-    "dateTo": "2026-12-13",
-    "activeUsers": 5209,
-    "sessions": 11406,
-    "engagedSessions": 7288,
-    "screenPageViews": 28714,
-    "ecommercePurchases": 295.0,
-    "purchaseRevenue": 354002.91,
-    "averageSessionDuration": 124.23,
-    "bounceRatePct": 0.36,
-    "engagementRatePct": 63.9,
-    "purchaseRatePct": 2.59,
-    "revenuePerSession": 31.04
+    "label": "2026-12-18",
+    "dateFrom": "2026-12-18",
+    "dateTo": "2026-12-18",
+    "activeUsers": 4243,
+    "sessions": 9014,
+    "engagedSessions": 5495,
+    "screenPageViews": 19816,
+    "ecommercePurchases": 226.0,
+    "purchaseRevenue": 244736.64,
+    "averageSessionDuration": 116.01,
+    "bounceRatePct": 0.39,
+    "engagementRatePct": 60.96,
+    "purchaseRatePct": 2.51,
+    "revenuePerSession": 27.15
   },
   "last7days": {
     "label": "last7days",
-    "dateFrom": "2026-12-07",
-    "dateTo": "2026-12-13",
-    "activeUsers": 14435,
-    "sessions": 45329,
-    "engagedSessions": 33198,
-    "screenPageViews": 207433,
-    "ecommercePurchases": 2149.0,
-    "purchaseRevenue": 2637629.41,
-    "averageSessionDuration": 226.87,
-    "bounceRatePct": 0.27,
-    "engagementRatePct": 73.24,
-    "purchaseRatePct": 4.74,
-    "revenuePerSession": 58.19
+    "dateFrom": "2026-12-12",
+    "dateTo": "2026-12-18",
+    "activeUsers": 13895,
+    "sessions": 44658,
+    "engagedSessions": 31933,
+    "screenPageViews": 207115,
+    "ecommercePurchases": 2395.0,
+    "purchaseRevenue": 2714754.17,
+    "averageSessionDuration": 230.02,
+    "bounceRatePct": 0.29,
+    "engagementRatePct": 71.51,
+    "purchaseRatePct": 5.36,
+    "revenuePerSession": 60.79
   },
   "last30days": {
     "label": "last30days",
-    "dateFrom": "2026-11-14",
-    "dateTo": "2026-12-13",
-    "activeUsers": 50447,
-    "sessions": 185891,
-    "engagedSessions": 133985,
-    "screenPageViews": 1117806,
-    "ecommercePurchases": 13549.0,
-    "purchaseRevenue": 19532375.54,
-    "averageSessionDuration": 322.45,
+    "dateFrom": "2026-11-19",
+    "dateTo": "2026-12-18",
+    "activeUsers": 47371,
+    "sessions": 182363,
+    "engagedSessions": 131230,
+    "screenPageViews": 1029477,
+    "ecommercePurchases": 12811.0,
+    "purchaseRevenue": 17415109.71,
+    "averageSessionDuration": 298.31,
     "bounceRatePct": 0.28,
-    "engagementRatePct": 72.08,
-    "purchaseRatePct": 7.29,
-    "revenuePerSession": 105.07
+    "engagementRatePct": 71.96,
+    "purchaseRatePct": 7.02,
+    "revenuePerSession": 95.5
   },
   "currentMonth": {
     "label": "12/2026",
     "dateFrom": "2026-12-01",
-    "dateTo": "2026-12-13",
-    "activeUsers": 21586,
-    "sessions": 80642,
-    "engagedSessions": 59736,
-    "screenPageViews": 374895,
-    "ecommercePurchases": 3551.0,
-    "purchaseRevenue": 4329676.92,
-    "averageSessionDuration": 233.61,
+    "dateTo": "2026-12-18",
+    "activeUsers": 26841,
+    "sessions": 109738,
+    "engagedSessions": 81411,
+    "screenPageViews": 532372,
+    "ecommercePurchases": 5493.0,
+    "purchaseRevenue": 6491542.76,
+    "averageSessionDuration": 244.23,
     "bounceRatePct": 0.26,
-    "engagementRatePct": 74.08,
-    "purchaseRatePct": 4.4,
-    "revenuePerSession": 53.69
+    "engagementRatePct": 74.19,
+    "purchaseRatePct": 5.01,
+    "revenuePerSession": 59.15
   },
   "previousMonth": {
     "label": "11/2026",
@@ -94,935 +94,985 @@
   },
   "channelPerformance7d": [
     {
-      "sessions": 9837.0,
-      "activeUsers": 3572.0,
-      "engagedSessions": 7328.0,
-      "ecommercePurchases": 685.0,
-      "purchaseRevenue": 853154.03,
+      "sessions": 8870.0,
+      "activeUsers": 3340.0,
+      "engagedSessions": 6733.0,
+      "ecommercePurchases": 726.0,
+      "purchaseRevenue": 795034.69,
       "channel": "Paid Search",
-      "purchaseRatePct": 6.96,
-      "revenuePerSession": 86.73
+      "purchaseRatePct": 8.18,
+      "revenuePerSession": 89.63
     },
     {
-      "sessions": 8586.0,
-      "activeUsers": 3619.0,
-      "engagedSessions": 6611.0,
-      "ecommercePurchases": 339.0,
-      "purchaseRevenue": 419912.21,
-      "channel": "Organic Search",
-      "purchaseRatePct": 3.95,
-      "revenuePerSession": 48.91
-    },
-    {
-      "sessions": 9348.0,
-      "activeUsers": 2513.0,
-      "engagedSessions": 6115.0,
-      "ecommercePurchases": 293.0,
-      "purchaseRevenue": 372410.62,
+      "sessions": 9683.0,
+      "activeUsers": 2638.0,
+      "engagedSessions": 6425.0,
+      "ecommercePurchases": 368.0,
+      "purchaseRevenue": 456193.93,
       "channel": "Unassigned",
-      "purchaseRatePct": 3.13,
-      "revenuePerSession": 39.84
+      "purchaseRatePct": 3.8,
+      "revenuePerSession": 47.11
     },
     {
-      "sessions": 5751.0,
-      "activeUsers": 3257.0,
-      "engagedSessions": 3951.0,
+      "sessions": 7924.0,
+      "activeUsers": 3359.0,
+      "engagedSessions": 6155.0,
+      "ecommercePurchases": 389.0,
+      "purchaseRevenue": 442725.68,
+      "channel": "Organic Search",
+      "purchaseRatePct": 4.91,
+      "revenuePerSession": 55.87
+    },
+    {
+      "sessions": 5147.0,
+      "activeUsers": 2839.0,
+      "engagedSessions": 3590.0,
       "ecommercePurchases": 279.0,
-      "purchaseRevenue": 352926.93,
+      "purchaseRevenue": 332764.02,
       "channel": "Direct",
-      "purchaseRatePct": 4.85,
-      "revenuePerSession": 61.37
+      "purchaseRatePct": 5.42,
+      "revenuePerSession": 64.65
     },
     {
-      "sessions": 2851.0,
-      "activeUsers": 1050.0,
-      "engagedSessions": 1946.0,
-      "ecommercePurchases": 174.0,
-      "purchaseRevenue": 220815.29,
-      "channel": "SMS",
-      "purchaseRatePct": 6.1,
-      "revenuePerSession": 77.45
-    },
-    {
-      "sessions": 3841.0,
-      "activeUsers": 1739.0,
-      "engagedSessions": 2910.0,
-      "ecommercePurchases": 145.0,
-      "purchaseRevenue": 170697.21,
+      "sessions": 4022.0,
+      "activeUsers": 1648.0,
+      "engagedSessions": 3004.0,
+      "ecommercePurchases": 190.0,
+      "purchaseRevenue": 221227.88,
       "channel": "Email",
-      "purchaseRatePct": 3.78,
-      "revenuePerSession": 44.44
-    },
-    {
-      "sessions": 1747.0,
-      "activeUsers": 954.0,
-      "engagedSessions": 1351.0,
-      "ecommercePurchases": 96.0,
-      "purchaseRevenue": 106166.74,
-      "channel": "Cross-network",
-      "purchaseRatePct": 5.5,
-      "revenuePerSession": 60.77
-    },
-    {
-      "sessions": 848.0,
-      "activeUsers": 404.0,
-      "engagedSessions": 507.0,
-      "ecommercePurchases": 40.0,
-      "purchaseRevenue": 48106.33,
-      "channel": "Paid Social",
       "purchaseRatePct": 4.72,
-      "revenuePerSession": 56.73
+      "revenuePerSession": 55.0
     },
     {
-      "sessions": 1410.0,
-      "activeUsers": 855.0,
-      "engagedSessions": 968.0,
-      "ecommercePurchases": 29.0,
-      "purchaseRevenue": 30966.74,
-      "channel": "Organic Social",
-      "purchaseRatePct": 2.06,
-      "revenuePerSession": 21.96
+      "sessions": 2575.0,
+      "activeUsers": 1007.0,
+      "engagedSessions": 1860.0,
+      "ecommercePurchases": 179.0,
+      "purchaseRevenue": 219736.85,
+      "channel": "SMS",
+      "purchaseRatePct": 6.95,
+      "revenuePerSession": 85.33
     },
     {
-      "sessions": 636.0,
-      "activeUsers": 276.0,
-      "engagedSessions": 398.0,
-      "ecommercePurchases": 26.0,
-      "purchaseRevenue": 27816.86,
-      "channel": "Display",
-      "purchaseRatePct": 4.09,
-      "revenuePerSession": 43.74
+      "sessions": 1485.0,
+      "activeUsers": 804.0,
+      "engagedSessions": 1116.0,
+      "ecommercePurchases": 111.0,
+      "purchaseRevenue": 103513.94,
+      "channel": "Cross-network",
+      "purchaseRatePct": 7.47,
+      "revenuePerSession": 69.71
     },
     {
-      "sessions": 1231.0,
-      "activeUsers": 538.0,
-      "engagedSessions": 947.0,
-      "ecommercePurchases": 37.0,
-      "purchaseRevenue": 22101.0,
+      "sessions": 1219.0,
+      "activeUsers": 490.0,
+      "engagedSessions": 950.0,
+      "ecommercePurchases": 59.0,
+      "purchaseRevenue": 47529.33,
       "channel": "Referral",
-      "purchaseRatePct": 3.01,
-      "revenuePerSession": 17.95
+      "purchaseRatePct": 4.84,
+      "revenuePerSession": 38.99
     },
     {
-      "sessions": 34.0,
-      "activeUsers": 10.0,
-      "engagedSessions": 32.0,
+      "sessions": 938.0,
+      "activeUsers": 433.0,
+      "engagedSessions": 579.0,
+      "ecommercePurchases": 37.0,
+      "purchaseRevenue": 35705.78,
+      "channel": "Paid Social",
+      "purchaseRatePct": 3.94,
+      "revenuePerSession": 38.07
+    },
+    {
+      "sessions": 1688.0,
+      "activeUsers": 1141.0,
+      "engagedSessions": 1146.0,
+      "ecommercePurchases": 27.0,
+      "purchaseRevenue": 29450.48,
+      "channel": "Organic Social",
+      "purchaseRatePct": 1.6,
+      "revenuePerSession": 17.45
+    },
+    {
+      "sessions": 743.0,
+      "activeUsers": 342.0,
+      "engagedSessions": 495.0,
+      "ecommercePurchases": 26.0,
+      "purchaseRevenue": 27584.61,
+      "channel": "Display",
+      "purchaseRatePct": 3.5,
+      "revenuePerSession": 37.13
+    },
+    {
+      "sessions": 62.0,
+      "activeUsers": 19.0,
+      "engagedSessions": 43.0,
       "ecommercePurchases": 3.0,
-      "purchaseRevenue": 8701.45,
-      "channel": "Paid Shopping",
-      "purchaseRatePct": 8.82,
-      "revenuePerSession": 255.93
+      "purchaseRevenue": 2588.0,
+      "channel": "Organic Shopping",
+      "purchaseRatePct": 4.84,
+      "revenuePerSession": 41.74
     }
   ],
   "channelPerformanceCurrentMonth": [
     {
-      "sessions": 17702.0,
-      "activeUsers": 5577.0,
-      "engagedSessions": 13515.0,
-      "ecommercePurchases": 1172.0,
-      "purchaseRevenue": 1435533.9,
+      "sessions": 23221.0,
+      "activeUsers": 6862.0,
+      "engagedSessions": 17846.0,
+      "ecommercePurchases": 1763.0,
+      "purchaseRevenue": 2061287.93,
       "channel": "Paid Search",
-      "purchaseRatePct": 6.62,
-      "revenuePerSession": 81.09
+      "purchaseRatePct": 7.59,
+      "revenuePerSession": 88.77
     },
     {
-      "sessions": 13616.0,
-      "activeUsers": 5078.0,
-      "engagedSessions": 10813.0,
-      "ecommercePurchases": 542.0,
-      "purchaseRevenue": 676974.12,
+      "sessions": 18806.0,
+      "activeUsers": 6395.0,
+      "engagedSessions": 15000.0,
+      "ecommercePurchases": 876.0,
+      "purchaseRevenue": 1053505.6,
       "channel": "Organic Search",
-      "purchaseRatePct": 3.98,
-      "revenuePerSession": 49.72
+      "purchaseRatePct": 4.66,
+      "revenuePerSession": 56.02
     },
     {
-      "sessions": 10861.0,
-      "activeUsers": 5456.0,
-      "engagedSessions": 7565.0,
-      "ecommercePurchases": 494.0,
-      "purchaseRevenue": 610123.3,
+      "sessions": 14352.0,
+      "activeUsers": 6887.0,
+      "engagedSessions": 9928.0,
+      "ecommercePurchases": 720.0,
+      "purchaseRevenue": 873699.5,
       "channel": "Direct",
-      "purchaseRatePct": 4.55,
-      "revenuePerSession": 56.18
+      "purchaseRatePct": 5.02,
+      "revenuePerSession": 60.88
     },
     {
-      "sessions": 12448.0,
-      "activeUsers": 3080.0,
-      "engagedSessions": 8147.0,
-      "ecommercePurchases": 378.0,
-      "purchaseRevenue": 478754.31,
+      "sessions": 17634.0,
+      "activeUsers": 3843.0,
+      "engagedSessions": 11874.0,
+      "ecommercePurchases": 625.0,
+      "purchaseRevenue": 789338.72,
       "channel": "Unassigned",
-      "purchaseRatePct": 3.04,
-      "revenuePerSession": 38.46
+      "purchaseRatePct": 3.54,
+      "revenuePerSession": 44.76
     },
     {
-      "sessions": 5333.0,
-      "activeUsers": 1794.0,
-      "engagedSessions": 3761.0,
-      "ecommercePurchases": 295.0,
-      "purchaseRevenue": 372646.44,
+      "sessions": 7094.0,
+      "activeUsers": 2284.0,
+      "engagedSessions": 5188.0,
+      "ecommercePurchases": 447.0,
+      "purchaseRevenue": 552921.38,
       "channel": "SMS",
-      "purchaseRatePct": 5.53,
-      "revenuePerSession": 69.88
+      "purchaseRatePct": 6.3,
+      "revenuePerSession": 77.94
     },
     {
-      "sessions": 8278.0,
-      "activeUsers": 3240.0,
-      "engagedSessions": 6507.0,
-      "ecommercePurchases": 281.0,
-      "purchaseRevenue": 333271.37,
+      "sessions": 10942.0,
+      "activeUsers": 3906.0,
+      "engagedSessions": 8556.0,
+      "ecommercePurchases": 446.0,
+      "purchaseRevenue": 524191.72,
       "channel": "Email",
-      "purchaseRatePct": 3.39,
-      "revenuePerSession": 40.26
+      "purchaseRatePct": 4.08,
+      "revenuePerSession": 47.91
     },
     {
-      "sessions": 2864.0,
-      "activeUsers": 1473.0,
-      "engagedSessions": 2179.0,
-      "ecommercePurchases": 136.0,
-      "purchaseRevenue": 148425.94,
+      "sessions": 3825.0,
+      "activeUsers": 1861.0,
+      "engagedSessions": 2901.0,
+      "ecommercePurchases": 232.0,
+      "purchaseRevenue": 237265.48,
       "channel": "Cross-network",
-      "purchaseRatePct": 4.75,
-      "revenuePerSession": 51.82
+      "purchaseRatePct": 6.07,
+      "revenuePerSession": 62.03
     },
     {
-      "sessions": 2253.0,
-      "activeUsers": 988.0,
-      "engagedSessions": 1352.0,
-      "ecommercePurchases": 68.0,
-      "purchaseRevenue": 79192.78,
+      "sessions": 2952.0,
+      "activeUsers": 1235.0,
+      "engagedSessions": 1795.0,
+      "ecommercePurchases": 99.0,
+      "purchaseRevenue": 108067.68,
       "channel": "Paid Social",
-      "purchaseRatePct": 3.02,
-      "revenuePerSession": 35.15
+      "purchaseRatePct": 3.35,
+      "revenuePerSession": 36.61
     },
     {
-      "sessions": 3172.0,
-      "activeUsers": 1770.0,
-      "engagedSessions": 2256.0,
-      "ecommercePurchases": 61.0,
-      "purchaseRevenue": 72867.3,
-      "channel": "Organic Social",
-      "purchaseRatePct": 1.92,
-      "revenuePerSession": 22.97
-    },
-    {
-      "sessions": 2194.0,
-      "activeUsers": 849.0,
-      "engagedSessions": 1717.0,
-      "ecommercePurchases": 72.0,
-      "purchaseRevenue": 57396.5,
+      "sessions": 3076.0,
+      "activeUsers": 1089.0,
+      "engagedSessions": 2416.0,
+      "ecommercePurchases": 123.0,
+      "purchaseRevenue": 101336.72,
       "channel": "Referral",
-      "purchaseRatePct": 3.28,
-      "revenuePerSession": 26.16
+      "purchaseRatePct": 4.0,
+      "revenuePerSession": 32.94
     },
     {
-      "sessions": 1383.0,
-      "activeUsers": 607.0,
-      "engagedSessions": 870.0,
-      "ecommercePurchases": 40.0,
-      "purchaseRevenue": 42299.86,
+      "sessions": 4427.0,
+      "activeUsers": 2514.0,
+      "engagedSessions": 3104.0,
+      "ecommercePurchases": 84.0,
+      "purchaseRevenue": 99013.87,
+      "channel": "Organic Social",
+      "purchaseRatePct": 1.9,
+      "revenuePerSession": 22.37
+    },
+    {
+      "sessions": 1975.0,
+      "activeUsers": 829.0,
+      "engagedSessions": 1278.0,
+      "ecommercePurchases": 62.0,
+      "purchaseRevenue": 65436.08,
       "channel": "Display",
-      "purchaseRatePct": 2.89,
-      "revenuePerSession": 30.59
+      "purchaseRatePct": 3.14,
+      "revenuePerSession": 33.13
     },
     {
-      "sessions": 73.0,
-      "activeUsers": 22.0,
-      "engagedSessions": 68.0,
-      "ecommercePurchases": 5.0,
-      "purchaseRevenue": 12630.45,
+      "sessions": 99.0,
+      "activeUsers": 30.0,
+      "engagedSessions": 90.0,
+      "ecommercePurchases": 6.0,
+      "purchaseRevenue": 13329.43,
       "channel": "Paid Shopping",
-      "purchaseRatePct": 6.85,
-      "revenuePerSession": 173.02
+      "purchaseRatePct": 6.06,
+      "revenuePerSession": 134.64
     }
   ],
   "landingPages7d": [
     {
-      "sessions": 10310.0,
-      "activeUsers": 4254.0,
-      "ecommercePurchases": 594.0,
-      "purchaseRevenue": 710622.83,
+      "sessions": 10248.0,
+      "activeUsers": 4004.0,
+      "ecommercePurchases": 639.0,
+      "purchaseRevenue": 693881.01,
       "landingPage": "/",
-      "purchaseRatePct": 5.76
+      "purchaseRatePct": 6.24
     },
     {
-      "sessions": 2918.0,
-      "activeUsers": 1349.0,
-      "ecommercePurchases": 105.0,
-      "purchaseRevenue": 125655.9,
+      "sessions": 2791.0,
+      "activeUsers": 1434.0,
+      "ecommercePurchases": 127.0,
+      "purchaseRevenue": 139829.37,
       "landingPage": "/kosik/",
-      "purchaseRatePct": 3.6
+      "purchaseRatePct": 4.55
     },
     {
-      "sessions": 1020.0,
-      "activeUsers": 400.0,
-      "ecommercePurchases": 78.0,
-      "purchaseRevenue": 98766.04,
+      "sessions": 1085.0,
+      "activeUsers": 424.0,
+      "ecommercePurchases": 104.0,
+      "purchaseRevenue": 136848.17,
       "landingPage": "/clanek/928/konecne-vam-je-muzeme-prozradit-2-novinky-kralovskych-rozmeru/",
-      "purchaseRatePct": 7.65
+      "purchaseRatePct": 9.59
     },
     {
-      "sessions": 663.0,
-      "activeUsers": 461.0,
-      "ecommercePurchases": 70.0,
-      "purchaseRevenue": 80888.69,
-      "landingPage": "/?tw_source=google&tw_adid=770941956618&tw_campaign=22937164471&tw_kwdid=kwd-15329323563",
-      "purchaseRatePct": 10.56
-    },
-    {
-      "sessions": 304.0,
-      "activeUsers": 220.0,
-      "ecommercePurchases": 45.0,
-      "purchaseRevenue": 68790.22,
-      "landingPage": "/?tw_source=google&tw_adid=799192097500&tw_campaign=22937164471&tw_kwdid=kwd-899992010527",
-      "purchaseRatePct": 14.8
-    },
-    {
-      "sessions": 556.0,
-      "activeUsers": 292.0,
-      "ecommercePurchases": 45.0,
-      "purchaseRevenue": 60243.45,
-      "landingPage": "/?tw_source=google&tw_adid=799192097500&tw_campaign=22937164471&tw_kwdid=kwd-899992010367",
-      "purchaseRatePct": 8.09
-    },
-    {
-      "sessions": 6899.0,
-      "activeUsers": 2738.0,
-      "ecommercePurchases": 33.0,
-      "purchaseRevenue": 40781.49,
+      "sessions": 7180.0,
+      "activeUsers": 2864.0,
+      "ecommercePurchases": 62.0,
+      "purchaseRevenue": 76412.71,
       "landingPage": "/adventni-kalendar/",
-      "purchaseRatePct": 0.48
+      "purchaseRatePct": 0.86
     },
     {
-      "sessions": 116.0,
-      "activeUsers": 67.0,
-      "ecommercePurchases": 23.0,
-      "purchaseRevenue": 30697.87,
-      "landingPage": "/?tw_source=google&tw_adid=799192097500&tw_campaign=22937164471&tw_kwdid=aud-2488713596817:kwd-899992010367",
-      "purchaseRatePct": 19.83
+      "sessions": 611.0,
+      "activeUsers": 411.0,
+      "ecommercePurchases": 73.0,
+      "purchaseRevenue": 73753.29,
+      "landingPage": "/?tw_source=google&tw_adid=770941956618&tw_campaign=22937164471&tw_kwdid=kwd-15329323563",
+      "purchaseRatePct": 11.95
     },
     {
-      "sessions": 252.0,
-      "activeUsers": 209.0,
+      "sessions": 553.0,
+      "activeUsers": 296.0,
+      "ecommercePurchases": 48.0,
+      "purchaseRevenue": 58683.34,
+      "landingPage": "/?tw_source=google&tw_adid=799192097500&tw_campaign=22937164471&tw_kwdid=kwd-899992010367",
+      "purchaseRatePct": 8.68
+    },
+    {
+      "sessions": 260.0,
+      "activeUsers": 196.0,
+      "ecommercePurchases": 42.0,
+      "purchaseRevenue": 54211.73,
+      "landingPage": "/?tw_source=google&tw_adid=799192097500&tw_campaign=22937164471&tw_kwdid=kwd-899992010527",
+      "purchaseRatePct": 16.15
+    },
+    {
+      "sessions": 1242.0,
+      "activeUsers": 716.0,
       "ecommercePurchases": 24.0,
-      "purchaseRevenue": 27415.69,
-      "landingPage": "/more-slev/?vip=1&produkty=RC862,MF749,CE388,banner:doprava-zdarma&sekce=Akce%20t%C3%BDdne",
-      "purchaseRatePct": 9.52
+      "purchaseRevenue": 29642.8,
+      "landingPage": "/ucet/",
+      "purchaseRatePct": 1.93
     },
     {
-      "sessions": 961.0,
-      "activeUsers": 555.0,
-      "ecommercePurchases": 17.0,
-      "purchaseRevenue": 23586.78,
-      "landingPage": "/more-slev/",
-      "purchaseRatePct": 1.77
+      "sessions": 92.0,
+      "activeUsers": 57.0,
+      "ecommercePurchases": 18.0,
+      "purchaseRevenue": 23331.57,
+      "landingPage": "/?tw_source=google&tw_adid=799192097500&tw_campaign=22937164471&tw_kwdid=aud-2488713596817:kwd-899992010367",
+      "purchaseRatePct": 19.57
     },
     {
-      "sessions": 224.0,
-      "activeUsers": 135.0,
-      "ecommercePurchases": 16.0,
-      "purchaseRevenue": 21923.81,
-      "landingPage": "/?tw_source=google&tw_adid=&tw_campaign=20689750777&tw_kwdid=",
-      "purchaseRatePct": 7.14
+      "sessions": 592.0,
+      "activeUsers": 389.0,
+      "ecommercePurchases": 14.0,
+      "purchaseRevenue": 19995.45,
+      "landingPage": "/novinky_k599/",
+      "purchaseRatePct": 2.36
     },
     {
-      "sessions": 126.0,
-      "activeUsers": 47.0,
+      "sessions": 443.0,
+      "activeUsers": 284.0,
       "ecommercePurchases": 13.0,
-      "purchaseRevenue": 21409.33,
-      "landingPage": "/?backlink=",
-      "purchaseRatePct": 10.32
+      "purchaseRevenue": 19521.47,
+      "landingPage": "/akcni-balicky/",
+      "purchaseRatePct": 2.93
+    },
+    {
+      "sessions": 139.0,
+      "activeUsers": 122.0,
+      "ecommercePurchases": 17.0,
+      "purchaseRevenue": 18499.74,
+      "landingPage": "/vanocni-darky/?vip=1&akce=doprava-20261214&produkty=10101,12703,20163-2,10117,UT702&darek=kamaradka",
+      "purchaseRatePct": 12.23
     }
   ],
   "topPages7d": [
     {
       "pageTitle": "24 dní, 24 dárků a fén Dyson na Štědrý den | Adventní kalendář 2026 - Království-tianDe.cz",
-      "screenPageViews": 33055.0,
-      "activeUsers": 5543.0
+      "screenPageViews": 34465.0,
+      "activeUsers": 5425.0
     },
     {
       "pageTitle": "Království-tianDe.cz",
-      "screenPageViews": 22626.0,
-      "activeUsers": 5925.0
+      "screenPageViews": 22033.0,
+      "activeUsers": 5581.0
     },
     {
       "pageTitle": "Nákupní košík - Království-tianDe.cz",
-      "screenPageViews": 19525.0,
-      "activeUsers": 3315.0
+      "screenPageViews": 20069.0,
+      "activeUsers": 3414.0
     },
     {
       "pageTitle": "Akce a dárkové balíčky TianDe | Přírodní kosmetika se slevou - Království-tianDe.cz",
-      "screenPageViews": 12439.0,
-      "activeUsers": 3740.0
+      "screenPageViews": 12965.0,
+      "activeUsers": 3636.0
     },
     {
       "pageTitle": "Můj účet - Království-tianDe.cz",
-      "screenPageViews": 5960.0,
-      "activeUsers": 2060.0
-    },
-    {
-      "pageTitle": "Vánoční dárky - Království-tianDe.cz",
-      "screenPageViews": 4006.0,
-      "activeUsers": 2029.0
+      "screenPageViews": 5788.0,
+      "activeUsers": 1975.0
     },
     {
       "pageTitle": "Doprava a platba - Království-tianDe.cz",
-      "screenPageViews": 3744.0,
-      "activeUsers": 2132.0
+      "screenPageViews": 4099.0,
+      "activeUsers": 2314.0
     },
     {
-      "pageTitle": "Extra slevy - Království-tianDe.cz",
-      "screenPageViews": 2886.0,
-      "activeUsers": 1451.0
-    },
-    {
-      "pageTitle": "Novinky - Království-tianDe.cz",
-      "screenPageViews": 2577.0,
-      "activeUsers": 1423.0
+      "pageTitle": "Vánoční dárky - Království-tianDe.cz",
+      "screenPageViews": 3891.0,
+      "activeUsers": 2013.0
     },
     {
       "pageTitle": "Dodací údaje - Království-tianDe.cz",
-      "screenPageViews": 2527.0,
-      "activeUsers": 1943.0
+      "screenPageViews": 2759.0,
+      "activeUsers": 2123.0
     },
     {
-      "pageTitle": "Akční balíčky - Království-tianDe.cz",
-      "screenPageViews": 2341.0,
-      "activeUsers": 1075.0
+      "pageTitle": "Extra slevy - Království-tianDe.cz",
+      "screenPageViews": 2708.0,
+      "activeUsers": 1376.0
     },
     {
       "pageTitle": "Moje objednávky - Království-tianDe.cz",
-      "screenPageViews": 2170.0,
-      "activeUsers": 819.0
+      "screenPageViews": 2523.0,
+      "activeUsers": 859.0
+    },
+    {
+      "pageTitle": "Novinky - Království-tianDe.cz",
+      "screenPageViews": 2462.0,
+      "activeUsers": 1378.0
+    },
+    {
+      "pageTitle": "Konečně vám je můžeme prozradit! 2 novinky královských rozměrů - Království-tianDe.cz",
+      "screenPageViews": 2230.0,
+      "activeUsers": 432.0
     }
   ],
   "countries7d": [
     {
       "country": "Czechia",
-      "activeUsers": 12055.0,
-      "ecommercePurchases": 1974.0,
-      "purchaseRevenue": 2598322.76
+      "activeUsers": 11778.0,
+      "ecommercePurchases": 2179.0,
+      "purchaseRevenue": 2666927.41
     },
     {
       "country": "Slovakia",
-      "activeUsers": 1155.0,
-      "ecommercePurchases": 152.0,
-      "purchaseRevenue": 9624.92
+      "activeUsers": 1228.0,
+      "ecommercePurchases": 187.0,
+      "purchaseRevenue": 13147.13
     },
     {
       "country": "United States",
-      "activeUsers": 753.0,
-      "ecommercePurchases": 1.0,
-      "purchaseRevenue": 34.65
-    },
-    {
-      "country": "Netherlands",
-      "activeUsers": 308.0,
-      "ecommercePurchases": 0.0,
-      "purchaseRevenue": 0.0
-    },
-    {
-      "country": "Ireland",
-      "activeUsers": 183.0,
+      "activeUsers": 718.0,
       "ecommercePurchases": 0.0,
       "purchaseRevenue": 0.0
     },
     {
       "country": "Germany",
-      "activeUsers": 143.0,
-      "ecommercePurchases": 6.0,
-      "purchaseRevenue": 10008.1
+      "activeUsers": 120.0,
+      "ecommercePurchases": 9.0,
+      "purchaseRevenue": 9911.6
+    },
+    {
+      "country": "Netherlands",
+      "activeUsers": 101.0,
+      "ecommercePurchases": 0.0,
+      "purchaseRevenue": 0.0
     },
     {
       "country": "Austria",
-      "activeUsers": 51.0,
-      "ecommercePurchases": 8.0,
-      "purchaseRevenue": 9578.95
+      "activeUsers": 55.0,
+      "ecommercePurchases": 7.0,
+      "purchaseRevenue": 6448.78
+    },
+    {
+      "country": "Ireland",
+      "activeUsers": 40.0,
+      "ecommercePurchases": 1.0,
+      "purchaseRevenue": 1257.0
+    },
+    {
+      "country": "France",
+      "activeUsers": 37.0,
+      "ecommercePurchases": 2.0,
+      "purchaseRevenue": 1553.0
     },
     {
       "country": "Sweden",
-      "activeUsers": 38.0,
+      "activeUsers": 22.0,
       "ecommercePurchases": 0.0,
       "purchaseRevenue": 0.0
     },
     {
-      "country": "China",
-      "activeUsers": 20.0,
+      "country": "Poland",
+      "activeUsers": 10.0,
       "ecommercePurchases": 0.0,
       "purchaseRevenue": 0.0
-    },
-    {
-      "country": "Indonesia",
-      "activeUsers": 19.0,
-      "ecommercePurchases": 3.0,
-      "purchaseRevenue": 3260.1
     }
   ],
   "sourcePerformance7d": [
     {
-      "sessions": 9677.0,
-      "activeUsers": 3636.0,
-      "engagedSessions": 7302.0,
-      "ecommercePurchases": 649.0,
-      "purchaseRevenue": 789480.45,
+      "sessions": 8647.0,
+      "activeUsers": 3325.0,
+      "engagedSessions": 6532.0,
+      "ecommercePurchases": 692.0,
+      "purchaseRevenue": 742909.93,
       "sourceMedium": "google / cpc",
-      "purchaseRatePct": 6.71,
-      "revenuePerSession": 81.58
+      "purchaseRatePct": 8.0,
+      "revenuePerSession": 85.92
     },
     {
-      "sessions": 5751.0,
-      "activeUsers": 3257.0,
-      "engagedSessions": 3951.0,
-      "ecommercePurchases": 279.0,
-      "purchaseRevenue": 352926.93,
-      "sourceMedium": "(direct) / (none)",
-      "purchaseRatePct": 4.85,
-      "revenuePerSession": 61.37
-    },
-    {
-      "sessions": 8133.0,
-      "activeUsers": 1926.0,
-      "engagedSessions": 5878.0,
-      "ecommercePurchases": 213.0,
-      "purchaseRevenue": 279086.63,
+      "sessions": 8547.0,
+      "activeUsers": 2126.0,
+      "engagedSessions": 6251.0,
+      "ecommercePurchases": 299.0,
+      "purchaseRevenue": 377600.37,
       "sourceMedium": "adventni-kalendar / web",
-      "purchaseRatePct": 2.62,
-      "revenuePerSession": 34.32
+      "purchaseRatePct": 3.5,
+      "revenuePerSession": 44.18
     },
     {
-      "sessions": 5149.0,
-      "activeUsers": 1807.0,
-      "engagedSessions": 4102.0,
-      "ecommercePurchases": 166.0,
-      "purchaseRevenue": 220895.47,
+      "sessions": 5147.0,
+      "activeUsers": 2839.0,
+      "engagedSessions": 3590.0,
+      "ecommercePurchases": 279.0,
+      "purchaseRevenue": 332764.02,
+      "sourceMedium": "(direct) / (none)",
+      "purchaseRatePct": 5.42,
+      "revenuePerSession": 64.65
+    },
+    {
+      "sessions": 5041.0,
+      "activeUsers": 1799.0,
+      "engagedSessions": 4016.0,
+      "ecommercePurchases": 209.0,
+      "purchaseRevenue": 268551.23,
       "sourceMedium": "email.seznam.cz / referral",
-      "purchaseRatePct": 3.22,
-      "revenuePerSession": 42.9
+      "purchaseRatePct": 4.15,
+      "revenuePerSession": 53.27
     },
     {
-      "sessions": 2851.0,
-      "activeUsers": 1050.0,
-      "engagedSessions": 1946.0,
-      "ecommercePurchases": 174.0,
-      "purchaseRevenue": 220815.29,
+      "sessions": 2575.0,
+      "activeUsers": 1007.0,
+      "engagedSessions": 1860.0,
+      "ecommercePurchases": 179.0,
+      "purchaseRevenue": 219736.85,
       "sourceMedium": "sms / sms",
-      "purchaseRatePct": 6.1,
-      "revenuePerSession": 77.45
+      "purchaseRatePct": 6.95,
+      "revenuePerSession": 85.33
     },
     {
-      "sessions": 1757.0,
-      "activeUsers": 756.0,
-      "engagedSessions": 1331.0,
-      "ecommercePurchases": 135.0,
-      "purchaseRevenue": 178541.77,
-      "sourceMedium": "seznam / cpc",
-      "purchaseRatePct": 7.68,
-      "revenuePerSession": 101.62
-    },
-    {
-      "sessions": 3055.0,
-      "activeUsers": 1344.0,
-      "engagedSessions": 2347.0,
-      "ecommercePurchases": 120.0,
-      "purchaseRevenue": 139822.68,
+      "sessions": 3372.0,
+      "activeUsers": 1362.0,
+      "engagedSessions": 2498.0,
+      "ecommercePurchases": 149.0,
+      "purchaseRevenue": 163156.87,
       "sourceMedium": "ecomail / email",
-      "purchaseRatePct": 3.93,
-      "revenuePerSession": 45.77
+      "purchaseRatePct": 4.42,
+      "revenuePerSession": 48.39
     },
     {
-      "sessions": 2434.0,
-      "activeUsers": 1557.0,
-      "engagedSessions": 1650.0,
-      "ecommercePurchases": 88.0,
-      "purchaseRevenue": 94084.11,
+      "sessions": 1649.0,
+      "activeUsers": 699.0,
+      "engagedSessions": 1281.0,
+      "ecommercePurchases": 142.0,
+      "purchaseRevenue": 152824.95,
+      "sourceMedium": "seznam / cpc",
+      "purchaseRatePct": 8.61,
+      "revenuePerSession": 92.68
+    },
+    {
+      "sessions": 2224.0,
+      "activeUsers": 1413.0,
+      "engagedSessions": 1566.0,
+      "ecommercePurchases": 112.0,
+      "purchaseRevenue": 102452.23,
       "sourceMedium": "google / organic",
-      "purchaseRatePct": 3.62,
-      "revenuePerSession": 38.65
+      "purchaseRatePct": 5.04,
+      "revenuePerSession": 46.07
     },
     {
-      "sessions": 1405.0,
-      "activeUsers": 837.0,
-      "engagedSessions": 203.0,
-      "ecommercePurchases": 76.0,
-      "purchaseRevenue": 86881.44,
+      "sessions": 1238.0,
+      "activeUsers": 708.0,
+      "engagedSessions": 149.0,
+      "ecommercePurchases": 67.0,
+      "purchaseRevenue": 75029.11,
       "sourceMedium": "(not set)",
       "purchaseRatePct": 5.41,
-      "revenuePerSession": 61.84
+      "revenuePerSession": 60.61
     },
     {
-      "sessions": 455.0,
-      "activeUsers": 247.0,
-      "engagedSessions": 344.0,
-      "ecommercePurchases": 41.0,
-      "purchaseRevenue": 51037.1,
-      "sourceMedium": "bing / organic",
-      "purchaseRatePct": 9.01,
-      "revenuePerSession": 112.17
-    },
-    {
-      "sessions": 411.0,
-      "activeUsers": 258.0,
-      "engagedSessions": 325.0,
-      "ecommercePurchases": 35.0,
-      "purchaseRevenue": 45798.28,
-      "sourceMedium": "seznam / organic",
-      "purchaseRatePct": 8.52,
-      "revenuePerSession": 111.43
-    },
-    {
-      "sessions": 544.0,
-      "activeUsers": 255.0,
-      "engagedSessions": 331.0,
-      "ecommercePurchases": 25.0,
-      "purchaseRevenue": 31610.43,
-      "sourceMedium": "facebook / cpc",
-      "purchaseRatePct": 4.6,
-      "revenuePerSession": 58.11
-    },
-    {
-      "sessions": 636.0,
-      "activeUsers": 276.0,
-      "engagedSessions": 398.0,
-      "ecommercePurchases": 26.0,
-      "purchaseRevenue": 27816.86,
-      "sourceMedium": "facebook / banner",
-      "purchaseRatePct": 4.09,
-      "revenuePerSession": 43.74
-    },
-    {
-      "sessions": 538.0,
-      "activeUsers": 252.0,
-      "engagedSessions": 379.0,
-      "ecommercePurchases": 23.0,
-      "purchaseRevenue": 27236.53,
+      "sessions": 560.0,
+      "activeUsers": 264.0,
+      "engagedSessions": 395.0,
+      "ecommercePurchases": 30.0,
+      "purchaseRevenue": 38134.6,
       "sourceMedium": "notification / email",
-      "purchaseRatePct": 4.28,
-      "revenuePerSession": 50.63
+      "purchaseRatePct": 5.36,
+      "revenuePerSession": 68.1
     },
     {
-      "sessions": 558.0,
-      "activeUsers": 251.0,
-      "engagedSessions": 361.0,
-      "ecommercePurchases": 16.0,
-      "purchaseRevenue": 17297.67,
-      "sourceMedium": "l.facebook.com / referral",
-      "purchaseRatePct": 2.87,
-      "revenuePerSession": 31.0
+      "sessions": 394.0,
+      "activeUsers": 193.0,
+      "engagedSessions": 312.0,
+      "ecommercePurchases": 32.0,
+      "purchaseRevenue": 34556.36,
+      "sourceMedium": "bing / organic",
+      "purchaseRatePct": 8.12,
+      "revenuePerSession": 87.71
     },
     {
-      "sessions": 293.0,
-      "activeUsers": 143.0,
-      "engagedSessions": 168.0,
+      "sessions": 328.0,
+      "activeUsers": 176.0,
+      "engagedSessions": 269.0,
+      "ecommercePurchases": 28.0,
+      "purchaseRevenue": 28675.54,
+      "sourceMedium": "seznam / organic",
+      "purchaseRatePct": 8.54,
+      "revenuePerSession": 87.43
+    },
+    {
+      "sessions": 743.0,
+      "activeUsers": 342.0,
+      "engagedSessions": 495.0,
+      "ecommercePurchases": 26.0,
+      "purchaseRevenue": 27584.61,
+      "sourceMedium": "facebook / banner",
+      "purchaseRatePct": 3.5,
+      "revenuePerSession": 37.13
+    },
+    {
+      "sessions": 483.0,
+      "activeUsers": 243.0,
+      "engagedSessions": 310.0,
+      "ecommercePurchases": 21.0,
+      "purchaseRevenue": 18713.32,
+      "sourceMedium": "facebook / cpc",
+      "purchaseRatePct": 4.35,
+      "revenuePerSession": 38.74
+    },
+    {
+      "sessions": 445.0,
+      "activeUsers": 192.0,
+      "engagedSessions": 262.0,
       "ecommercePurchases": 15.0,
-      "purchaseRevenue": 16495.9,
+      "purchaseRevenue": 16958.41,
       "sourceMedium": "meta / paid_social",
-      "purchaseRatePct": 5.12,
-      "revenuePerSession": 56.3
+      "purchaseRatePct": 3.37,
+      "revenuePerSession": 38.11
     },
     {
-      "sessions": 242.0,
-      "activeUsers": 104.0,
-      "engagedSessions": 188.0,
-      "ecommercePurchases": 7.0,
-      "purchaseRevenue": 8879.79,
+      "sessions": 238.0,
+      "activeUsers": 96.0,
+      "engagedSessions": 205.0,
+      "ecommercePurchases": 11.0,
+      "purchaseRevenue": 15222.86,
       "sourceMedium": "mail.centrum.cz / referral",
-      "purchaseRatePct": 2.89,
-      "revenuePerSession": 36.69
+      "purchaseRatePct": 4.62,
+      "revenuePerSession": 63.96
     },
     {
-      "sessions": 342.0,
-      "activeUsers": 265.0,
-      "engagedSessions": 265.0,
-      "ecommercePurchases": 6.0,
-      "purchaseRevenue": 7573.67,
-      "sourceMedium": "lm.facebook.com / referral",
-      "purchaseRatePct": 1.75,
-      "revenuePerSession": 22.15
-    },
-    {
-      "sessions": 122.0,
-      "activeUsers": 31.0,
-      "engagedSessions": 87.0,
-      "ecommercePurchases": 4.0,
-      "purchaseRevenue": 6137.0,
-      "sourceMedium": "incomaker / email",
-      "purchaseRatePct": 3.28,
-      "revenuePerSession": 50.3
-    },
-    {
-      "sessions": 230.0,
-      "activeUsers": 153.0,
-      "engagedSessions": 139.0,
-      "ecommercePurchases": 6.0,
-      "purchaseRevenue": 4097.4,
-      "sourceMedium": "m.facebook.com / referral",
-      "purchaseRatePct": 2.61,
-      "revenuePerSession": 17.81
-    },
-    {
-      "sessions": 51.0,
-      "activeUsers": 16.0,
-      "engagedSessions": 43.0,
-      "ecommercePurchases": 4.0,
-      "purchaseRevenue": 3955.99,
-      "sourceMedium": "ntp.msn.com / referral",
-      "purchaseRatePct": 7.84,
-      "revenuePerSession": 77.57
-    },
-    {
-      "sessions": 224.0,
-      "activeUsers": 95.0,
-      "engagedSessions": 169.0,
-      "ecommercePurchases": 2.0,
-      "purchaseRevenue": 3346.41,
+      "sessions": 276.0,
+      "activeUsers": 83.0,
+      "engagedSessions": 210.0,
+      "ecommercePurchases": 11.0,
+      "purchaseRevenue": 15152.43,
       "sourceMedium": "kralovstvi-tiande.sk / referral",
-      "purchaseRatePct": 0.89,
-      "revenuePerSession": 14.94
+      "purchaseRatePct": 3.99,
+      "revenuePerSession": 54.9
     },
     {
-      "sessions": 17.0,
-      "activeUsers": 8.0,
-      "engagedSessions": 13.0,
-      "ecommercePurchases": 1.0,
-      "purchaseRevenue": 2921.0,
-      "sourceMedium": "Klaviyo / campaign",
-      "purchaseRatePct": 5.88,
-      "revenuePerSession": 171.82
-    },
-    {
-      "sessions": 58.0,
-      "activeUsers": 9.0,
-      "engagedSessions": 41.0,
-      "ecommercePurchases": 2.0,
-      "purchaseRevenue": 2464.1,
-      "sourceMedium": "Unassigned",
-      "purchaseRatePct": 3.45,
-      "revenuePerSession": 42.48
-    },
-    {
-      "sessions": 39.0,
-      "activeUsers": 12.0,
-      "engagedSessions": 25.0,
-      "ecommercePurchases": 3.0,
-      "purchaseRevenue": 2243.41,
-      "sourceMedium": "twisto.cz / referral",
-      "purchaseRatePct": 7.69,
-      "revenuePerSession": 57.52
-    },
-    {
-      "sessions": 18.0,
-      "activeUsers": 9.0,
-      "engagedSessions": 15.0,
-      "ecommercePurchases": 2.0,
-      "purchaseRevenue": 2167.0,
-      "sourceMedium": "yahoo / organic",
-      "purchaseRatePct": 11.11,
-      "revenuePerSession": 120.39
-    },
-    {
-      "sessions": 239.0,
-      "activeUsers": 167.0,
-      "engagedSessions": 173.0,
-      "ecommercePurchases": 1.0,
-      "purchaseRevenue": 1998.0,
-      "sourceMedium": "facebook.com / referral",
-      "purchaseRatePct": 0.42,
-      "revenuePerSession": 8.36
-    },
-    {
-      "sessions": 113.0,
-      "activeUsers": 32.0,
-      "engagedSessions": 81.0,
-      "ecommercePurchases": 1.0,
-      "purchaseRevenue": 1667.0,
-      "sourceMedium": "t-mail.centrum.cz / referral",
-      "purchaseRatePct": 0.88,
-      "revenuePerSession": 14.75
-    },
-    {
-      "sessions": 57.0,
-      "activeUsers": 16.0,
-      "engagedSessions": 34.0,
-      "ecommercePurchases": 2.0,
-      "purchaseRevenue": 1535.9,
-      "sourceMedium": "tiande.ecomailapp.cz / referral",
-      "purchaseRatePct": 3.51,
-      "revenuePerSession": 26.95
-    },
-    {
-      "sessions": 7.0,
-      "activeUsers": 7.0,
-      "engagedSessions": 7.0,
-      "ecommercePurchases": 1.0,
-      "purchaseRevenue": 1365.0,
-      "sourceMedium": "centrum.cz / organic",
-      "purchaseRatePct": 14.29,
-      "revenuePerSession": 195.0
-    },
-    {
-      "sessions": 42.0,
-      "activeUsers": 21.0,
-      "engagedSessions": 32.0,
-      "ecommercePurchases": 1.0,
-      "purchaseRevenue": 1355.0,
-      "sourceMedium": "daktela / email",
-      "purchaseRatePct": 2.38,
-      "revenuePerSession": 32.26
-    },
-    {
-      "sessions": 2.0,
-      "activeUsers": 1.0,
-      "engagedSessions": 2.0,
-      "ecommercePurchases": 1.0,
-      "purchaseRevenue": 1057.45,
-      "sourceMedium": "Klaviyo / flow",
-      "purchaseRatePct": 50.0,
-      "revenuePerSession": 528.73
-    },
-    {
-      "sessions": 17.0,
-      "activeUsers": 8.0,
-      "engagedSessions": 13.0,
-      "ecommercePurchases": 1.0,
-      "purchaseRevenue": 980.65,
-      "sourceMedium": "amail.centrum.cz / referral",
-      "purchaseRatePct": 5.88,
-      "revenuePerSession": 57.69
-    },
-    {
-      "sessions": 42.0,
-      "activeUsers": 13.0,
-      "engagedSessions": 38.0,
-      "ecommercePurchases": 1.0,
-      "purchaseRevenue": 856.41,
-      "sourceMedium": "fazole.cz / referral",
-      "purchaseRatePct": 2.38,
-      "revenuePerSession": 20.39
-    },
-    {
-      "sessions": 10.0,
-      "activeUsers": 6.0,
-      "engagedSessions": 10.0,
-      "ecommercePurchases": 1.0,
-      "purchaseRevenue": 848.0,
-      "sourceMedium": "email.tiscali.cz / referral",
-      "purchaseRatePct": 10.0,
-      "revenuePerSession": 84.8
-    },
-    {
-      "sessions": 201.0,
-      "activeUsers": 102.0,
-      "engagedSessions": 163.0,
+      "sessions": 436.0,
+      "activeUsers": 217.0,
+      "engagedSessions": 303.0,
       "ecommercePurchases": 14.0,
-      "purchaseRevenue": 735.36,
-      "sourceMedium": "kralovstvi-tiande.cz / referral",
-      "purchaseRatePct": 6.97,
-      "revenuePerSession": 3.66
+      "purchaseRevenue": 15043.0,
+      "sourceMedium": "l.facebook.com / referral",
+      "purchaseRatePct": 3.21,
+      "revenuePerSession": 34.5
     },
     {
-      "sessions": 17.0,
-      "activeUsers": 9.0,
-      "engagedSessions": 16.0,
-      "ecommercePurchases": 1.0,
-      "purchaseRevenue": 462.41,
-      "sourceMedium": "vmail.centrum.cz / referral",
-      "purchaseRatePct": 5.88,
-      "revenuePerSession": 27.2
+      "sessions": 443.0,
+      "activeUsers": 339.0,
+      "engagedSessions": 240.0,
+      "ecommercePurchases": 11.0,
+      "purchaseRevenue": 10560.48,
+      "sourceMedium": "m.facebook.com / referral",
+      "purchaseRatePct": 2.48,
+      "revenuePerSession": 23.84
     },
     {
-      "sessions": 2.0,
-      "activeUsers": 1.0,
-      "engagedSessions": 2.0,
-      "ecommercePurchases": 1.0,
-      "purchaseRevenue": 304.98,
-      "sourceMedium": "duckduckgo / organic",
-      "purchaseRatePct": 50.0,
-      "revenuePerSession": 152.49
+      "sessions": 49.0,
+      "activeUsers": 15.0,
+      "engagedSessions": 42.0,
+      "ecommercePurchases": 4.0,
+      "purchaseRevenue": 8833.0,
+      "sourceMedium": "funnelkit / email",
+      "purchaseRatePct": 8.16,
+      "revenuePerSession": 180.27
     },
     {
-      "sessions": 28.0,
-      "activeUsers": 19.0,
-      "engagedSessions": 23.0,
-      "ecommercePurchases": 1.0,
-      "purchaseRevenue": 304.28,
-      "sourceMedium": "search.seznam.cz / ppd",
-      "purchaseRatePct": 3.57,
-      "revenuePerSession": 10.87
+      "sessions": 83.0,
+      "activeUsers": 30.0,
+      "engagedSessions": 59.0,
+      "ecommercePurchases": 5.0,
+      "purchaseRevenue": 6495.41,
+      "sourceMedium": "incomaker / email",
+      "purchaseRatePct": 6.02,
+      "revenuePerSession": 78.26
     },
     {
       "sessions": 40.0,
-      "activeUsers": 15.0,
-      "engagedSessions": 27.0,
+      "activeUsers": 17.0,
+      "engagedSessions": 33.0,
+      "ecommercePurchases": 3.0,
+      "purchaseRevenue": 5124.0,
+      "sourceMedium": "daktela / email",
+      "purchaseRatePct": 7.5,
+      "revenuePerSession": 128.1
+    },
+    {
+      "sessions": 110.0,
+      "activeUsers": 41.0,
+      "engagedSessions": 75.0,
+      "ecommercePurchases": 4.0,
+      "purchaseRevenue": 3512.73,
+      "sourceMedium": "(data not available)",
+      "purchaseRatePct": 3.64,
+      "revenuePerSession": 31.93
+    },
+    {
+      "sessions": 107.0,
+      "activeUsers": 35.0,
+      "engagedSessions": 80.0,
+      "ecommercePurchases": 3.0,
+      "purchaseRevenue": 3117.65,
+      "sourceMedium": "t-mail.centrum.cz / referral",
+      "purchaseRatePct": 2.8,
+      "revenuePerSession": 29.14
+    },
+    {
+      "sessions": 291.0,
+      "activeUsers": 232.0,
+      "engagedSessions": 205.0,
       "ecommercePurchases": 1.0,
-      "purchaseRevenue": 249.98,
-      "sourceMedium": "univerzita.kralovstvi-tiande.cloud / referral",
-      "purchaseRatePct": 2.5,
-      "revenuePerSession": 6.25
+      "purchaseRevenue": 3050.0,
+      "sourceMedium": "facebook.com / referral",
+      "purchaseRatePct": 0.34,
+      "revenuePerSession": 10.48
+    },
+    {
+      "sessions": 23.0,
+      "activeUsers": 15.0,
+      "engagedSessions": 18.0,
+      "ecommercePurchases": 2.0,
+      "purchaseRevenue": 2968.0,
+      "sourceMedium": "yahoo / organic",
+      "purchaseRatePct": 8.7,
+      "revenuePerSession": 129.04
+    },
+    {
+      "sessions": 54.0,
+      "activeUsers": 17.0,
+      "engagedSessions": 47.0,
+      "ecommercePurchases": 4.0,
+      "purchaseRevenue": 2952.91,
+      "sourceMedium": "ntp.msn.com / referral",
+      "purchaseRatePct": 7.41,
+      "revenuePerSession": 54.68
+    },
+    {
+      "sessions": 23.0,
+      "activeUsers": 9.0,
+      "engagedSessions": 18.0,
+      "ecommercePurchases": 2.0,
+      "purchaseRevenue": 2832.41,
+      "sourceMedium": "search.seznam.cz / ppd",
+      "purchaseRatePct": 8.7,
+      "revenuePerSession": 123.15
+    },
+    {
+      "sessions": 20.0,
+      "activeUsers": 12.0,
+      "engagedSessions": 13.0,
+      "ecommercePurchases": 1.0,
+      "purchaseRevenue": 2802.0,
+      "sourceMedium": "Unassigned",
+      "purchaseRatePct": 5.0,
+      "revenuePerSession": 140.1
+    },
+    {
+      "sessions": 30.0,
+      "activeUsers": 8.0,
+      "engagedSessions": 24.0,
+      "ecommercePurchases": 5.0,
+      "purchaseRevenue": 2367.06,
+      "sourceMedium": "twisto.cz / referral",
+      "purchaseRatePct": 16.67,
+      "revenuePerSession": 78.9
+    },
+    {
+      "sessions": 5.0,
+      "activeUsers": 3.0,
+      "engagedSessions": 4.0,
+      "ecommercePurchases": 1.0,
+      "purchaseRevenue": 2262.0,
+      "sourceMedium": "intimni-myci-prostredky.heureka.cz / referral",
+      "purchaseRatePct": 20.0,
+      "revenuePerSession": 452.4
+    },
+    {
+      "sessions": 23.0,
+      "activeUsers": 8.0,
+      "engagedSessions": 14.0,
+      "ecommercePurchases": 1.0,
+      "purchaseRevenue": 2192.0,
+      "sourceMedium": "tiande.ecomailapp.cz / referral",
+      "purchaseRatePct": 4.35,
+      "revenuePerSession": 95.3
+    },
+    {
+      "sessions": 18.0,
+      "activeUsers": 7.0,
+      "engagedSessions": 13.0,
+      "ecommercePurchases": 1.0,
+      "purchaseRevenue": 1698.0,
+      "sourceMedium": "ai.easy2go.online / referral",
+      "purchaseRatePct": 5.56,
+      "revenuePerSession": 94.33
     },
     {
       "sessions": 1.0,
       "activeUsers": 1.0,
       "engagedSessions": 1.0,
       "ecommercePurchases": 1.0,
-      "purchaseRevenue": 216.28,
-      "sourceMedium": "pece-o-ruce-a-nehty.heureka.cz / referral",
+      "purchaseRevenue": 1479.0,
+      "sourceMedium": "f-email / email",
       "purchaseRatePct": 100.0,
-      "revenuePerSession": 216.28
+      "revenuePerSession": 1479.0
+    },
+    {
+      "sessions": 9.0,
+      "activeUsers": 7.0,
+      "engagedSessions": 5.0,
+      "ecommercePurchases": 1.0,
+      "purchaseRevenue": 1340.45,
+      "sourceMedium": "tnde.cz / referral",
+      "purchaseRatePct": 11.11,
+      "revenuePerSession": 148.94
+    },
+    {
+      "sessions": 9.0,
+      "activeUsers": 6.0,
+      "engagedSessions": 9.0,
+      "ecommercePurchases": 1.0,
+      "purchaseRevenue": 1255.0,
+      "sourceMedium": "email.tiscali.cz / referral",
+      "purchaseRatePct": 11.11,
+      "revenuePerSession": 139.44
+    },
+    {
+      "sessions": 7.0,
+      "activeUsers": 2.0,
+      "engagedSessions": 2.0,
+      "ecommercePurchases": 1.0,
+      "purchaseRevenue": 1206.0,
+      "sourceMedium": "t-amail.centrum.cz / referral",
+      "purchaseRatePct": 14.29,
+      "revenuePerSession": 172.29
+    },
+    {
+      "sessions": 172.0,
+      "activeUsers": 91.0,
+      "engagedSessions": 132.0,
+      "ecommercePurchases": 14.0,
+      "purchaseRevenue": 841.85,
+      "sourceMedium": "kralovstvi-tiande.cz / referral",
+      "purchaseRatePct": 8.14,
+      "revenuePerSession": 4.89
+    },
+    {
+      "sessions": 8.0,
+      "activeUsers": 1.0,
+      "engagedSessions": 7.0,
+      "ecommercePurchases": 1.0,
+      "purchaseRevenue": 797.0,
+      "sourceMedium": "facebook / ads",
+      "purchaseRatePct": 12.5,
+      "revenuePerSession": 99.62
+    },
+    {
+      "sessions": 3.0,
+      "activeUsers": 1.0,
+      "engagedSessions": 2.0,
+      "ecommercePurchases": 1.0,
+      "purchaseRevenue": 762.45,
+      "sourceMedium": "ecpaper / catalogue",
+      "purchaseRatePct": 33.33,
+      "revenuePerSession": 254.15
+    },
+    {
+      "sessions": 4.0,
+      "activeUsers": 3.0,
+      "engagedSessions": 4.0,
+      "ecommercePurchases": 2.0,
+      "purchaseRevenue": 552.98,
+      "sourceMedium": "ostatni-kosmeticke-pomucky.heureka.cz / referral",
+      "purchaseRatePct": 50.0,
+      "revenuePerSession": 138.25
+    },
+    {
+      "sessions": 5.0,
+      "activeUsers": 3.0,
+      "engagedSessions": 3.0,
+      "ecommercePurchases": 1.0,
+      "purchaseRevenue": 330.0,
+      "sourceMedium": "duckduckgo / organic",
+      "purchaseRatePct": 20.0,
+      "revenuePerSession": 66.0
+    },
+    {
+      "sessions": 36.0,
+      "activeUsers": 16.0,
+      "engagedSessions": 31.0,
+      "ecommercePurchases": 2.0,
+      "purchaseRevenue": 132.45,
+      "sourceMedium": "link.azet.sk / referral",
+      "purchaseRatePct": 5.56,
+      "revenuePerSession": 3.68
+    },
+    {
+      "sessions": 5.0,
+      "activeUsers": 4.0,
+      "engagedSessions": 5.0,
+      "ecommercePurchases": 2.0,
+      "purchaseRevenue": 75.15,
+      "sourceMedium": "gate.thepay.cz / referral",
+      "purchaseRatePct": 40.0,
+      "revenuePerSession": 15.03
+    },
+    {
+      "sessions": 2.0,
+      "activeUsers": 2.0,
+      "engagedSessions": 2.0,
+      "ecommercePurchases": 1.0,
+      "purchaseRevenue": 49.65,
+      "sourceMedium": "search.brave.com / referral",
+      "purchaseRatePct": 50.0,
+      "revenuePerSession": 24.82
+    },
+    {
+      "sessions": 3.0,
+      "activeUsers": 2.0,
+      "engagedSessions": 3.0,
+      "ecommercePurchases": 1.0,
+      "purchaseRevenue": 37.75,
+      "sourceMedium": "t.postmail.sme.sk / referral",
+      "purchaseRatePct": 33.33,
+      "revenuePerSession": 12.58
+    },
+    {
+      "sessions": 10.0,
+      "activeUsers": 5.0,
+      "engagedSessions": 6.0,
+      "ecommercePurchases": 1.0,
+      "purchaseRevenue": 34.05,
+      "sourceMedium": "fb / cpc",
+      "purchaseRatePct": 10.0,
+      "revenuePerSession": 3.4
+    },
+    {
+      "sessions": 41.0,
+      "activeUsers": 11.0,
+      "engagedSessions": 35.0,
+      "ecommercePurchases": 1.0,
+      "purchaseRevenue": 26.05,
+      "sourceMedium": "mail.centrum.sk / referral",
+      "purchaseRatePct": 2.44,
+      "revenuePerSession": 0.64
+    },
+    {
+      "sessions": 479.0,
+      "activeUsers": 348.0,
+      "engagedSessions": 373.0,
+      "ecommercePurchases": 0.0,
+      "purchaseRevenue": 0.0,
+      "sourceMedium": "lm.facebook.com / referral",
+      "purchaseRatePct": 0.0,
+      "revenuePerSession": 0.0
+    },
+    {
+      "sessions": 40.0,
+      "activeUsers": 21.0,
+      "engagedSessions": 29.0,
+      "ecommercePurchases": 0.0,
+      "purchaseRevenue": 0.0,
+      "sourceMedium": "univerzita.kralovstvi-tiande.cloud / referral",
+      "purchaseRatePct": 0.0,
+      "revenuePerSession": 0.0
+    },
+    {
+      "sessions": 33.0,
+      "activeUsers": 9.0,
+      "engagedSessions": 26.0,
+      "ecommercePurchases": 0.0,
+      "purchaseRevenue": 0.0,
+      "sourceMedium": "fazole.cz / referral",
+      "purchaseRatePct": 0.0,
+      "revenuePerSession": 0.0
     },
     {
       "sessions": 21.0,
-      "activeUsers": 9.0,
-      "engagedSessions": 20.0,
-      "ecommercePurchases": 1.0,
-      "purchaseRevenue": 54.75,
-      "sourceMedium": "t-mail.centrum.sk / referral",
-      "purchaseRatePct": 4.76,
-      "revenuePerSession": 2.61
-    },
-    {
-      "sessions": 27.0,
-      "activeUsers": 8.0,
-      "engagedSessions": 23.0,
-      "ecommercePurchases": 1.0,
-      "purchaseRevenue": 24.65,
-      "sourceMedium": "link.azet.sk / referral",
-      "purchaseRatePct": 3.7,
-      "revenuePerSession": 0.91
-    },
-    {
-      "sessions": 163.0,
-      "activeUsers": 123.0,
-      "engagedSessions": 98.0,
-      "ecommercePurchases": 0.0,
-      "purchaseRevenue": 0.0,
-      "sourceMedium": "adventni-kalendar / email",
-      "purchaseRatePct": 0.0,
-      "revenuePerSession": 0.0
-    },
-    {
-      "sessions": 75.0,
-      "activeUsers": 22.0,
-      "engagedSessions": 53.0,
-      "ecommercePurchases": 0.0,
-      "purchaseRevenue": 0.0,
-      "sourceMedium": "(data not available)",
-      "purchaseRatePct": 0.0,
-      "revenuePerSession": 0.0
-    },
-    {
-      "sessions": 45.0,
-      "activeUsers": 16.0,
-      "engagedSessions": 35.0,
-      "ecommercePurchases": 0.0,
-      "purchaseRevenue": 0.0,
-      "sourceMedium": "funnelkit / email",
-      "purchaseRatePct": 0.0,
-      "revenuePerSession": 0.0
-    },
-    {
-      "sessions": 22.0,
-      "activeUsers": 16.0,
-      "engagedSessions": 17.0,
+      "activeUsers": 14.0,
+      "engagedSessions": 11.0,
       "ecommercePurchases": 0.0,
       "purchaseRevenue": 0.0,
       "sourceMedium": "l.instagram.com / referral",
@@ -1030,109 +1080,39 @@
       "revenuePerSession": 0.0
     },
     {
-      "sessions": 19.0,
-      "activeUsers": 13.0,
+      "sessions": 17.0,
+      "activeUsers": 8.0,
+      "engagedSessions": 17.0,
+      "ecommercePurchases": 0.0,
+      "purchaseRevenue": 0.0,
+      "sourceMedium": "Klaviyo / campaign",
+      "purchaseRatePct": 0.0,
+      "revenuePerSession": 0.0
+    },
+    {
+      "sessions": 16.0,
+      "activeUsers": 7.0,
       "engagedSessions": 14.0,
       "ecommercePurchases": 0.0,
       "purchaseRevenue": 0.0,
-      "sourceMedium": "chatgpt.com / ai-assistant",
+      "sourceMedium": "vmail.centrum.cz / referral",
       "purchaseRatePct": 0.0,
       "revenuePerSession": 0.0
     },
     {
-      "sessions": 13.0,
-      "activeUsers": 8.0,
-      "engagedSessions": 6.0,
-      "ecommercePurchases": 0.0,
-      "purchaseRevenue": 0.0,
-      "sourceMedium": "tnde.cz / referral",
-      "purchaseRatePct": 0.0,
-      "revenuePerSession": 0.0
-    },
-    {
-      "sessions": 24.0,
-      "activeUsers": 4.0,
-      "engagedSessions": 18.0,
-      "ecommercePurchases": 0.0,
-      "purchaseRevenue": 0.0,
-      "sourceMedium": "pmail.centrum.sk / referral",
-      "purchaseRatePct": 0.0,
-      "revenuePerSession": 0.0
-    },
-    {
-      "sessions": 12.0,
-      "activeUsers": 1.0,
-      "engagedSessions": 7.0,
-      "ecommercePurchases": 0.0,
-      "purchaseRevenue": 0.0,
-      "sourceMedium": "slevovykupon.net / referral",
-      "purchaseRatePct": 0.0,
-      "revenuePerSession": 0.0
-    },
-    {
-      "sessions": 10.0,
-      "activeUsers": 4.0,
-      "engagedSessions": 7.0,
-      "ecommercePurchases": 0.0,
-      "purchaseRevenue": 0.0,
-      "sourceMedium": "ai.easy2go.online / referral",
-      "purchaseRatePct": 0.0,
-      "revenuePerSession": 0.0
-    },
-    {
-      "sessions": 24.0,
-      "activeUsers": 6.0,
-      "engagedSessions": 23.0,
-      "ecommercePurchases": 0.0,
-      "purchaseRevenue": 0.0,
-      "sourceMedium": "mail.centrum.sk / referral",
-      "purchaseRatePct": 0.0,
-      "revenuePerSession": 0.0
-    },
-    {
-      "sessions": 8.0,
-      "activeUsers": 3.0,
-      "engagedSessions": 7.0,
-      "ecommercePurchases": 0.0,
-      "purchaseRevenue": 0.0,
-      "sourceMedium": "t-amail.centrum.cz / referral",
-      "purchaseRatePct": 0.0,
-      "revenuePerSession": 0.0
-    },
-    {
-      "sessions": 7.0,
-      "activeUsers": 4.0,
-      "engagedSessions": 5.0,
-      "ecommercePurchases": 0.0,
-      "purchaseRevenue": 0.0,
-      "sourceMedium": "cdn.kralovstvi-tiande.cloud / referral",
-      "purchaseRatePct": 0.0,
-      "revenuePerSession": 0.0
-    },
-    {
-      "sessions": 7.0,
+      "sessions": 14.0,
       "activeUsers": 5.0,
-      "engagedSessions": 6.0,
+      "engagedSessions": 11.0,
       "ecommercePurchases": 0.0,
       "purchaseRevenue": 0.0,
-      "sourceMedium": "gemini.google.com / ai-assistant",
+      "sourceMedium": "amail.centrum.cz / referral",
       "purchaseRatePct": 0.0,
       "revenuePerSession": 0.0
     },
     {
-      "sessions": 7.0,
-      "activeUsers": 3.0,
-      "engagedSessions": 3.0,
-      "ecommercePurchases": 0.0,
-      "purchaseRevenue": 0.0,
-      "sourceMedium": "teams.public.onecdn.static.microsoft / referral",
-      "purchaseRatePct": 0.0,
-      "revenuePerSession": 0.0
-    },
-    {
-      "sessions": 7.0,
-      "activeUsers": 4.0,
-      "engagedSessions": 6.0,
+      "sessions": 14.0,
+      "activeUsers": 9.0,
+      "engagedSessions": 8.0,
       "ecommercePurchases": 0.0,
       "purchaseRevenue": 0.0,
       "sourceMedium": "univerzita.kralovstvi-tiande.cz / referral",
@@ -1140,29 +1120,29 @@
       "revenuePerSession": 0.0
     },
     {
-      "sessions": 6.0,
-      "activeUsers": 2.0,
-      "engagedSessions": 4.0,
+      "sessions": 12.0,
+      "activeUsers": 8.0,
+      "engagedSessions": 6.0,
       "ecommercePurchases": 0.0,
       "purchaseRevenue": 0.0,
-      "sourceMedium": "ostatni-kosmeticke-pomucky.heureka.cz / referral",
+      "sourceMedium": "adventni-kalendar / email",
       "purchaseRatePct": 0.0,
       "revenuePerSession": 0.0
     },
     {
-      "sessions": 5.0,
-      "activeUsers": 3.0,
-      "engagedSessions": 5.0,
+      "sessions": 12.0,
+      "activeUsers": 1.0,
+      "engagedSessions": 9.0,
       "ecommercePurchases": 0.0,
       "purchaseRevenue": 0.0,
-      "sourceMedium": "kralovstvi-tiande.typeform.com / referral",
+      "sourceMedium": "kralovstvitiande.daktela.com / referral",
       "purchaseRatePct": 0.0,
       "revenuePerSession": 0.0
     },
     {
-      "sessions": 5.0,
-      "activeUsers": 3.0,
-      "engagedSessions": 5.0,
+      "sessions": 12.0,
+      "activeUsers": 4.0,
+      "engagedSessions": 10.0,
       "ecommercePurchases": 0.0,
       "purchaseRevenue": 0.0,
       "sourceMedium": "t-vmail.centrum.cz / referral",
@@ -1170,19 +1150,109 @@
       "revenuePerSession": 0.0
     },
     {
-      "sessions": 5.0,
-      "activeUsers": 1.0,
-      "engagedSessions": 3.0,
+      "sessions": 10.0,
+      "activeUsers": 4.0,
+      "engagedSessions": 6.0,
       "ecommercePurchases": 0.0,
       "purchaseRevenue": 0.0,
-      "sourceMedium": "zlevni.to / referral",
+      "sourceMedium": "kralovstvi-tiande.typeform.com / referral",
       "purchaseRatePct": 0.0,
       "revenuePerSession": 0.0
     },
     {
-      "sessions": 5.0,
+      "sessions": 6.0,
       "activeUsers": 4.0,
+      "engagedSessions": 4.0,
+      "ecommercePurchases": 0.0,
+      "purchaseRevenue": 0.0,
+      "sourceMedium": "cdn.kralovstvi-tiande.cloud / referral",
+      "purchaseRatePct": 0.0,
+      "revenuePerSession": 0.0
+    },
+    {
+      "sessions": 6.0,
+      "activeUsers": 1.0,
+      "engagedSessions": 1.0,
+      "ecommercePurchases": 0.0,
+      "purchaseRevenue": 0.0,
+      "sourceMedium": "heureka.cz / referral",
+      "purchaseRatePct": 0.0,
+      "revenuePerSession": 0.0
+    },
+    {
+      "sessions": 6.0,
+      "activeUsers": 1.0,
+      "engagedSessions": 4.0,
+      "ecommercePurchases": 0.0,
+      "purchaseRevenue": 0.0,
+      "sourceMedium": "tagassistant.google.com / referral",
+      "purchaseRatePct": 0.0,
+      "revenuePerSession": 0.0
+    },
+    {
+      "sessions": 17.0,
+      "activeUsers": 4.0,
+      "engagedSessions": 12.0,
+      "ecommercePurchases": 0.0,
+      "purchaseRevenue": 0.0,
+      "sourceMedium": "pmail.centrum.sk / referral",
+      "purchaseRatePct": 0.0,
+      "revenuePerSession": 0.0
+    },
+    {
+      "sessions": 6.0,
+      "activeUsers": 6.0,
       "engagedSessions": 5.0,
+      "ecommercePurchases": 0.0,
+      "purchaseRevenue": 0.0,
+      "sourceMedium": "chatgpt.com / ai-assistant",
+      "purchaseRatePct": 0.0,
+      "revenuePerSession": 0.0
+    },
+    {
+      "sessions": 4.0,
+      "activeUsers": 2.0,
+      "engagedSessions": 3.0,
+      "ecommercePurchases": 0.0,
+      "purchaseRevenue": 0.0,
+      "sourceMedium": "secureurl.ukr.net / referral",
+      "purchaseRatePct": 0.0,
+      "revenuePerSession": 0.0
+    },
+    {
+      "sessions": 4.0,
+      "activeUsers": 2.0,
+      "engagedSessions": 2.0,
+      "ecommercePurchases": 0.0,
+      "purchaseRevenue": 0.0,
+      "sourceMedium": "slevovykupon.net / referral",
+      "purchaseRatePct": 0.0,
+      "revenuePerSession": 0.0
+    },
+    {
+      "sessions": 3.0,
+      "activeUsers": 2.0,
+      "engagedSessions": 2.0,
+      "ecommercePurchases": 0.0,
+      "purchaseRevenue": 0.0,
+      "sourceMedium": "192.168.68.53:8784 / referral",
+      "purchaseRatePct": 0.0,
+      "revenuePerSession": 0.0
+    },
+    {
+      "sessions": 3.0,
+      "activeUsers": 3.0,
+      "engagedSessions": 3.0,
+      "ecommercePurchases": 0.0,
+      "purchaseRevenue": 0.0,
+      "sourceMedium": "centrum.cz / organic",
+      "purchaseRatePct": 0.0,
+      "revenuePerSession": 0.0
+    },
+    {
+      "sessions": 4.0,
+      "activeUsers": 4.0,
+      "engagedSessions": 4.0,
       "ecommercePurchases": 0.0,
       "purchaseRevenue": 0.0,
       "sourceMedium": "ig / social",
@@ -1190,99 +1260,9 @@
       "revenuePerSession": 0.0
     },
     {
-      "sessions": 4.0,
-      "activeUsers": 3.0,
-      "engagedSessions": 4.0,
-      "ecommercePurchases": 0.0,
-      "purchaseRevenue": 0.0,
-      "sourceMedium": "m.email.tiscali.cz / referral",
-      "purchaseRatePct": 0.0,
-      "revenuePerSession": 0.0
-    },
-    {
-      "sessions": 3.0,
-      "activeUsers": 1.0,
-      "engagedSessions": 3.0,
-      "ecommercePurchases": 0.0,
-      "purchaseRevenue": 0.0,
-      "sourceMedium": "account-content.smartemailing.cz / referral",
-      "purchaseRatePct": 0.0,
-      "revenuePerSession": 0.0
-    },
-    {
-      "sessions": 3.0,
-      "activeUsers": 3.0,
-      "engagedSessions": 2.0,
-      "ecommercePurchases": 0.0,
-      "purchaseRevenue": 0.0,
-      "sourceMedium": "ecpaper / catalogue",
-      "purchaseRatePct": 0.0,
-      "revenuePerSession": 0.0
-    },
-    {
-      "sessions": 3.0,
-      "activeUsers": 3.0,
-      "engagedSessions": 3.0,
-      "ecommercePurchases": 0.0,
-      "purchaseRevenue": 0.0,
-      "sourceMedium": "search.brave.com / referral",
-      "purchaseRatePct": 0.0,
-      "revenuePerSession": 0.0
-    },
-    {
-      "sessions": 2.0,
-      "activeUsers": 1.0,
-      "engagedSessions": 2.0,
-      "ecommercePurchases": 0.0,
-      "purchaseRevenue": 0.0,
-      "sourceMedium": "chatgpt.com / organic",
-      "purchaseRatePct": 0.0,
-      "revenuePerSession": 0.0
-    },
-    {
-      "sessions": 2.0,
-      "activeUsers": 1.0,
-      "engagedSessions": 2.0,
-      "ecommercePurchases": 0.0,
-      "purchaseRevenue": 0.0,
-      "sourceMedium": "creditcheck.cz / referral",
-      "purchaseRatePct": 0.0,
-      "revenuePerSession": 0.0
-    },
-    {
-      "sessions": 2.0,
-      "activeUsers": 1.0,
-      "engagedSessions": 1.0,
-      "ecommercePurchases": 0.0,
-      "purchaseRevenue": 0.0,
-      "sourceMedium": "facebook / social",
-      "purchaseRatePct": 0.0,
-      "revenuePerSession": 0.0
-    },
-    {
-      "sessions": 2.0,
-      "activeUsers": 1.0,
-      "engagedSessions": 1.0,
-      "ecommercePurchases": 0.0,
-      "purchaseRevenue": 0.0,
-      "sourceMedium": "facebook / video",
-      "purchaseRatePct": 0.0,
-      "revenuePerSession": 0.0
-    },
-    {
-      "sessions": 2.0,
-      "activeUsers": 1.0,
-      "engagedSessions": 1.0,
-      "ecommercePurchases": 0.0,
-      "purchaseRevenue": 0.0,
-      "sourceMedium": "instagram.com / referral",
-      "purchaseRatePct": 0.0,
-      "revenuePerSession": 0.0
-    },
-    {
-      "sessions": 18.0,
-      "activeUsers": 16.0,
-      "engagedSessions": 17.0,
+      "sessions": 10.0,
+      "activeUsers": 7.0,
+      "engagedSessions": 8.0,
       "ecommercePurchases": 0.0,
       "purchaseRevenue": 0.0,
       "sourceMedium": "modrykonik.sk / referral",
@@ -1291,21 +1271,51 @@
     },
     {
       "sessions": 2.0,
-      "activeUsers": 1.0,
-      "engagedSessions": 1.0,
+      "activeUsers": 0.0,
+      "engagedSessions": 0.0,
       "ecommercePurchases": 0.0,
       "purchaseRevenue": 0.0,
-      "sourceMedium": "naplasti.heureka.cz / referral",
+      "sourceMedium": "Klaviyo / flow",
       "purchaseRatePct": 0.0,
       "revenuePerSession": 0.0
     },
     {
       "sessions": 2.0,
-      "activeUsers": 1.0,
+      "activeUsers": 2.0,
       "engagedSessions": 1.0,
       "ecommercePurchases": 0.0,
       "purchaseRevenue": 0.0,
-      "sourceMedium": "service2.finbricks.com / referral",
+      "sourceMedium": "chatgpt.com) / referral",
+      "purchaseRatePct": 0.0,
+      "revenuePerSession": 0.0
+    },
+    {
+      "sessions": 2.0,
+      "activeUsers": 2.0,
+      "engagedSessions": 2.0,
+      "ecommercePurchases": 0.0,
+      "purchaseRevenue": 0.0,
+      "sourceMedium": "facebook / video",
+      "purchaseRatePct": 0.0,
+      "revenuePerSession": 0.0
+    },
+    {
+      "sessions": 2.0,
+      "activeUsers": 2.0,
+      "engagedSessions": 2.0,
+      "ecommercePurchases": 0.0,
+      "purchaseRevenue": 0.0,
+      "sourceMedium": "gemini.google.com / ai-assistant",
+      "purchaseRatePct": 0.0,
+      "revenuePerSession": 0.0
+    },
+    {
+      "sessions": 2.0,
+      "activeUsers": 2.0,
+      "engagedSessions": 1.0,
+      "ecommercePurchases": 0.0,
+      "purchaseRevenue": 0.0,
+      "sourceMedium": "instagram.com / referral",
       "purchaseRatePct": 0.0,
       "revenuePerSession": 0.0
     },
@@ -1315,27 +1325,57 @@
       "engagedSessions": 2.0,
       "ecommercePurchases": 0.0,
       "purchaseRevenue": 0.0,
-      "sourceMedium": "tiandepraha.webnode.cz / referral",
+      "sourceMedium": "localhost:8866 / referral",
       "purchaseRatePct": 0.0,
       "revenuePerSession": 0.0
     },
     {
       "sessions": 2.0,
       "activeUsers": 1.0,
+      "engagedSessions": 2.0,
+      "ecommercePurchases": 0.0,
+      "purchaseRevenue": 0.0,
+      "sourceMedium": "newsletter / email",
+      "purchaseRatePct": 0.0,
+      "revenuePerSession": 0.0
+    },
+    {
+      "sessions": 2.0,
+      "activeUsers": 2.0,
       "engagedSessions": 1.0,
       "ecommercePurchases": 0.0,
       "purchaseRevenue": 0.0,
-      "sourceMedium": "tiktok.com / referral",
+      "sourceMedium": "webmail-1.nethost.cz / referral",
+      "purchaseRatePct": 0.0,
+      "revenuePerSession": 0.0
+    },
+    {
+      "sessions": 2.0,
+      "activeUsers": 2.0,
+      "engagedSessions": 2.0,
+      "ecommercePurchases": 0.0,
+      "purchaseRevenue": 0.0,
+      "sourceMedium": "zlevni.to / referral",
+      "purchaseRatePct": 0.0,
+      "revenuePerSession": 0.0
+    },
+    {
+      "sessions": 1.0,
+      "activeUsers": 0.0,
+      "engagedSessions": 0.0,
+      "ecommercePurchases": 0.0,
+      "purchaseRevenue": 0.0,
+      "sourceMedium": "1url.cz / referral",
       "purchaseRatePct": 0.0,
       "revenuePerSession": 0.0
     },
     {
       "sessions": 1.0,
       "activeUsers": 1.0,
-      "engagedSessions": 0.0,
+      "engagedSessions": 1.0,
       "ecommercePurchases": 0.0,
       "purchaseRevenue": 0.0,
-      "sourceMedium": "127.0.0.1:8898 / referral",
+      "sourceMedium": "benu.cz / referral",
       "purchaseRatePct": 0.0,
       "revenuePerSession": 0.0
     },
@@ -1352,7 +1392,7 @@
     {
       "sessions": 1.0,
       "activeUsers": 1.0,
-      "engagedSessions": 1.0,
+      "engagedSessions": 0.0,
       "ecommercePurchases": 0.0,
       "purchaseRevenue": 0.0,
       "sourceMedium": "fb / paid",
@@ -1361,11 +1401,11 @@
     },
     {
       "sessions": 1.0,
-      "activeUsers": 0.0,
-      "engagedSessions": 0.0,
+      "activeUsers": 1.0,
+      "engagedSessions": 1.0,
       "ecommercePurchases": 0.0,
       "purchaseRevenue": 0.0,
-      "sourceMedium": "mail.google.com / referral",
+      "sourceMedium": "m.email.tiscali.cz / referral",
       "purchaseRatePct": 0.0,
       "revenuePerSession": 0.0
     },
@@ -1375,27 +1415,7 @@
       "engagedSessions": 1.0,
       "ecommercePurchases": 0.0,
       "purchaseRevenue": 0.0,
-      "sourceMedium": "mamaguru.cz / referral",
-      "purchaseRatePct": 0.0,
-      "revenuePerSession": 0.0
-    },
-    {
-      "sessions": 1.0,
-      "activeUsers": 1.0,
-      "engagedSessions": 1.0,
-      "ecommercePurchases": 0.0,
-      "purchaseRevenue": 0.0,
-      "sourceMedium": "mobile.facebook.com / referral",
-      "purchaseRatePct": 0.0,
-      "revenuePerSession": 0.0
-    },
-    {
-      "sessions": 1.0,
-      "activeUsers": 1.0,
-      "engagedSessions": 1.0,
-      "ecommercePurchases": 0.0,
-      "purchaseRevenue": 0.0,
-      "sourceMedium": "newsletter / email",
+      "sourceMedium": "mojekorenizivota.com / referral",
       "purchaseRatePct": 0.0,
       "revenuePerSession": 0.0
     },
@@ -1405,13 +1425,23 @@
       "engagedSessions": 0.0,
       "ecommercePurchases": 0.0,
       "purchaseRevenue": 0.0,
-      "sourceMedium": "renatakralova.cz / referral",
+      "sourceMedium": "perplexity / (not set)",
       "purchaseRatePct": 0.0,
       "revenuePerSession": 0.0
     },
     {
       "sessions": 1.0,
       "activeUsers": 1.0,
+      "engagedSessions": 1.0,
+      "ecommercePurchases": 0.0,
+      "purchaseRevenue": 0.0,
+      "sourceMedium": "sampony.heureka.cz / referral",
+      "purchaseRatePct": 0.0,
+      "revenuePerSession": 0.0
+    },
+    {
+      "sessions": 1.0,
+      "activeUsers": 0.0,
       "engagedSessions": 1.0,
       "ecommercePurchases": 0.0,
       "purchaseRevenue": 0.0,
@@ -1420,62 +1450,22 @@
       "revenuePerSession": 0.0
     },
     {
-      "sessions": 1.0,
-      "activeUsers": 1.0,
-      "engagedSessions": 1.0,
-      "ecommercePurchases": 0.0,
-      "purchaseRevenue": 0.0,
-      "sourceMedium": "webmail-1.nethost.cz / referral",
-      "purchaseRatePct": 0.0,
-      "revenuePerSession": 0.0
-    },
-    {
-      "sessions": 10.0,
+      "sessions": 16.0,
       "activeUsers": 6.0,
-      "engagedSessions": 6.0,
+      "engagedSessions": 14.0,
       "ecommercePurchases": 0.0,
       "purchaseRevenue": 0.0,
-      "sourceMedium": "fb / cpc",
+      "sourceMedium": "t-mail.centrum.sk / referral",
       "purchaseRatePct": 0.0,
       "revenuePerSession": 0.0
     },
     {
-      "sessions": 9.0,
-      "activeUsers": 3.0,
-      "engagedSessions": 4.0,
+      "sessions": 4.0,
+      "activeUsers": 2.0,
+      "engagedSessions": 1.0,
       "ecommercePurchases": 0.0,
       "purchaseRevenue": 0.0,
       "sourceMedium": "an / cpc",
-      "purchaseRatePct": 0.0,
-      "revenuePerSession": 0.0
-    },
-    {
-      "sessions": 2.0,
-      "activeUsers": 2.0,
-      "engagedSessions": 2.0,
-      "ecommercePurchases": 0.0,
-      "purchaseRevenue": 0.0,
-      "sourceMedium": "gate.thepay.cz / referral",
-      "purchaseRatePct": 0.0,
-      "revenuePerSession": 0.0
-    },
-    {
-      "sessions": 1.0,
-      "activeUsers": 1.0,
-      "engagedSessions": 1.0,
-      "ecommercePurchases": 0.0,
-      "purchaseRevenue": 0.0,
-      "sourceMedium": "l.meta.ai / referral",
-      "purchaseRatePct": 0.0,
-      "revenuePerSession": 0.0
-    },
-    {
-      "sessions": 1.0,
-      "activeUsers": 1.0,
-      "engagedSessions": 1.0,
-      "ecommercePurchases": 0.0,
-      "purchaseRevenue": 0.0,
-      "sourceMedium": "lusis.sk / referral",
       "purchaseRatePct": 0.0,
       "revenuePerSession": 0.0
     }
@@ -1488,12 +1478,12 @@
       "note": "Explicit AI referrals jsou tvrdě měřené. Assistant-like a organic/direct proxy jsou trendové bucketi, ne absolutní pravda."
     },
     "summary": {
-      "explicitAiSessions7d": 29,
-      "assistantLikeSessions7d": 506,
-      "proxyTransactions30d": 2227,
-      "explicitAiRevenue30dInfluenced": 1295.21,
-      "assistantLikeRevenue30dInfluenced": 254732.25,
-      "proxyRevenue30dInfluenced": 3132536.14
+      "explicitAiSessions7d": 12,
+      "assistantLikeSessions7d": 448,
+      "proxyTransactions30d": 2168,
+      "explicitAiRevenue30dInfluenced": 1301.29,
+      "assistantLikeRevenue30dInfluenced": 222796.55,
+      "proxyRevenue30dInfluenced": 2903828.05
     },
     "buckets": [
       {
@@ -1501,68 +1491,68 @@
         "label": "Explicitní AI referral",
         "confidence": "high",
         "description": "Referrer je přímo z AI nástroje typu ChatGPT nebo Perplexity.",
-        "sessions7d": 29,
-        "activeUsers7d": 20,
+        "sessions7d": 12,
+        "activeUsers7d": 11,
         "purchases7d": 0.0,
         "revenue7d": 0.0,
-        "transactions30dLastClick": 6,
-        "revenue30dLastClick": 4402.6,
+        "transactions30dLastClick": 4,
+        "revenue30dLastClick": 4267.77,
         "transactions30dInfluenced": 1,
-        "revenue30dInfluenced": 1295.21,
+        "revenue30dInfluenced": 1301.29,
         "topSessionSources7d": [
           {
             "label": "chatgpt.com / ai-assistant",
-            "value": 19.0
+            "value": 6.0
+          },
+          {
+            "label": "chatgpt.com) / referral",
+            "value": 2.0
           },
           {
             "label": "gemini.google.com / ai-assistant",
-            "value": 7.0
-          },
-          {
-            "label": "chatgpt.com / organic",
             "value": 2.0
           },
           {
             "label": "chatgpt.com / referral",
+            "value": 1.0
+          },
+          {
+            "label": "perplexity / (not set)",
             "value": 1.0
           }
         ],
         "topLastClickSources30d": [
           {
             "label": "gemini.google.com / ai-assistant",
-            "value": 2481.36
+            "value": 2493.0
           },
           {
             "label": "chatgpt.com / ai-assistant",
-            "value": 1921.24
+            "value": 1774.77
           }
         ],
         "topInfluenceSources30d": [
           {
             "label": "chatgpt.com / ai-assistant",
-            "value": 1295.21
+            "value": 1301.29
           }
         ],
         "topLandingPages30d": [
           {
             "label": "/funkcni-komplex-piaoliang_z2275/",
-            "value": 2590.42
+            "value": 2602.58
           },
           {
             "label": "/objednavka/3684126/platba",
-            "value": 2481.36
+            "value": 2493.0
           },
           {
             "label": "/prihlaseni/",
-            "value": 411.05
-          },
-          {
-            "label": "/",
-            "value": 154.81
+            "value": 412.98
           },
           {
             "label": "/kosik/doprava-platba/",
-            "value": 60.17
+            "value": 60.5
           }
         ]
       },
@@ -1571,64 +1561,64 @@
         "label": "Pravděpodobný assistant / Bing vstup",
         "confidence": "medium",
         "description": "Zdroje, které často souvisí s Copilotem, Bingem nebo assistant vrstvou, ale nejsou stoprocentní důkaz.",
-        "sessions7d": 506,
-        "activeUsers7d": 263,
-        "purchases7d": 45.0,
-        "revenue7d": 54993.09,
-        "transactions30dLastClick": 355,
-        "revenue30dLastClick": 567841.92,
-        "transactions30dInfluenced": 172,
-        "revenue30dInfluenced": 254732.25,
+        "sessions7d": 448,
+        "activeUsers7d": 210,
+        "purchases7d": 36.0,
+        "revenue7d": 37509.27,
+        "transactions30dLastClick": 307,
+        "revenue30dLastClick": 458255.82,
+        "transactions30dInfluenced": 152,
+        "revenue30dInfluenced": 222796.55,
         "topSessionSources7d": [
           {
             "label": "bing / organic",
-            "value": 455.0
+            "value": 394.0
           },
           {
             "label": "ntp.msn.com / referral",
-            "value": 51.0
+            "value": 54.0
           }
         ],
         "topLastClickSources30d": [
           {
             "label": "bing / organic",
-            "value": 502682.06
+            "value": 409250.45
           },
           {
             "label": "ntp.msn.com / referral",
-            "value": 65159.86
+            "value": 49005.37
           }
         ],
         "topInfluenceSources30d": [
           {
             "label": "bing / organic",
-            "value": 235700.79
+            "value": 203582.68
           },
           {
             "label": "ntp.msn.com / referral",
-            "value": 19031.46
+            "value": 19213.87
           }
         ],
         "topLandingPages30d": [
           {
             "label": "/",
-            "value": 344461.08
+            "value": 302991.36
           },
           {
             "label": "/kosik/",
-            "value": 22178.72
-          },
-          {
-            "label": "/clanek/928/konecne-vam-je-muzeme-prozradit-2-novinky-kralovskych-rozmeru/",
-            "value": 12783.46
-          },
-          {
-            "label": "/more-slev/",
-            "value": 11079.03
+            "value": 17910.6
           },
           {
             "label": "/?backlink=",
-            "value": 10353.43
+            "value": 9025.0
+          },
+          {
+            "label": "/more-slev/",
+            "value": 8999.0
+          },
+          {
+            "label": "/objednavka/3678537/platba",
+            "value": 7176.0
           }
         ]
       },
@@ -1641,60 +1631,60 @@
         "activeUsers7d": 0,
         "purchases7d": 0.0,
         "revenue7d": 0.0,
-        "transactions30dLastClick": 675,
-        "revenue30dLastClick": 871371.18,
-        "transactions30dInfluenced": 2227,
-        "revenue30dInfluenced": 3132536.14,
+        "transactions30dLastClick": 622,
+        "revenue30dLastClick": 776023.36,
+        "transactions30dInfluenced": 2168,
+        "revenue30dInfluenced": 2903828.05,
         "topSessionSources7d": [],
         "topLastClickSources30d": [
           {
             "label": "(direct) / (none)",
-            "value": 785448.64
+            "value": 700649.06
           },
           {
             "label": "google / organic",
-            "value": 85922.54
+            "value": 75374.3
           }
         ],
         "topInfluenceSources30d": [
           {
             "label": "(direct) / (none)",
-            "value": 3011311.07
+            "value": 2798519.22
           },
           {
             "label": "google / organic",
-            "value": 121225.07
+            "value": 105308.83
           }
         ],
         "topLandingPages30d": [
           {
             "label": "/clanek/928/konecne-vam-je-muzeme-prozradit-2-novinky-kralovskych-rozmeru/",
-            "value": 1049634.45
+            "value": 987144.21
           },
           {
             "label": "/black-friday/?vip=1",
-            "value": 426260.05
+            "value": 318020.2
           },
           {
             "label": "/more-slev/",
-            "value": 160445.72
+            "value": 130155.87
+          },
+          {
+            "label": "/adventni-kalendar/",
+            "value": 99153.76
           },
           {
             "label": "/vlozky-intimni-hygiena/",
-            "value": 87535.03
-          },
-          {
-            "label": "/black-friday/",
-            "value": 84956.78
+            "value": 86163.85
           }
         ]
       }
     ]
   },
   "purchaseJourneyWindow": {
-    "dateFrom": "2026-11-14",
-    "dateTo": "2026-12-13",
-    "transactions": 13548,
-    "purchaseRevenue": 19446277.23
+    "dateFrom": "2026-11-19",
+    "dateTo": "2026-12-18",
+    "transactions": 12811,
+    "purchaseRevenue": 17415109.71
   }
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T09:01:25.360539+01:00",
+  "generatedAt": "2026-12-19T12:40:23.744524+01:00",
   "source": {
     "status": "live_report",
     "message": "Měsíční finance se tahají přímo z ABRA reportu Výkaz hospodaření za měsíc za všechna střediska. Cash a závazky jsou také live z ABRA API."
@@ -169,18 +169,18 @@
     {
       "label": "8/2026",
       "revenue": 11284752.38,
-      "cogsAndFees": 8130301.06,
+      "cogsAndFees": 8130648.66,
       "logistics": 880656.94,
       "marketing": 581515.09,
       "opex": 1818023.44,
       "depreciation": 399556.0,
       "other": -40582.07,
-      "grossMargin": 3154451.32,
-      "afterLogistics": 2273794.38,
-      "afterMarketing": 1692279.29,
-      "operatingMargin": -125744.15,
-      "ebit": -525300.15,
-      "profit": -565882.22,
+      "grossMargin": 3154103.72,
+      "afterLogistics": 2273446.78,
+      "afterMarketing": 1691931.69,
+      "operatingMargin": -126091.75,
+      "ebit": -525647.75,
+      "profit": -566229.82,
       "grossMarginPct": 28.0,
       "marketingPct": 5.2,
       "logisticsPct": 7.8,
@@ -211,115 +211,115 @@
     {
       "label": "10/2026",
       "revenue": 12285144.64,
-      "cogsAndFees": 8320353.56,
+      "cogsAndFees": 8320008.45,
       "logistics": 1003426.23,
       "marketing": 791923.54,
       "opex": 2018861.04,
       "depreciation": 399556.0,
       "other": -89125.7,
-      "grossMargin": 3964791.08,
-      "afterLogistics": 2961364.85,
-      "afterMarketing": 2169441.31,
-      "operatingMargin": 150580.27,
-      "ebit": -248975.73,
-      "profit": -338101.43,
+      "grossMargin": 3965136.19,
+      "afterLogistics": 2961709.96,
+      "afterMarketing": 2169786.42,
+      "operatingMargin": 150925.38,
+      "ebit": -248630.62,
+      "profit": -337756.32,
       "grossMarginPct": 32.3,
       "marketingPct": 6.4,
       "logisticsPct": 8.2,
       "operatingMarginPct": 1.2,
-      "profitPct": -2.8
+      "profitPct": -2.7
     },
     {
       "label": "11/2026",
-      "revenue": 23337347.96,
-      "cogsAndFees": 17035520.95,
+      "revenue": 23337920.69,
+      "cogsAndFees": 17202776.05,
       "logistics": 1638495.35,
-      "marketing": 535764.81,
-      "opex": 2774285.59,
+      "marketing": 590764.81,
+      "opex": 2723724.43,
       "depreciation": 399556.0,
-      "other": 42667.2,
-      "grossMargin": 6301827.01,
-      "afterLogistics": 4663331.66,
-      "afterMarketing": 4127566.85,
-      "operatingMargin": 1353281.26,
-      "ebit": 953725.26,
-      "profit": 996392.46,
-      "grossMarginPct": 27.0,
-      "marketingPct": 2.3,
+      "other": 54743.28,
+      "grossMargin": 6135144.64,
+      "afterLogistics": 4496649.29,
+      "afterMarketing": 3905884.48,
+      "operatingMargin": 1182160.05,
+      "ebit": 782604.05,
+      "profit": 837347.33,
+      "grossMarginPct": 26.3,
+      "marketingPct": 2.5,
       "logisticsPct": 7.0,
-      "operatingMarginPct": 5.8,
-      "profitPct": 4.3
+      "operatingMarginPct": 5.1,
+      "profitPct": 3.6
     },
     {
       "label": "12/2026",
-      "revenue": 4539162.37,
-      "cogsAndFees": 3349134.82,
-      "logistics": 11117.29,
+      "revenue": 6882439.26,
+      "cogsAndFees": 5324220.68,
+      "logistics": 38985.1,
       "marketing": 203673.34,
-      "opex": 281748.18,
+      "opex": 312521.35,
       "depreciation": 399556.0,
-      "other": 36108.61,
-      "grossMargin": 1190027.55,
-      "afterLogistics": 1178910.26,
-      "afterMarketing": 975236.92,
-      "operatingMargin": 693488.74,
-      "ebit": 293932.74,
-      "profit": 330041.35,
-      "grossMarginPct": 26.2,
-      "marketingPct": 4.5,
-      "logisticsPct": 0.2,
-      "operatingMarginPct": 15.3,
-      "profitPct": 7.3
+      "other": 34988.78,
+      "grossMargin": 1558218.58,
+      "afterLogistics": 1519233.48,
+      "afterMarketing": 1315560.14,
+      "operatingMargin": 1003038.79,
+      "ebit": 603482.79,
+      "profit": 638471.57,
+      "grossMarginPct": 22.6,
+      "marketingPct": 3.0,
+      "logisticsPct": 0.6,
+      "operatingMarginPct": 14.6,
+      "profitPct": 9.3
     }
   ],
   "currentMonth": {
     "label": "12/2026",
-    "revenue": 4539162.37,
-    "cogsAndFees": 3349134.82,
-    "logistics": 11117.29,
+    "revenue": 6882439.26,
+    "cogsAndFees": 5324220.68,
+    "logistics": 38985.1,
     "marketing": 203673.34,
-    "opex": 281748.18,
+    "opex": 312521.35,
     "depreciation": 399556.0,
-    "other": 36108.61,
-    "grossMargin": 1190027.55,
-    "afterLogistics": 1178910.26,
-    "afterMarketing": 975236.92,
-    "operatingMargin": 693488.74,
-    "ebit": 293932.74,
-    "profit": 330041.35,
-    "grossMarginPct": 26.2,
-    "marketingPct": 4.5,
-    "logisticsPct": 0.2,
-    "operatingMarginPct": 15.3,
-    "profitPct": 7.3
+    "other": 34988.78,
+    "grossMargin": 1558218.58,
+    "afterLogistics": 1519233.48,
+    "afterMarketing": 1315560.14,
+    "operatingMargin": 1003038.79,
+    "ebit": 603482.79,
+    "profit": 638471.57,
+    "grossMarginPct": 22.6,
+    "marketingPct": 3.0,
+    "logisticsPct": 0.6,
+    "operatingMarginPct": 14.6,
+    "profitPct": 9.3
   },
   "previousMonth": {
     "label": "11/2026",
-    "revenue": 23337347.96,
-    "cogsAndFees": 17035520.95,
+    "revenue": 23337920.69,
+    "cogsAndFees": 17202776.05,
     "logistics": 1638495.35,
-    "marketing": 535764.81,
-    "opex": 2774285.59,
+    "marketing": 590764.81,
+    "opex": 2723724.43,
     "depreciation": 399556.0,
-    "other": 42667.2,
-    "grossMargin": 6301827.01,
-    "afterLogistics": 4663331.66,
-    "afterMarketing": 4127566.85,
-    "operatingMargin": 1353281.26,
-    "ebit": 953725.26,
-    "profit": 996392.46,
-    "grossMarginPct": 27.0,
-    "marketingPct": 2.3,
+    "other": 54743.28,
+    "grossMargin": 6135144.64,
+    "afterLogistics": 4496649.29,
+    "afterMarketing": 3905884.48,
+    "operatingMargin": 1182160.05,
+    "ebit": 782604.05,
+    "profit": 837347.33,
+    "grossMarginPct": 26.3,
+    "marketingPct": 2.5,
     "logisticsPct": 7.0,
-    "operatingMarginPct": 5.8,
-    "profitPct": 4.3
+    "operatingMarginPct": 5.1,
+    "profitPct": 3.6
   },
   "cash": {
-    "cashOnAccounts": 17396017.51,
-    "unpaidInvoices": 3212457.3,
-    "netCashPosition": 14183560.21,
-    "overdueInvoicesCount": 5,
-    "overdueInvoicesAmount": 232529.86,
+    "cashOnAccounts": 18426545.55,
+    "unpaidInvoices": 1740435.59,
+    "netCashPosition": 16686109.96,
+    "overdueInvoicesCount": 4,
+    "overdueInvoicesAmount": 259410.85,
     "largestPayables": [
       {
         "code": "PF1661/2026",
@@ -327,15 +327,7 @@
         "dueDate": "30.12.2026",
         "amountTotal": 971660.91,
         "amountDue": 971660.91,
-        "status": "16 dní do splatnosti"
-      },
-      {
-        "code": "PF1695/2026",
-        "vendor": "Česká pošta, s.p., Odštěpný závod Balíkové služby",
-        "dueDate": "28.12.2026",
-        "amountTotal": 777718.92,
-        "amountDue": 777718.92,
-        "status": "14 dní do splatnosti"
+        "status": "11 dní do splatnosti"
       },
       {
         "code": "PF1660/2026",
@@ -343,15 +335,7 @@
         "dueDate": "30.12.2026",
         "amountTotal": 457170.4,
         "amountDue": 457170.4,
-        "status": "16 dní do splatnosti"
-      },
-      {
-        "code": "PF1692/2026",
-        "vendor": "Selfcareacademy s.r.o.",
-        "dueDate": "16.12.2026",
-        "amountTotal": 242000.0,
-        "amountDue": 242000.0,
-        "status": "2 dní do splatnosti"
+        "status": "11 dní do splatnosti"
       },
       {
         "code": "PF1643/2026",
@@ -359,31 +343,47 @@
         "dueDate": "01.12.2026",
         "amountTotal": 207223.79,
         "amountDue": 207223.79,
-        "status": "13 dní PO SPLATNOSTI"
+        "status": "18 dní PO SPLATNOSTI"
       },
       {
-        "code": "PF1679/2026",
+        "code": "PF1714/2026",
+        "vendor": "Zásilkovna s.r.o.",
+        "dueDate": "21.12.2026",
+        "amountTotal": 33720.06,
+        "amountDue": 33720.06,
+        "status": "2 dní do splatnosti"
+      },
+      {
+        "code": "PF1696/2026",
         "vendor": "ISTA CORPORATION s.r.o.",
-        "dueDate": "14.12.2026",
-        "amountTotal": 202766.27,
-        "amountDue": 202766.27,
-        "status": "splatné dnes"
+        "dueDate": "17.12.2026",
+        "amountTotal": 28811.72,
+        "amountDue": 28811.72,
+        "status": "2 dní PO SPLATNOSTI"
       },
       {
-        "code": "PF1673/2026",
+        "code": "PF1642/2026",
+        "vendor": "Meta Platforms Ireland Limited",
+        "dueDate": "01.12.2026",
+        "amountTotal": 23180.34,
+        "amountDue": 23180.34,
+        "status": "18 dní PO SPLATNOSTI"
+      },
+      {
+        "code": "PF1682/2026",
+        "vendor": "Kooperativa pojišťovna, a.s., Vienna Insurance Group",
+        "dueDate": "14.02.2027",
+        "amountTotal": 12117.0,
+        "amountDue": 12117.0,
+        "status": "57 dní do splatnosti"
+      },
+      {
+        "code": "PF1716/2026",
         "vendor": "wpj s.r.o.",
-        "dueDate": "22.12.2026",
-        "amountTotal": 145313.0,
-        "amountDue": 145313.0,
-        "status": "8 dní do splatnosti"
-      },
-      {
-        "code": "PF1680/2026",
-        "vendor": "ISTA CORPORATION s.r.o.",
-        "dueDate": "14.12.2026",
-        "amountTotal": 68633.46,
-        "amountDue": 68633.46,
-        "status": "splatné dnes"
+        "dueDate": "28.12.2026",
+        "amountTotal": 5748.0,
+        "amountDue": 5748.0,
+        "status": "9 dní do splatnosti"
       }
     ],
     "cashAccountsSource": {
@@ -391,25 +391,18 @@
       "message": "Cash na účtech a pokladnách je počítán živě z ABRA obratové předvahy pro účty 221 a 211, ze CZK řádků a se započtením kladných zůstatků.",
       "accounts": [
         {
-          "accountCode": "221001",
-          "accountLabel": "221001: 2901338673/2010 FIO CZK",
-          "currency": "CZK: Česká koruna",
-          "balance": 6128304.74,
-          "includedBalance": 6128304.74
-        },
-        {
           "accountCode": "221119",
           "accountLabel": "221119: Bankovní účty",
           "currency": "CZK: Česká koruna",
-          "balance": 4857983.04,
-          "includedBalance": 4857983.04
+          "balance": 11645059.12,
+          "includedBalance": 11645059.12
         },
         {
-          "accountCode": "221115",
-          "accountLabel": "221115: 131-3675980207/0100 KB CZK",
+          "accountCode": "221001",
+          "accountLabel": "221001: 2901338673/2010 FIO CZK",
           "currency": "CZK: Česká koruna",
-          "balance": 3510092.57,
-          "includedBalance": 3510092.57
+          "balance": 3183890.93,
+          "includedBalance": 3183890.93
         },
         {
           "accountCode": "221118",
@@ -422,15 +415,29 @@
           "accountCode": "221111",
           "accountLabel": "221111: 107-164902 Czk THEPAY",
           "currency": "CZK: Česká koruna",
-          "balance": 162730.02,
-          "includedBalance": 162730.02
+          "balance": 363930.91,
+          "includedBalance": 363930.91
+        },
+        {
+          "accountCode": "221002",
+          "accountLabel": "221002: 131-1211280297/0100 KB EUR",
+          "currency": "CZK: Česká koruna",
+          "balance": 219101.69,
+          "includedBalance": 219101.69
+        },
+        {
+          "accountCode": "221115",
+          "accountLabel": "221115: 131-3675980207/0100 KB CZK",
+          "currency": "CZK: Česká koruna",
+          "balance": 173141.48,
+          "includedBalance": 173141.48
         },
         {
           "accountCode": "221005",
           "accountLabel": "221005: 2501338690/2010 FIO EUR",
           "currency": "CZK: Česká koruna",
-          "balance": 110872.77,
-          "includedBalance": 110872.77
+          "balance": 138401.61,
+          "includedBalance": 138401.61
         },
         {
           "accountCode": "221117",
@@ -438,6 +445,13 @@
           "currency": "CZK: Česká koruna",
           "balance": 99497.24,
           "includedBalance": 99497.24
+        },
+        {
+          "accountCode": "221112",
+          "accountLabel": "221112: 107-164902 EUR THEPAY",
+          "currency": "CZK: Česká koruna",
+          "balance": 77390.72,
+          "includedBalance": 77390.72
         },
         {
           "accountCode": "211000",
@@ -475,13 +489,6 @@
           "includedBalance": 500.0
         },
         {
-          "accountCode": "221112",
-          "accountLabel": "221112: 107-164902 EUR THEPAY",
-          "currency": "CZK: Česká koruna",
-          "balance": 405.28,
-          "includedBalance": 405.28
-        },
-        {
           "accountCode": "221120",
           "accountLabel": "221120: Bankovní účty",
           "currency": "CZK: Česká koruna",
@@ -506,7 +513,7 @@
           "accountCode": "211001",
           "accountLabel": "211001: Pokladna Czk",
           "currency": "CZK: Česká koruna",
-          "balance": -19372.18,
+          "balance": -19469.18,
           "includedBalance": 0.0
         },
         {
@@ -521,6 +528,13 @@
           "accountLabel": "211002: Pokladna Eur",
           "currency": "EUR: Euro",
           "balance": -60.0,
+          "includedBalance": 0.0
+        },
+        {
+          "accountCode": "211003",
+          "accountLabel": "211003: Pokladna - CZK",
+          "currency": "CZK: Česká koruna",
+          "balance": -35.0,
           "includedBalance": 0.0
         },
         {
@@ -543,20 +557,6 @@
           "currency": "CHF: Švýcarský frank",
           "balance": -217.02,
           "includedBalance": 0.0
-        },
-        {
-          "accountCode": "221001",
-          "accountLabel": "221001: 2901338673/2010 FIO CZK",
-          "currency": "PLN: Polský zlotý",
-          "balance": -3310.32,
-          "includedBalance": 0.0
-        },
-        {
-          "accountCode": "221001",
-          "accountLabel": "221001: 2901338673/2010 FIO CZK",
-          "currency": "EUR: Euro",
-          "balance": 5953.23,
-          "includedBalance": 0.0
         }
       ]
     }
@@ -569,18 +569,18 @@
     "monthly": [
       {
         "label": "10/2026",
-        "expenseTotal": 3708465.71,
+        "expenseTotal": 3765345.54,
         "revenueTotal": 5311336.25,
         "topExpenseClass": {
           "code": "50",
           "label": "Spotřeba a zboží",
-          "amount": 3106997.77
+          "amount": 3163877.6
         },
         "topExpenseAccounts": [
           {
             "code": "504001",
             "label": "Nákup zboží 2",
-            "amount": 3087482.75,
+            "amount": 3144362.58,
             "classCode": "50",
             "classLabel": "Spotřeba a zboží"
           },
@@ -666,7 +666,7 @@
           {
             "code": "50",
             "label": "Spotřeba a zboží",
-            "amount": 3106997.77
+            "amount": 3163877.6
           },
           {
             "code": "51",
@@ -734,23 +734,23 @@
             "amount": 7914.21
           }
         ],
-        "entryCount": 12300,
+        "entryCount": 12302,
         "detailFile": "finance_journal_10-2026.json"
       },
       {
         "label": "11/2026",
-        "expenseTotal": 4663145.71,
+        "expenseTotal": 4674443.65,
         "revenueTotal": 5631413.75,
         "topExpenseClass": {
           "code": "50",
           "label": "Spotřeba a zboží",
-          "amount": 3466595.51
+          "amount": 3477893.45
         },
         "topExpenseAccounts": [
           {
             "code": "504001",
             "label": "Nákup zboží 2",
-            "amount": 3436079.52,
+            "amount": 3447377.46,
             "classCode": "50",
             "classLabel": "Spotřeba a zboží"
           },
@@ -836,7 +836,7 @@
           {
             "code": "50",
             "label": "Spotřeba a zboží",
-            "amount": 3466595.51
+            "amount": 3477893.45
           },
           {
             "code": "51",
@@ -861,7 +861,7 @@
           },
           {
             "name": "Selfcareacademy s.r.o.",
-            "amount": 214890.39
+            "amount": 214893.39
           },
           {
             "name": "wpj s.r.o.",
@@ -904,32 +904,25 @@
             "amount": 12190.08
           }
         ],
-        "entryCount": 12238,
+        "entryCount": 12226,
         "detailFile": "finance_journal_11-2026.json"
       },
       {
         "label": "12/2026",
-        "expenseTotal": 4043898.06,
-        "revenueTotal": 4579469.29,
+        "expenseTotal": 4211620.92,
+        "revenueTotal": 5665127.9,
         "topExpenseClass": {
           "code": "50",
           "label": "Spotřeba a zboží",
-          "amount": 3207040.11
+          "amount": 3704800.18
         },
         "topExpenseAccounts": [
           {
             "code": "504001",
             "label": "Nákup zboží 2",
-            "amount": 3145791.23,
+            "amount": 3554182.15,
             "classCode": "50",
             "classLabel": "Spotřeba a zboží"
-          },
-          {
-            "code": "551100",
-            "label": "Odpisy majetku",
-            "amount": 363532.0,
-            "classCode": "55",
-            "classLabel": "Odpisy a rezervy"
           },
           {
             "code": "518901",
@@ -941,14 +934,14 @@
           {
             "code": "518700",
             "label": "Software a IT",
-            "amount": 120093.47,
+            "amount": 124843.97,
             "classCode": "51",
             "classLabel": "Služby"
           },
           {
             "code": "501300",
             "label": "Drobný majetek",
-            "amount": 50776.94,
+            "amount": 97680.41,
             "classCode": "50",
             "classLabel": "Spotřeba a zboží"
           },
@@ -960,44 +953,51 @@
             "classLabel": "Služby"
           },
           {
-            "code": "518300",
-            "label": "Telefony, internet",
-            "amount": 22193.83,
+            "code": "501200",
+            "label": "Spotřeba PHM",
+            "amount": 47928.44,
+            "classCode": "50",
+            "classLabel": "Spotřeba a zboží"
+          },
+          {
+            "code": "518201",
+            "label": "Přepravní služby",
+            "amount": 39531.5,
             "classCode": "51",
             "classLabel": "Služby"
           },
           {
-            "code": "551001",
-            "label": "Odpisy eshop",
-            "amount": 18273.0,
-            "classCode": "55",
-            "classLabel": "Odpisy a rezervy"
+            "code": "518300",
+            "label": "Telefony, internet",
+            "amount": 38722.76,
+            "classCode": "51",
+            "classLabel": "Služby"
           },
           {
-            "code": "551002",
-            "label": "Odpisy stavby",
-            "amount": 17751.0,
-            "classCode": "55",
-            "classLabel": "Odpisy a rezervy"
+            "code": "568100",
+            "label": "Bankovní poplatky",
+            "amount": 20168.43,
+            "classCode": "56",
+            "classLabel": "Finanční náklady"
           },
           {
             "code": "518401",
             "label": "Licenční poplatky",
-            "amount": 13640.41,
+            "amount": 17732.2,
             "classCode": "51",
             "classLabel": "Služby"
           },
           {
             "code": "548200",
             "label": "Pojistné",
-            "amount": 13196.0,
+            "amount": 6301.0,
             "classCode": "54",
             "classLabel": "Jiné provozní náklady"
           },
           {
-            "code": "518201",
-            "label": "Přepravní služby",
-            "amount": 11663.69,
+            "code": "518900",
+            "label": "PPC kredit",
+            "amount": 3673.34,
             "classCode": "51",
             "classLabel": "Služby"
           }
@@ -1006,27 +1006,22 @@
           {
             "code": "50",
             "label": "Spotřeba a zboží",
-            "amount": 3207040.11
+            "amount": 3704800.18
           },
           {
             "code": "51",
             "label": "Služby",
-            "amount": 423070.64
-          },
-          {
-            "code": "55",
-            "label": "Odpisy a rezervy",
-            "amount": 399556.0
-          },
-          {
-            "code": "54",
-            "label": "Jiné provozní náklady",
-            "amount": 13196.69
+            "amount": 477774.67
           },
           {
             "code": "56",
             "label": "Finanční náklady",
-            "amount": 1034.62
+            "amount": 22744.38
+          },
+          {
+            "code": "54",
+            "label": "Jiné provozní náklady",
+            "amount": 6301.69
           }
         ],
         "topVendors": [
@@ -1036,15 +1031,27 @@
           },
           {
             "name": "wpj s.r.o.",
-            "amount": 120093.47
+            "amount": 124843.97
+          },
+          {
+            "name": "Smarty CZ a.s.",
+            "amount": 46106.61
           },
           {
             "name": "O2 Czech Republic a.s.",
             "amount": 45445.45
           },
           {
+            "name": "ORLEN Unipetrol RPA s.r.o.",
+            "amount": 44797.2
+          },
+          {
             "name": "Diamond, Sabina Bošková",
-            "amount": 39193.86
+            "amount": 42771.28
+          },
+          {
+            "name": "Zásilkovna s.r.o.",
+            "amount": 39531.5
           },
           {
             "name": "Ing. Miroslav Princ",
@@ -1052,60 +1059,41 @@
           },
           {
             "name": "Diamond",
-            "amount": 22371.07
+            "amount": 28660.66
+          },
+          {
+            "name": "ProfiSMS s.r.o.",
+            "amount": 16528.93
           },
           {
             "name": "Michaela Mikusova",
             "amount": 13363.03
           },
           {
-            "name": "BMW Financial Services Czech Republic s.r.o.",
-            "amount": 13196.0
-          },
-          {
             "name": "Pavel Minář",
             "amount": 12300.61
-          },
-          {
-            "name": "Zásilkovna s.r.o.",
-            "amount": 11663.69
-          },
-          {
-            "name": "byFEMME",
-            "amount": 9917.36
-          },
-          {
-            "name": "Zdeňka Šmídová",
-            "amount": 9670.22
           }
         ],
-        "entryCount": 8432,
+        "entryCount": 12146,
         "detailFile": "finance_journal_12-2026.json"
       }
     ],
     "currentMonth": {
       "label": "12/2026",
-      "expenseTotal": 4043898.06,
-      "revenueTotal": 4579469.29,
+      "expenseTotal": 4211620.92,
+      "revenueTotal": 5665127.9,
       "topExpenseClass": {
         "code": "50",
         "label": "Spotřeba a zboží",
-        "amount": 3207040.11
+        "amount": 3704800.18
       },
       "topExpenseAccounts": [
         {
           "code": "504001",
           "label": "Nákup zboží 2",
-          "amount": 3145791.23,
+          "amount": 3554182.15,
           "classCode": "50",
           "classLabel": "Spotřeba a zboží"
-        },
-        {
-          "code": "551100",
-          "label": "Odpisy majetku",
-          "amount": 363532.0,
-          "classCode": "55",
-          "classLabel": "Odpisy a rezervy"
         },
         {
           "code": "518901",
@@ -1117,14 +1105,14 @@
         {
           "code": "518700",
           "label": "Software a IT",
-          "amount": 120093.47,
+          "amount": 124843.97,
           "classCode": "51",
           "classLabel": "Služby"
         },
         {
           "code": "501300",
           "label": "Drobný majetek",
-          "amount": 50776.94,
+          "amount": 97680.41,
           "classCode": "50",
           "classLabel": "Spotřeba a zboží"
         },
@@ -1136,44 +1124,51 @@
           "classLabel": "Služby"
         },
         {
-          "code": "518300",
-          "label": "Telefony, internet",
-          "amount": 22193.83,
+          "code": "501200",
+          "label": "Spotřeba PHM",
+          "amount": 47928.44,
+          "classCode": "50",
+          "classLabel": "Spotřeba a zboží"
+        },
+        {
+          "code": "518201",
+          "label": "Přepravní služby",
+          "amount": 39531.5,
           "classCode": "51",
           "classLabel": "Služby"
         },
         {
-          "code": "551001",
-          "label": "Odpisy eshop",
-          "amount": 18273.0,
-          "classCode": "55",
-          "classLabel": "Odpisy a rezervy"
+          "code": "518300",
+          "label": "Telefony, internet",
+          "amount": 38722.76,
+          "classCode": "51",
+          "classLabel": "Služby"
         },
         {
-          "code": "551002",
-          "label": "Odpisy stavby",
-          "amount": 17751.0,
-          "classCode": "55",
-          "classLabel": "Odpisy a rezervy"
+          "code": "568100",
+          "label": "Bankovní poplatky",
+          "amount": 20168.43,
+          "classCode": "56",
+          "classLabel": "Finanční náklady"
         },
         {
           "code": "518401",
           "label": "Licenční poplatky",
-          "amount": 13640.41,
+          "amount": 17732.2,
           "classCode": "51",
           "classLabel": "Služby"
         },
         {
           "code": "548200",
           "label": "Pojistné",
-          "amount": 13196.0,
+          "amount": 6301.0,
           "classCode": "54",
           "classLabel": "Jiné provozní náklady"
         },
         {
-          "code": "518201",
-          "label": "Přepravní služby",
-          "amount": 11663.69,
+          "code": "518900",
+          "label": "PPC kredit",
+          "amount": 3673.34,
           "classCode": "51",
           "classLabel": "Služby"
         }
@@ -1182,27 +1177,22 @@
         {
           "code": "50",
           "label": "Spotřeba a zboží",
-          "amount": 3207040.11
+          "amount": 3704800.18
         },
         {
           "code": "51",
           "label": "Služby",
-          "amount": 423070.64
-        },
-        {
-          "code": "55",
-          "label": "Odpisy a rezervy",
-          "amount": 399556.0
-        },
-        {
-          "code": "54",
-          "label": "Jiné provozní náklady",
-          "amount": 13196.69
+          "amount": 477774.67
         },
         {
           "code": "56",
           "label": "Finanční náklady",
-          "amount": 1034.62
+          "amount": 22744.38
+        },
+        {
+          "code": "54",
+          "label": "Jiné provozní náklady",
+          "amount": 6301.69
         }
       ],
       "topVendors": [
@@ -1212,15 +1202,27 @@
         },
         {
           "name": "wpj s.r.o.",
-          "amount": 120093.47
+          "amount": 124843.97
+        },
+        {
+          "name": "Smarty CZ a.s.",
+          "amount": 46106.61
         },
         {
           "name": "O2 Czech Republic a.s.",
           "amount": 45445.45
         },
         {
+          "name": "ORLEN Unipetrol RPA s.r.o.",
+          "amount": 44797.2
+        },
+        {
           "name": "Diamond, Sabina Bošková",
-          "amount": 39193.86
+          "amount": 42771.28
+        },
+        {
+          "name": "Zásilkovna s.r.o.",
+          "amount": 39531.5
         },
         {
           "name": "Ing. Miroslav Princ",
@@ -1228,34 +1230,22 @@
         },
         {
           "name": "Diamond",
-          "amount": 22371.07
+          "amount": 28660.66
+        },
+        {
+          "name": "ProfiSMS s.r.o.",
+          "amount": 16528.93
         },
         {
           "name": "Michaela Mikusova",
           "amount": 13363.03
         },
         {
-          "name": "BMW Financial Services Czech Republic s.r.o.",
-          "amount": 13196.0
-        },
-        {
           "name": "Pavel Minář",
           "amount": 12300.61
-        },
-        {
-          "name": "Zásilkovna s.r.o.",
-          "amount": 11663.69
-        },
-        {
-          "name": "byFEMME",
-          "amount": 9917.36
-        },
-        {
-          "name": "Zdeňka Šmídová",
-          "amount": 9670.22
         }
       ],
-      "entryCount": 8432,
+      "entryCount": 12146,
       "detailFile": "finance_journal_12-2026.json"
     }
   }

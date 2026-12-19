@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T09:01:25.360539+01:00",
+  "generatedAt": "2026-12-19T12:40:23.744524+01:00",
   "source": {
     "twisto": {
       "status": "ok",
@@ -10,8 +10,8 @@
       "accountId": "2901338673",
       "bankId": "2010",
       "currency": "CZK",
-      "dateStart": "2026-09-15+0200",
-      "dateEnd": "2026-12-14+0100"
+      "dateStart": "2026-09-20",
+      "dateEnd": "2026-12-19"
     },
     "wpj": {
       "status": "ok",
@@ -20,22 +20,22 @@
   },
   "summary": {
     "windowDays": 90,
-    "twistoBatchCount": 17,
-    "twistoPaidBatchCount": 17,
+    "twistoBatchCount": 18,
+    "twistoPaidBatchCount": 18,
     "bankTwistoTransactionCount": 18,
     "matchedBatchCount": 18,
     "unmatchedBatchCount": 0,
     "unmatchedBankTransactions": 0,
-    "twistoPaidAmount": 106688.0,
-    "twistoMatchedAmount": 109692.0,
-    "bankReceivedAmount": 109692.0,
+    "twistoPaidAmount": 106602.0,
+    "twistoMatchedAmount": 106602.0,
+    "bankReceivedAmount": 106602.0,
     "openBatchAmount": 0,
     "bankVsTwistoDelta": 0.0,
     "wpjTwistoOrderCount": 4,
     "wpjTwistoOrderAmount": 11609.0,
-    "twistoOrderAmount": 812193.0,
-    "historicalMatchedBatchAmount": 109692.0,
-    "wpjVsTwistoOrderDelta": -800584.0,
+    "twistoOrderAmount": 818818.0,
+    "historicalMatchedBatchAmount": 106602.0,
+    "wpjVsTwistoOrderDelta": -807209.0,
     "oldestOpenBatchDays": null
   },
   "alert": {
@@ -43,16 +43,6 @@
     "lines": []
   },
   "batches": [
-    {
-      "id": "36a34500-dbe1-4e2b-a4a0-ce86c55aad47",
-      "state": "paid",
-      "settlementDate": "2026-09-17",
-      "amount": 6711.0,
-      "orderAmount": 6711.0,
-      "refundAmount": 0.0,
-      "marginAmount": 0.0,
-      "deductMargin": false
-    },
     {
       "id": "07157378-d230-40f9-b0f8-9c247e55d70b",
       "state": "paid",
@@ -212,32 +202,32 @@
       "refundAmount": 0.0,
       "marginAmount": 0.0,
       "deductMargin": false
+    },
+    {
+      "id": "321628bd-73fd-4ca4-8660-4ea57cecb903",
+      "state": "paid",
+      "settlementDate": "2026-12-15",
+      "amount": 3617.0,
+      "orderAmount": 3617.0,
+      "refundAmount": 0.0,
+      "marginAmount": 0.0,
+      "deductMargin": false
+    },
+    {
+      "id": "b43c544b-7121-46b8-82b6-09d33452466d",
+      "state": "paid",
+      "settlementDate": "2026-12-17",
+      "amount": 3008.0,
+      "orderAmount": 3008.0,
+      "refundAmount": 0.0,
+      "marginAmount": 0.0,
+      "deductMargin": false
     }
   ],
   "bankTransactions": [
     {
-      "id": "27843862002",
-      "date": "2026-09-15+0200",
-      "amount": 3004.0,
-      "counterAccount": "2500719088",
-      "counterAccountName": "Twisto payments a.s.",
-      "comment": "2974333486",
-      "type": "Příjem převodem uvnitř banky",
-      "variableSymbol": "2974333486"
-    },
-    {
-      "id": "27849873000",
-      "date": "2026-09-18+0200",
-      "amount": 6711.0,
-      "counterAccount": "2500719088",
-      "counterAccountName": "Twisto payments a.s.",
-      "comment": "2645637537",
-      "type": "Příjem převodem uvnitř banky",
-      "variableSymbol": "2645637537"
-    },
-    {
       "id": "27870959074",
-      "date": "2026-10-01+0200",
+      "date": "2026-10-01",
       "amount": 3004.0,
       "counterAccount": "2500719088",
       "counterAccountName": "Twisto payments a.s.",
@@ -247,7 +237,7 @@
     },
     {
       "id": "27870959078",
-      "date": "2026-10-01+0200",
+      "date": "2026-10-01",
       "amount": 3002.0,
       "counterAccount": "2500719088",
       "counterAccountName": "Twisto payments a.s.",
@@ -257,7 +247,7 @@
     },
     {
       "id": "27878207759",
-      "date": "2026-10-05+0200",
+      "date": "2026-10-05",
       "amount": 6390.0,
       "counterAccount": "2500719088",
       "counterAccountName": "Twisto payments a.s.",
@@ -267,7 +257,7 @@
     },
     {
       "id": "27895839379",
-      "date": "2026-10-15+0200",
+      "date": "2026-10-15",
       "amount": 4206.0,
       "counterAccount": "2500719088",
       "counterAccountName": "Twisto payments a.s.",
@@ -277,7 +267,7 @@
     },
     {
       "id": "27898240769",
-      "date": "2026-10-16+0200",
+      "date": "2026-10-16",
       "amount": 3104.0,
       "counterAccount": "2500719088",
       "counterAccountName": "Twisto payments a.s.",
@@ -287,7 +277,7 @@
     },
     {
       "id": "27927438478",
-      "date": "2026-11-02+0100",
+      "date": "2026-11-02",
       "amount": 3012.0,
       "counterAccount": "2500719088",
       "counterAccountName": "Twisto payments a.s.",
@@ -297,7 +287,7 @@
     },
     {
       "id": "27950963399",
-      "date": "2026-11-16+0100",
+      "date": "2026-11-16",
       "amount": 3077.0,
       "counterAccount": "2500719088",
       "counterAccountName": "Twisto payments a.s.",
@@ -307,7 +297,7 @@
     },
     {
       "id": "27956570858",
-      "date": "2026-11-19+0100",
+      "date": "2026-11-19",
       "amount": 5275.0,
       "counterAccount": "2500719088",
       "counterAccountName": "Twisto payments a.s.",
@@ -317,7 +307,7 @@
     },
     {
       "id": "27956570859",
-      "date": "2026-11-19+0100",
+      "date": "2026-11-19",
       "amount": 3261.0,
       "counterAccount": "2500719088",
       "counterAccountName": "Twisto payments a.s.",
@@ -327,7 +317,7 @@
     },
     {
       "id": "27958487739",
-      "date": "2026-11-20+0100",
+      "date": "2026-11-20",
       "amount": 11800.0,
       "counterAccount": "2500719088",
       "counterAccountName": "Twisto payments a.s.",
@@ -337,7 +327,7 @@
     },
     {
       "id": "27961904563",
-      "date": "2026-11-23+0100",
+      "date": "2026-11-23",
       "amount": 24407.0,
       "counterAccount": "2500719088",
       "counterAccountName": "Twisto payments a.s.",
@@ -347,7 +337,7 @@
     },
     {
       "id": "27961904564",
-      "date": "2026-11-23+0100",
+      "date": "2026-11-23",
       "amount": 8030.0,
       "counterAccount": "2500719088",
       "counterAccountName": "Twisto payments a.s.",
@@ -357,7 +347,7 @@
     },
     {
       "id": "27973581947",
-      "date": "2026-11-30+0100",
+      "date": "2026-11-30",
       "amount": 3253.0,
       "counterAccount": "2500719088",
       "counterAccountName": "Twisto payments a.s.",
@@ -367,7 +357,7 @@
     },
     {
       "id": "27982243877",
-      "date": "2026-12-02+0100",
+      "date": "2026-12-02",
       "amount": 7604.0,
       "counterAccount": "2500719088",
       "counterAccountName": "Twisto payments a.s.",
@@ -377,7 +367,7 @@
     },
     {
       "id": "27990810398",
-      "date": "2026-12-07+0100",
+      "date": "2026-12-07",
       "amount": 7433.0,
       "counterAccount": "2500719088",
       "counterAccountName": "Twisto payments a.s.",
@@ -387,46 +377,36 @@
     },
     {
       "id": "27993355199",
-      "date": "2026-12-09+0100",
+      "date": "2026-12-09",
       "amount": 3119.0,
       "counterAccount": "2500719088",
       "counterAccountName": "Twisto payments a.s.",
       "comment": "9713807132",
       "type": "Příjem převodem uvnitř banky",
       "variableSymbol": "9713807132"
+    },
+    {
+      "id": "28007652207",
+      "date": "2026-12-16",
+      "amount": 3617.0,
+      "counterAccount": "2500719088",
+      "counterAccountName": "Twisto payments a.s.",
+      "comment": "2095235717",
+      "type": "Příjem převodem uvnitř banky",
+      "variableSymbol": "2095235717"
+    },
+    {
+      "id": "28011741846",
+      "date": "2026-12-18",
+      "amount": 3008.0,
+      "counterAccount": "2500719088",
+      "counterAccountName": "Twisto payments a.s.",
+      "comment": "8555084854",
+      "type": "Příjem převodem uvnitř banky",
+      "variableSymbol": "8555084854"
     }
   ],
   "matches": [
-    {
-      "kind": "single",
-      "batchIds": [
-        "aecb1f1b-20e7-4554-afd8-69b07b5458d9"
-      ],
-      "batchCount": 1,
-      "settlementDateFrom": "2026-09-14",
-      "settlementDateTo": "2026-09-14",
-      "batchAmount": 3004.0,
-      "bankTransactionId": "27843862002",
-      "bankDate": "2026-09-15+0200",
-      "bankAmount": 3004.0,
-      "comment": "2974333486",
-      "counterAccountName": "Twisto payments a.s."
-    },
-    {
-      "kind": "single",
-      "batchIds": [
-        "36a34500-dbe1-4e2b-a4a0-ce86c55aad47"
-      ],
-      "batchCount": 1,
-      "settlementDateFrom": "2026-09-17",
-      "settlementDateTo": "2026-09-17",
-      "batchAmount": 6711.0,
-      "bankTransactionId": "27849873000",
-      "bankDate": "2026-09-18+0200",
-      "bankAmount": 6711.0,
-      "comment": "2645637537",
-      "counterAccountName": "Twisto payments a.s."
-    },
     {
       "kind": "single",
       "batchIds": [
@@ -437,7 +417,7 @@
       "settlementDateTo": "2026-09-30",
       "batchAmount": 3004.0,
       "bankTransactionId": "27870959074",
-      "bankDate": "2026-10-01+0200",
+      "bankDate": "2026-10-01",
       "bankAmount": 3004.0,
       "comment": "1807898523",
       "counterAccountName": "Twisto payments a.s."
@@ -452,7 +432,7 @@
       "settlementDateTo": "2026-09-30",
       "batchAmount": 3002.0,
       "bankTransactionId": "27870959078",
-      "bankDate": "2026-10-01+0200",
+      "bankDate": "2026-10-01",
       "bankAmount": 3002.0,
       "comment": "4910775351",
       "counterAccountName": "Twisto payments a.s."
@@ -467,7 +447,7 @@
       "settlementDateTo": "2026-10-04",
       "batchAmount": 6390.0,
       "bankTransactionId": "27878207759",
-      "bankDate": "2026-10-05+0200",
+      "bankDate": "2026-10-05",
       "bankAmount": 6390.0,
       "comment": "0005280065",
       "counterAccountName": "Twisto payments a.s."
@@ -482,7 +462,7 @@
       "settlementDateTo": "2026-10-14",
       "batchAmount": 4206.0,
       "bankTransactionId": "27895839379",
-      "bankDate": "2026-10-15+0200",
+      "bankDate": "2026-10-15",
       "bankAmount": 4206.0,
       "comment": "8792883975",
       "counterAccountName": "Twisto payments a.s."
@@ -497,7 +477,7 @@
       "settlementDateTo": "2026-10-15",
       "batchAmount": 3104.0,
       "bankTransactionId": "27898240769",
-      "bankDate": "2026-10-16+0200",
+      "bankDate": "2026-10-16",
       "bankAmount": 3104.0,
       "comment": "8215192113",
       "counterAccountName": "Twisto payments a.s."
@@ -512,7 +492,7 @@
       "settlementDateTo": "2026-11-01",
       "batchAmount": 3012.0,
       "bankTransactionId": "27927438478",
-      "bankDate": "2026-11-02+0100",
+      "bankDate": "2026-11-02",
       "bankAmount": 3012.0,
       "comment": "7365657924",
       "counterAccountName": "Twisto payments a.s."
@@ -527,7 +507,7 @@
       "settlementDateTo": "2026-11-15",
       "batchAmount": 3077.0,
       "bankTransactionId": "27950963399",
-      "bankDate": "2026-11-16+0100",
+      "bankDate": "2026-11-16",
       "bankAmount": 3077.0,
       "comment": "5203721211",
       "counterAccountName": "Twisto payments a.s."
@@ -542,7 +522,7 @@
       "settlementDateTo": "2026-11-18",
       "batchAmount": 5275.0,
       "bankTransactionId": "27956570858",
-      "bankDate": "2026-11-19+0100",
+      "bankDate": "2026-11-19",
       "bankAmount": 5275.0,
       "comment": "1906830911",
       "counterAccountName": "Twisto payments a.s."
@@ -557,7 +537,7 @@
       "settlementDateTo": "2026-11-18",
       "batchAmount": 3261.0,
       "bankTransactionId": "27956570859",
-      "bankDate": "2026-11-19+0100",
+      "bankDate": "2026-11-19",
       "bankAmount": 3261.0,
       "comment": "9871340185",
       "counterAccountName": "Twisto payments a.s."
@@ -572,7 +552,7 @@
       "settlementDateTo": "2026-11-19",
       "batchAmount": 11800.0,
       "bankTransactionId": "27958487739",
-      "bankDate": "2026-11-20+0100",
+      "bankDate": "2026-11-20",
       "bankAmount": 11800.0,
       "comment": "3428286664",
       "counterAccountName": "Twisto payments a.s."
@@ -587,7 +567,7 @@
       "settlementDateTo": "2026-11-22",
       "batchAmount": 24407.0,
       "bankTransactionId": "27961904563",
-      "bankDate": "2026-11-23+0100",
+      "bankDate": "2026-11-23",
       "bankAmount": 24407.0,
       "comment": "8263070400",
       "counterAccountName": "Twisto payments a.s."
@@ -602,7 +582,7 @@
       "settlementDateTo": "2026-11-22",
       "batchAmount": 8030.0,
       "bankTransactionId": "27961904564",
-      "bankDate": "2026-11-23+0100",
+      "bankDate": "2026-11-23",
       "bankAmount": 8030.0,
       "comment": "6968141825",
       "counterAccountName": "Twisto payments a.s."
@@ -617,7 +597,7 @@
       "settlementDateTo": "2026-11-29",
       "batchAmount": 3253.0,
       "bankTransactionId": "27973581947",
-      "bankDate": "2026-11-30+0100",
+      "bankDate": "2026-11-30",
       "bankAmount": 3253.0,
       "comment": "6667821496",
       "counterAccountName": "Twisto payments a.s."
@@ -632,7 +612,7 @@
       "settlementDateTo": "2026-12-01",
       "batchAmount": 7604.0,
       "bankTransactionId": "27982243877",
-      "bankDate": "2026-12-02+0100",
+      "bankDate": "2026-12-02",
       "bankAmount": 7604.0,
       "comment": "0471113576",
       "counterAccountName": "Twisto payments a.s."
@@ -647,7 +627,7 @@
       "settlementDateTo": "2026-12-06",
       "batchAmount": 7433.0,
       "bankTransactionId": "27990810398",
-      "bankDate": "2026-12-07+0100",
+      "bankDate": "2026-12-07",
       "bankAmount": 7433.0,
       "comment": "3201984793",
       "counterAccountName": "Twisto payments a.s."
@@ -662,9 +642,39 @@
       "settlementDateTo": "2026-12-08",
       "batchAmount": 3119.0,
       "bankTransactionId": "27993355199",
-      "bankDate": "2026-12-09+0100",
+      "bankDate": "2026-12-09",
       "bankAmount": 3119.0,
       "comment": "9713807132",
+      "counterAccountName": "Twisto payments a.s."
+    },
+    {
+      "kind": "single",
+      "batchIds": [
+        "321628bd-73fd-4ca4-8660-4ea57cecb903"
+      ],
+      "batchCount": 1,
+      "settlementDateFrom": "2026-12-15",
+      "settlementDateTo": "2026-12-15",
+      "batchAmount": 3617.0,
+      "bankTransactionId": "28007652207",
+      "bankDate": "2026-12-16",
+      "bankAmount": 3617.0,
+      "comment": "2095235717",
+      "counterAccountName": "Twisto payments a.s."
+    },
+    {
+      "kind": "single",
+      "batchIds": [
+        "b43c544b-7121-46b8-82b6-09d33452466d"
+      ],
+      "batchCount": 1,
+      "settlementDateFrom": "2026-12-17",
+      "settlementDateTo": "2026-12-17",
+      "batchAmount": 3008.0,
+      "bankTransactionId": "28011741846",
+      "bankDate": "2026-12-18",
+      "bankAmount": 3008.0,
+      "comment": "8555084854",
       "counterAccountName": "Twisto payments a.s."
     }
   ],
