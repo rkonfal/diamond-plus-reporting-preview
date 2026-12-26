@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-14T09:57:12.639557+01:00",
+  "generatedAt": "2026-12-26T22:02:13.786566+01:00",
   "sourceGeneratedAt": {
-    "inventory": "2026-12-14T09:01:25.360539+01:00",
-    "expiry": "2026-12-14T09:53:18.051605+01:00",
+    "inventory": "2026-12-26T20:18:51.496339+01:00",
+    "expiry": "2026-12-26T22:00:12.293786+01:00",
     "crosscheck": "2026-07-13T10:43:57.854963+02:00"
   },
   "sourceReportDir": "inventory-crosscheck-2026-07-13",
   "headline": "Aktuální stav rozdělení CZ/SK a závěry poslední kontroly WPJ ↔ 4PX nejsou ověřené. Zopakovat porovnání.",
   "hero": {
     "skCzRatio": 0.1801,
-    "top20MismatchDelta": 48203,
-    "urgentExpiryStock30d": 107,
-    "expiryRowsWithoutSalesContext": 86
+    "top20MismatchDelta": 44258,
+    "urgentExpiryStock30d": 342,
+    "expiryRowsWithoutSalesContext": 35
   },
   "status": {
     "inventoryTruth": "Neověřeno",
@@ -19,21 +19,21 @@
     "allocation": "Neověřeno",
     "allocationDetail": "Aktuální stav rozdělení CZ/SK a závěry poslední kontroly WPJ ↔ 4PX nejsou ověřené. Zopakovat porovnání.",
     "expiryDecisioning": "Zkreslené",
-    "expiryDecisioningDetail": "650 řádků je za hranicí 180 dnů a 86 řádků má nulový prodejní kontext",
+    "expiryDecisioningDetail": "568 řádků je za hranicí 180 dnů a 35 řádků má nulový prodejní kontext",
     "coreAvailability": "Spíš zdravá",
-    "coreAvailabilityDetail": "Jen 6 položky jsou v low-after-sales frontě"
+    "coreAvailabilityDetail": "Jen 2 položky jsou v low-after-sales frontě"
   },
   "executiveSummary": [
     "Aktuální stav rozdělení CZ/SK a závěry poslední kontroly WPJ ↔ 4PX nejsou ověřené. Zopakovat porovnání."
   ],
   "inventory": {
     "counts": {
-      "allCodes": 3183,
-      "pairedProducts": 356,
-      "onlyInWpj": 1761,
+      "allCodes": 3195,
+      "pairedProducts": 358,
+      "onlyInWpj": 1768,
       "onlyIn4px": 0,
-      "stockMismatch": 925,
-      "lowAfterSales": 6,
+      "stockMismatch": 777,
+      "lowAfterSales": 2,
       "manualMapped4pxAliases": 0,
       "autoMapped4pxAliases": 91
     },
@@ -60,39 +60,31 @@
       "bandOverPct": 0.6762177650429799
     },
     "mismatch": {
-      "top20Delta": 48203,
-      "top20VisibleDelta": 9833,
-      "top20HiddenDelta": 38370,
+      "top20Delta": 44258,
+      "top20VisibleDelta": 6818,
+      "top20HiddenDelta": 37440,
       "topVisible": [
         {
           "code": "TR433",
           "title": "STOP nepohodlí zad a kloubů",
-          "stockDelta": 3281,
-          "wpj4pxStock": 3281,
-          "fourpxAvailable": 0,
-          "recommendedAction": "Prověřit, jestli WPJ 4PX stav není historická nebo špatně navázaná vazba."
-        },
-        {
-          "code": "YF309",
-          "title": "Tvé dny, tvá jistota",
-          "stockDelta": 2299,
-          "wpj4pxStock": 2299,
+          "stockDelta": 3058,
+          "wpj4pxStock": 3058,
           "fourpxAvailable": 0,
           "recommendedAction": "Prověřit, jestli WPJ 4PX stav není historická nebo špatně navázaná vazba."
         },
         {
           "code": "XE173",
           "title": "STOP suchým rukám",
-          "stockDelta": 2198,
-          "wpj4pxStock": 2198,
+          "stockDelta": 1881,
+          "wpj4pxStock": 1881,
           "fourpxAvailable": 0,
           "recommendedAction": "Prověřit, jestli WPJ 4PX stav není historická nebo špatně navázaná vazba."
         },
         {
           "code": "HC843",
           "title": "Vánoční balíček intimní péče",
-          "stockDelta": 2055,
-          "wpj4pxStock": 2055,
+          "stockDelta": 1879,
+          "wpj4pxStock": 1879,
           "fourpxAvailable": 0,
           "recommendedAction": "Prověřit, jestli WPJ 4PX stav není historická nebo špatně navázaná vazba."
         }
@@ -282,188 +274,160 @@
     "coreAvailability": {
       "topOutboundHealthy": [
         {
-          "code": "41321",
-          "title": "Solná koupel na nohy Levandule",
-          "availableTotal": 226,
-          "yesterdayOutboundUnits": 66,
-          "daysOfCoverAtYesterdayRate": 3.4,
-          "stockDelta": 99
-        },
-        {
-          "code": "30162-2",
-          "title": "Revitalizační sprchový gel Oliva a Marakuja, 470 g",
-          "availableTotal": 483,
-          "yesterdayOutboundUnits": 59,
-          "daysOfCoverAtYesterdayRate": 8.2,
-          "stockDelta": 117
-        },
-        {
-          "code": "30160-2",
-          "title": "Hydratační sprchový gel Vodní meloun a Hrozny, 470 g\t",
-          "availableTotal": 340,
-          "yesterdayOutboundUnits": 41,
-          "daysOfCoverAtYesterdayRate": 8.3,
-          "stockDelta": 65
+          "code": "85607",
+          "title": "Zjemňující balzám na rty",
+          "availableTotal": 150,
+          "yesterdayOutboundUnits": 6,
+          "daysOfCoverAtYesterdayRate": 25.0,
+          "stockDelta": 8
         },
         {
           "code": "147801",
           "title": "Tablety do myčky s aktivním kyslíkem",
-          "availableTotal": 730,
-          "yesterdayOutboundUnits": 40,
-          "daysOfCoverAtYesterdayRate": 18.2,
-          "stockDelta": 80
+          "availableTotal": 752,
+          "yesterdayOutboundUnits": 12,
+          "daysOfCoverAtYesterdayRate": 62.7,
+          "stockDelta": 18
         },
         {
-          "code": "40102",
-          "title": "Regenerační krém na ruce Aloe Vera",
-          "availableTotal": 1642,
-          "yesterdayOutboundUnits": 76,
-          "daysOfCoverAtYesterdayRate": 21.6,
-          "stockDelta": 189
+          "code": "30106",
+          "title": "Kosmetická tělová fytonáplast Zhui Feng Forte",
+          "availableTotal": 674,
+          "yesterdayOutboundUnits": 10,
+          "daysOfCoverAtYesterdayRate": 67.4,
+          "stockDelta": 21
+        },
+        {
+          "code": "61912",
+          "title": "Dámské bylinné menstruační vložky Nefritová svěžest. denní super",
+          "availableTotal": 2076,
+          "yesterdayOutboundUnits": 10,
+          "daysOfCoverAtYesterdayRate": 207.6,
+          "stockDelta": 36
+        },
+        {
+          "code": "41314",
+          "title": "Náplast na nohy",
+          "availableTotal": 1497,
+          "yesterdayOutboundUnits": 6,
+          "daysOfCoverAtYesterdayRate": 249.5,
+          "stockDelta": 10
         }
       ],
       "fastMoverWatch": [
         {
-          "code": "40101",
-          "title": "Mléčný krém na ruce",
-          "availableTotal": 94,
-          "yesterdayOutboundUnits": 63,
-          "daysOfCoverAtYesterdayRate": 1.5,
-          "stockDelta": 121
+          "code": "41328",
+          "title": "Levandulová náplast na nohy",
+          "availableTotal": 149,
+          "yesterdayOutboundUnits": 42,
+          "daysOfCoverAtYesterdayRate": 3.5,
+          "stockDelta": 86
         },
         {
-          "code": "41321",
-          "title": "Solná koupel na nohy Levandule",
-          "availableTotal": 226,
-          "yesterdayOutboundUnits": 66,
-          "daysOfCoverAtYesterdayRate": 3.4,
-          "stockDelta": 99
-        },
-        {
-          "code": "30162-2",
-          "title": "Revitalizační sprchový gel Oliva a Marakuja, 470 g",
-          "availableTotal": 483,
-          "yesterdayOutboundUnits": 59,
-          "daysOfCoverAtYesterdayRate": 8.2,
-          "stockDelta": 117
-        },
-        {
-          "code": "30160-2",
-          "title": "Hydratační sprchový gel Vodní meloun a Hrozny, 470 g\t",
-          "availableTotal": 340,
-          "yesterdayOutboundUnits": 41,
-          "daysOfCoverAtYesterdayRate": 8.3,
-          "stockDelta": 65
+          "code": "85607",
+          "title": "Zjemňující balzám na rty",
+          "availableTotal": 150,
+          "yesterdayOutboundUnits": 6,
+          "daysOfCoverAtYesterdayRate": 25.0,
+          "stockDelta": 8
         },
         {
           "code": "147801",
           "title": "Tablety do myčky s aktivním kyslíkem",
-          "availableTotal": 730,
-          "yesterdayOutboundUnits": 40,
-          "daysOfCoverAtYesterdayRate": 18.2,
-          "stockDelta": 80
+          "availableTotal": 752,
+          "yesterdayOutboundUnits": 12,
+          "daysOfCoverAtYesterdayRate": 62.7,
+          "stockDelta": 18
+        },
+        {
+          "code": "30106",
+          "title": "Kosmetická tělová fytonáplast Zhui Feng Forte",
+          "availableTotal": 674,
+          "yesterdayOutboundUnits": 10,
+          "daysOfCoverAtYesterdayRate": 67.4,
+          "stockDelta": 21
+        },
+        {
+          "code": "61912",
+          "title": "Dámské bylinné menstruační vložky Nefritová svěžest. denní super",
+          "availableTotal": 2076,
+          "yesterdayOutboundUnits": 10,
+          "daysOfCoverAtYesterdayRate": 207.6,
+          "stockDelta": 36
         }
       ],
       "lowAfterSales": [
         {
-          "code": "DP100",
-          "title": "Dárkový poukaz 100 Kč",
+          "code": "DP200",
+          "title": "Dárkový poukaz 200 Kč",
           "availableTotal": 0,
           "yesterdaySalesUnits": 2,
           "yesterdayOutboundUnits": 0
         },
         {
-          "code": "DP500",
-          "title": "Dárkový poukaz 500 Kč",
-          "availableTotal": 0,
-          "yesterdaySalesUnits": 2,
-          "yesterdayOutboundUnits": 0
-        },
-        {
-          "code": "DP1000",
-          "title": "Dárkový poukaz 1000 Kč",
+          "code": "20127",
+          "title": "Posilující maska na vlasy Hadí olej",
           "availableTotal": 0,
           "yesterdaySalesUnits": 1,
-          "yesterdayOutboundUnits": 0
-        },
-        {
-          "code": "DP2000",
-          "title": "Dárkový poukaz 2000 Kč",
-          "availableTotal": 0,
-          "yesterdaySalesUnits": 1,
-          "yesterdayOutboundUnits": 0
-        },
-        {
-          "code": "DP300",
-          "title": "Dárkový poukaz 300 Kč",
-          "availableTotal": 0,
-          "yesterdaySalesUnits": 1,
-          "yesterdayOutboundUnits": 0
-        },
-        {
-          "code": "BAL036",
-          "title": "Rituál krásy a relaxace",
-          "availableTotal": 4,
-          "yesterdaySalesUnits": 2,
-          "yesterdayOutboundUnits": 2
+          "yesterdayOutboundUnits": 1
         }
       ]
     }
   },
   "expiry": {
     "summary": {
-      "datedSkuCount": 324,
-      "czSkuCount": 320,
-      "skSkuCount": 307,
-      "datedRowCount": 695,
-      "czRowCount": 355,
-      "skRowCount": 340
+      "datedSkuCount": 280,
+      "czSkuCount": 277,
+      "skSkuCount": 271,
+      "datedRowCount": 627,
+      "czRowCount": 321,
+      "skRowCount": 306
     },
     "dataQuality": {
-      "rowsTotal": 695,
-      "rowsBeyond180d": 650,
-      "stockBeyond180d": 285841,
-      "rowsWithoutSalesContext": 86
+      "rowsTotal": 627,
+      "rowsBeyond180d": 568,
+      "stockBeyond180d": 205198,
+      "rowsWithoutSalesContext": 35
     },
     "windows": {
       "within30d": {
         "CZ": {
-          "rows": 1,
-          "stock": 94
+          "rows": 2,
+          "stock": 342
         },
         "SK": {
-          "rows": 1,
-          "stock": 13
+          "rows": 0,
+          "stock": 0
         }
       },
       "within90d": {
         "CZ": {
-          "rows": 4,
-          "stock": 1848
+          "rows": 10,
+          "stock": 7221
         },
         "SK": {
-          "rows": 4,
-          "stock": 469
+          "rows": 6,
+          "stock": 1223
         }
       },
       "within180d": {
         "CZ": {
-          "rows": 21,
-          "stock": 20715
+          "rows": 33,
+          "stock": 24796
         },
         "SK": {
-          "rows": 24,
-          "stock": 2264
+          "rows": 26,
+          "stock": 3041
         }
       },
       "beyond180d": {
         "CZ": {
-          "rows": 334,
-          "stock": 251294
+          "rows": 288,
+          "stock": 177643
         },
         "SK": {
-          "rows": 316,
-          "stock": 34547
+          "rows": 280,
+          "stock": 27555
         }
       },
       "expired": {
@@ -476,147 +440,163 @@
         "account": "CZ",
         "sku": "41328/01",
         "title": "Levandulová náplast na nohy",
-        "daysToExpiry": 21,
-        "datedStock": 94,
-        "batchCount": 3
+        "daysToExpiry": 23,
+        "datedStock": 341,
+        "batchCount": 1
       },
       {
-        "account": "SK",
-        "sku": "41328/01",
-        "title": "Levandulová náplast na nohy",
-        "daysToExpiry": 21,
-        "datedStock": 13,
-        "batchCount": 2
+        "account": "CZ",
+        "sku": "140110",
+        "title": "Kapsle na hygienické praní",
+        "daysToExpiry": 23,
+        "datedStock": 1,
+        "batchCount": 1
+      },
+      {
+        "account": "CZ",
+        "sku": "135460",
+        "title": "Instantní nápoj s čekankou a L-karnitinem",
+        "daysToExpiry": 47,
+        "datedStock": 4,
+        "batchCount": 1
+      },
+      {
+        "account": "CZ",
+        "sku": "67108",
+        "title": "Super tenké slipové vložky s bylinným komplexem Artemisia, 20 ks",
+        "daysToExpiry": 58,
+        "datedStock": 4,
+        "batchCount": 1
+      },
+      {
+        "account": "CZ",
+        "sku": "67109",
+        "title": "Super tenké menstruační vložky s bylinným komplexem Artemisia, 8 ks",
+        "daysToExpiry": 58,
+        "datedStock": 4,
+        "batchCount": 1
       },
       {
         "account": "CZ",
         "sku": "198812",
         "title": "Rozpustný čekankový nápoj s extrakty parchy saflorové a rezavce šikmého",
-        "daysToExpiry": 73,
-        "datedStock": 517,
-        "batchCount": 2
+        "daysToExpiry": 61,
+        "datedStock": 256,
+        "batchCount": 5
       },
       {
         "account": "SK",
         "sku": "198812",
         "title": "Rozpustný čekankový nápoj s extrakty parchy saflorové a rezavce šikmého",
-        "daysToExpiry": 73,
-        "datedStock": 196,
+        "daysToExpiry": 61,
+        "datedStock": 125,
         "batchCount": 1
       },
       {
         "account": "CZ",
         "sku": "195432",
         "title": "Pektinový kysel  s vlochyní a borůvkou",
-        "daysToExpiry": 76,
-        "datedStock": 1163,
-        "batchCount": 4
+        "daysToExpiry": 64,
+        "datedStock": 2672,
+        "batchCount": 7
       },
       {
         "account": "SK",
         "sku": "195432",
         "title": "Pektinový kysel  s vlochyní a borůvkou",
-        "daysToExpiry": 76,
-        "datedStock": 157,
-        "batchCount": 1
+        "daysToExpiry": 64,
+        "datedStock": 325,
+        "batchCount": 2
       },
       {
         "account": "SK",
         "sku": "80112/09",
         "title": "Ovocný balzám na rty",
-        "daysToExpiry": 84,
-        "datedStock": 103,
+        "daysToExpiry": 72,
+        "datedStock": 102,
         "batchCount": 2
-      },
-      {
-        "account": "CZ",
-        "sku": "80112/09",
-        "title": "Ovocný balzám na rty",
-        "daysToExpiry": 84,
-        "datedStock": 74,
-        "batchCount": 1
       }
     ],
     "highExposureRows": [
       {
         "account": "CZ",
-        "sku": "PROMO74",
-        "title": "Královská bylinná směs zdravá žena ",
-        "daysToExpiry": 116,
-        "datedStock": 4808,
-        "batchCount": 4
-      },
-      {
-        "account": "CZ",
         "sku": "30115-2",
         "title": "Tělový deodorant-spray „Přírodní alunit a šalvěj\"",
-        "daysToExpiry": 100,
-        "datedStock": 3733,
-        "batchCount": 8
-      },
-      {
-        "account": "CZ",
-        "sku": "10206-2",
-        "title": "Micelární voda s fytokomplexem",
-        "daysToExpiry": 110,
-        "datedStock": 2615,
-        "batchCount": 7
-      },
-      {
-        "account": "CZ",
-        "sku": "PROMO75",
-        "title": "Královská bylinná směs detoxikační",
-        "daysToExpiry": 116,
-        "datedStock": 2609,
-        "batchCount": 9
-      },
-      {
-        "account": "CZ",
-        "sku": "PROMO73",
-        "title": "Královská bylinná směs silná imunita",
-        "daysToExpiry": 116,
-        "datedStock": 1815,
+        "daysToExpiry": 88,
+        "datedStock": 3875,
         "batchCount": 12
       },
       {
         "account": "CZ",
         "sku": "195432",
         "title": "Pektinový kysel  s vlochyní a borůvkou",
-        "daysToExpiry": 76,
-        "datedStock": 1163,
+        "daysToExpiry": 64,
+        "datedStock": 2672,
+        "batchCount": 7
+      },
+      {
+        "account": "CZ",
+        "sku": "10206-2",
+        "title": "Micelární voda s fytokomplexem",
+        "daysToExpiry": 98,
+        "datedStock": 2393,
+        "batchCount": 2
+      },
+      {
+        "account": "CZ",
+        "sku": "PROMO75",
+        "title": "Královská bylinná směs detoxikační",
+        "daysToExpiry": 105,
+        "datedStock": 2219,
         "batchCount": 4
+      },
+      {
+        "account": "CZ",
+        "sku": "30117/01",
+        "title": "Kosmetická fytonáplast Jian Kang",
+        "daysToExpiry": 169,
+        "datedStock": 2151,
+        "batchCount": 15
+      },
+      {
+        "account": "CZ",
+        "sku": "PROMO74",
+        "title": "Královská bylinná směs zdravá žena ",
+        "daysToExpiry": 105,
+        "datedStock": 1838,
+        "batchCount": 3
+      },
+      {
+        "account": "CZ",
+        "sku": "PROMO73",
+        "title": "Královská bylinná směs silná imunita",
+        "daysToExpiry": 105,
+        "datedStock": 1522,
+        "batchCount": 2
+      },
+      {
+        "account": "CZ",
+        "sku": "195469",
+        "title": "Nápoj s glycinem a tryptofanem",
+        "daysToExpiry": 119,
+        "datedStock": 1167,
+        "batchCount": 3
+      },
+      {
+        "account": "CZ",
+        "sku": "191005",
+        "title": "Fytokoncentrát s hruštičkou okrouhlolistou a tryprofanem pro ženy ",
+        "daysToExpiry": 107,
+        "datedStock": 1104,
+        "batchCount": 3
       },
       {
         "account": "CZ",
         "sku": "195431",
         "title": "Pektinový kysel s rakytníkem a jablkem",
-        "daysToExpiry": 147,
-        "datedStock": 766,
-        "batchCount": 4
-      },
-      {
-        "account": "CZ",
-        "sku": "198812",
-        "title": "Rozpustný čekankový nápoj s extrakty parchy saflorové a rezavce šikmého",
-        "daysToExpiry": 73,
-        "datedStock": 517,
-        "batchCount": 2
-      },
-      {
-        "account": "CZ",
-        "sku": "65914-2",
-        "title": "Hygienický ústní sprej Jedlový esenciální olej a propolis",
-        "daysToExpiry": 109,
-        "datedStock": 498,
-        "batchCount": 2
-      },
-      {
-        "account": "SK",
-        "sku": "30115-2",
-        "title": "Tělový deodorant-spray „Přírodní alunit a šalvěj\"",
-        "daysToExpiry": 100,
-        "datedStock": 458,
-        "batchCount": 3
+        "daysToExpiry": 135,
+        "datedStock": 998,
+        "batchCount": 5
       }
     ]
   },

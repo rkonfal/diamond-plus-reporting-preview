@@ -25,6 +25,50 @@
   },
   "statsStatusCurrentMonth": [
     {
+      "date": "20261218T00:00:00+0000",
+      "status": "complete"
+    },
+    {
+      "date": "20261219T00:00:00+0000",
+      "status": "complete"
+    },
+    {
+      "date": "20261214T00:00:00+0000",
+      "status": "complete"
+    },
+    {
+      "date": "20261215T00:00:00+0000",
+      "status": "complete"
+    },
+    {
+      "date": "20261216T00:00:00+0000",
+      "status": "complete"
+    },
+    {
+      "date": "20261217T00:00:00+0000",
+      "status": "complete"
+    },
+    {
+      "date": "20261210T00:00:00+0000",
+      "status": "complete"
+    },
+    {
+      "date": "20261211T00:00:00+0000",
+      "status": "complete"
+    },
+    {
+      "date": "20261212T00:00:00+0000",
+      "status": "complete"
+    },
+    {
+      "date": "20261213T00:00:00+0000",
+      "status": "complete"
+    },
+    {
+      "date": "20261220T00:00:00+0000",
+      "status": "complete"
+    },
+    {
       "date": "20261207T00:00:00+0000",
       "status": "complete"
     },
@@ -41,6 +85,10 @@
       "status": "complete"
     },
     {
+      "date": "20261225T00:00:00+0000",
+      "status": "preparing"
+    },
+    {
       "date": "20261204T00:00:00+0000",
       "status": "complete"
     },
@@ -53,11 +101,11 @@
       "status": "complete"
     },
     {
-      "date": "20261210T00:00:00+0000",
+      "date": "20261221T00:00:00+0000",
       "status": "complete"
     },
     {
-      "date": "20261211T00:00:00+0000",
+      "date": "20261222T00:00:00+0000",
       "status": "complete"
     },
     {
@@ -65,7 +113,7 @@
       "status": "complete"
     },
     {
-      "date": "20261212T00:00:00+0000",
+      "date": "20261223T00:00:00+0000",
       "status": "complete"
     },
     {
@@ -73,24 +121,24 @@
       "status": "complete"
     },
     {
-      "date": "20261213T00:00:00+0000",
-      "status": "preparing"
+      "date": "20261224T00:00:00+0000",
+      "status": "complete"
     }
   ],
   "currentMonth": {
     "dateFrom": "2026-12-01",
-    "dateTo": "2026-12-13",
+    "dateTo": "2026-12-25",
     "total": {
       "date": "20261201T00:00:00+0000",
-      "impressions": 35772,
-      "clicks": 1127,
-      "ctr": 3.15,
-      "cpcCzk": 1.96,
-      "priceCzk": 2210.4,
-      "conversions": 484.0,
-      "conversionValueCzk": 610294.0,
-      "transactions": 472,
-      "avgPosition": 1.48
+      "impressions": 78682,
+      "clicks": 2074,
+      "ctr": 2.64,
+      "cpcCzk": 2.01,
+      "priceCzk": 4176.95,
+      "conversions": 807.0,
+      "conversionValueCzk": 950354.0,
+      "transactions": 784,
+      "avgPosition": 1.35
     },
     "daily": [
       {
@@ -239,15 +287,159 @@
       },
       {
         "date": "20261213T00:00:00+0000",
-        "impressions": 2236,
-        "clicks": 74,
-        "ctr": 3.31,
-        "cpcCzk": 2.43,
-        "priceCzk": 179.57,
-        "conversions": 42.0,
-        "conversionValueCzk": 57790.0,
+        "impressions": 2354,
+        "clicks": 77,
+        "ctr": 3.27,
+        "cpcCzk": 2.4,
+        "priceCzk": 184.67,
+        "conversions": 50.0,
+        "conversionValueCzk": 67678.0,
+        "transactions": 48,
+        "avgPosition": 1.52
+      },
+      {
+        "date": "20261214T00:00:00+0000",
+        "impressions": 3246,
+        "clicks": 116,
+        "ctr": 3.57,
+        "cpcCzk": 2.07,
+        "priceCzk": 239.55,
+        "conversions": 43.0,
+        "conversionValueCzk": 43975.0,
         "transactions": 42,
-        "avgPosition": 1.47
+        "avgPosition": 1.45
+      },
+      {
+        "date": "20261215T00:00:00+0000",
+        "impressions": 3096,
+        "clicks": 110,
+        "ctr": 3.55,
+        "cpcCzk": 2.02,
+        "priceCzk": 221.94,
+        "conversions": 60.0,
+        "conversionValueCzk": 56208.0,
+        "transactions": 58,
+        "avgPosition": 1.38
+      },
+      {
+        "date": "20261216T00:00:00+0000",
+        "impressions": 2595,
+        "clicks": 95,
+        "ctr": 3.66,
+        "cpcCzk": 1.7,
+        "priceCzk": 161.06,
+        "conversions": 45.0,
+        "conversionValueCzk": 49578.0,
+        "transactions": 44,
+        "avgPosition": 1.45
+      },
+      {
+        "date": "20261217T00:00:00+0000",
+        "impressions": 2799,
+        "clicks": 100,
+        "ctr": 3.57,
+        "cpcCzk": 2.09,
+        "priceCzk": 209.45,
+        "conversions": 40.0,
+        "conversionValueCzk": 42106.0,
+        "transactions": 39,
+        "avgPosition": 1.29
+      },
+      {
+        "date": "20261218T00:00:00+0000",
+        "impressions": 2210,
+        "clicks": 64,
+        "ctr": 2.9,
+        "cpcCzk": 2.16,
+        "priceCzk": 138.46,
+        "conversions": 27.0,
+        "conversionValueCzk": 27409.0,
+        "transactions": 26,
+        "avgPosition": 1.35
+      },
+      {
+        "date": "20261219T00:00:00+0000",
+        "impressions": 2878,
+        "clicks": 60,
+        "ctr": 2.08,
+        "cpcCzk": 2.34,
+        "priceCzk": 140.28,
+        "conversions": 21.0,
+        "conversionValueCzk": 26866.0,
+        "transactions": 20,
+        "avgPosition": 1.27
+      },
+      {
+        "date": "20261220T00:00:00+0000",
+        "impressions": 3122,
+        "clicks": 84,
+        "ctr": 2.69,
+        "cpcCzk": 1.8,
+        "priceCzk": 151.38,
+        "conversions": 48.0,
+        "conversionValueCzk": 52854.0,
+        "transactions": 46,
+        "avgPosition": 1.3
+      },
+      {
+        "date": "20261221T00:00:00+0000",
+        "impressions": 6159,
+        "clicks": 81,
+        "ctr": 1.32,
+        "cpcCzk": 2.07,
+        "priceCzk": 168.05,
+        "conversions": 12.0,
+        "conversionValueCzk": 11396.0,
+        "transactions": 12,
+        "avgPosition": 1.13
+      },
+      {
+        "date": "20261222T00:00:00+0000",
+        "impressions": 3726,
+        "clicks": 61,
+        "ctr": 1.64,
+        "cpcCzk": 2.03,
+        "priceCzk": 123.71,
+        "conversions": 4.0,
+        "conversionValueCzk": 1786.0,
+        "transactions": 4,
+        "avgPosition": 1.08
+      },
+      {
+        "date": "20261223T00:00:00+0000",
+        "impressions": 4409,
+        "clicks": 60,
+        "ctr": 1.36,
+        "cpcCzk": 2.38,
+        "priceCzk": 142.93,
+        "conversions": 7.0,
+        "conversionValueCzk": 7672.0,
+        "transactions": 7,
+        "avgPosition": 1.12
+      },
+      {
+        "date": "20261224T00:00:00+0000",
+        "impressions": 3282,
+        "clicks": 48,
+        "ctr": 1.46,
+        "cpcCzk": 2.24,
+        "priceCzk": 107.33,
+        "conversions": 6.0,
+        "conversionValueCzk": 6850.0,
+        "transactions": 6,
+        "avgPosition": 1.19
+      },
+      {
+        "date": "20261225T00:00:00+0000",
+        "impressions": 5270,
+        "clicks": 65,
+        "ctr": 1.23,
+        "cpcCzk": 2.42,
+        "priceCzk": 157.31,
+        "conversions": 2.0,
+        "conversionValueCzk": 3472.0,
+        "transactions": 2,
+        "avgPosition": 1.12
       }
     ]
   },
@@ -258,13 +450,13 @@
       "status": "active",
       "type": "fulltext",
       "date": "20261201",
-      "impressions": 1366,
-      "clicks": 821,
+      "impressions": 2671,
+      "clicks": 1550,
       "ctr": 0.0,
       "cpcCzk": 0.0,
-      "priceCzk": 976.09,
-      "conversions": 393.0,
-      "conversionValueCzk": 5015.16,
+      "priceCzk": 1979.14,
+      "conversions": 714.0,
+      "conversionValueCzk": 8471.3,
       "transactions": 0,
       "avgPosition": 0.0
     },
@@ -274,13 +466,13 @@
       "status": "active",
       "type": "zbozi",
       "date": "20261201",
-      "impressions": 2137,
-      "clicks": 48,
+      "impressions": 3491,
+      "clicks": 76,
       "ctr": 0.0,
       "cpcCzk": 0.0,
-      "priceCzk": 208.37,
-      "conversions": 3.0,
-      "conversionValueCzk": 61.34,
+      "priceCzk": 332.66,
+      "conversions": 5.0,
+      "conversionValueCzk": 85.38,
       "transactions": 0,
       "avgPosition": 0.0
     },
@@ -290,13 +482,13 @@
       "status": "active",
       "type": "fulltext",
       "date": "20261201",
-      "impressions": 60,
-      "clicks": 7,
+      "impressions": 134,
+      "clicks": 16,
       "ctr": 0.0,
       "cpcCzk": 0.0,
-      "priceCzk": 8.29,
-      "conversions": 4.0,
-      "conversionValueCzk": 30.14,
+      "priceCzk": 20.35,
+      "conversions": 10.0,
+      "conversionValueCzk": 122.3,
       "transactions": 0,
       "avgPosition": 0.0
     },
@@ -306,11 +498,11 @@
       "status": "active",
       "type": "fulltext",
       "date": "20261201",
-      "impressions": 179,
-      "clicks": 16,
+      "impressions": 279,
+      "clicks": 24,
       "ctr": 0.0,
       "cpcCzk": 0.0,
-      "priceCzk": 47.3,
+      "priceCzk": 65.77,
       "conversions": 0.0,
       "conversionValueCzk": 0.0,
       "transactions": 0,
@@ -322,13 +514,13 @@
       "status": "active",
       "type": "product",
       "date": "20261201",
-      "impressions": 29794,
-      "clicks": 161,
+      "impressions": 66837,
+      "clicks": 343,
       "ctr": 0.0,
       "cpcCzk": 0.0,
-      "priceCzk": 790.78,
-      "conversions": 42.0,
-      "conversionValueCzk": 418.4,
+      "priceCzk": 1621.72,
+      "conversions": 76.0,
+      "conversionValueCzk": 789.84,
       "transactions": 0,
       "avgPosition": 0.0
     }

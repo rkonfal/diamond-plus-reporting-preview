@@ -1,58 +1,58 @@
 {
-  "generatedAt": "2026-12-07T09:41:04",
+  "generatedAt": "2026-12-21T18:13:41",
   "period": {
-    "weeksTracked": 36,
+    "weeksTracked": 38,
     "startDate": "2026-02-16",
-    "endDate": "2026-12-06",
-    "label": "16. 2. - 22. 2. 2026 až 30. 11. - 6. 12. 2026"
+    "endDate": "2026-12-20",
+    "label": "16. 2. - 22. 2. 2026 až 14. 12. - 20. 12. 2026"
   },
   "summary": {
-    "totalConsumed": 94740,
-    "averageWeeklyConsumption": 2631.7,
-    "lastWeekConsumed": 938,
-    "lastWeekLabel": "30. 11. - 6. 12. 2026",
+    "totalConsumed": 99749,
+    "averageWeeklyConsumption": 2625.0,
+    "lastWeekConsumed": 2499,
+    "lastWeekLabel": "14. 12. - 20. 12. 2026",
     "topPackageOverall": "M",
-    "topPackageOverallConsumed": 46361,
+    "topPackageOverallConsumed": 48756,
     "topPackageLastWeek": "M",
-    "currentTrackedStock": 83890,
-    "estimatedWeeksOfCoverOverall4w": 21.7,
+    "currentTrackedStock": 79620,
+    "estimatedWeeksOfCoverOverall4w": 27.3,
     "leadTimeWeeks": 4,
     "warningThresholdWeeks": 6
   },
   "totalsByPackage": [
     {
       "packageType": "S",
-      "consumed": 2767,
+      "consumed": 2925,
       "sharePct": 2.9,
       "currentStock": 16880
     },
     {
       "packageType": "M",
-      "consumed": 46361,
+      "consumed": 48756,
       "sharePct": 48.9,
-      "currentStock": 13600
+      "currentStock": 11075
     },
     {
       "packageType": "L",
-      "consumed": 31362,
-      "sharePct": 33.1,
-      "currentStock": 23325
+      "consumed": 33094,
+      "sharePct": 33.2,
+      "currentStock": 22375
     },
     {
       "packageType": "XL",
-      "consumed": 10737,
-      "sharePct": 11.3,
-      "currentStock": 26825
+      "consumed": 11200,
+      "sharePct": 11.2,
+      "currentStock": 26350
     },
     {
       "packageType": "XXL",
-      "consumed": 3287,
+      "consumed": 3536,
       "sharePct": 3.5,
-      "currentStock": 3260
+      "currentStock": 2940
     },
     {
       "packageType": "OVERSIZE",
-      "consumed": 226,
+      "consumed": 238,
       "sharePct": 0.2,
       "currentStock": 0
     }
@@ -61,44 +61,44 @@
     {
       "packageType": "S",
       "currentStock": 16880,
-      "avgWeeklyConsumption4w": 96.2,
-      "weeksOfCover4w": 175.4,
+      "avgWeeklyConsumption4w": 89.2,
+      "weeksOfCover4w": 189.1,
       "risk": "ok",
       "leadTimeWeeks": 4,
       "warningThresholdWeeks": 6
     },
     {
       "packageType": "M",
-      "currentStock": 13600,
-      "avgWeeklyConsumption4w": 1479.0,
-      "weeksOfCover4w": 9.2,
+      "currentStock": 11075,
+      "avgWeeklyConsumption4w": 1224.5,
+      "weeksOfCover4w": 9.0,
       "risk": "ok",
       "leadTimeWeeks": 4,
       "warningThresholdWeeks": 6
     },
     {
       "packageType": "L",
-      "currentStock": 23325,
-      "avgWeeklyConsumption4w": 1436.5,
-      "weeksOfCover4w": 16.2,
+      "currentStock": 22375,
+      "avgWeeklyConsumption4w": 1063.8,
+      "weeksOfCover4w": 21.0,
       "risk": "ok",
       "leadTimeWeeks": 4,
       "warningThresholdWeeks": 6
     },
     {
       "packageType": "XL",
-      "currentStock": 26825,
-      "avgWeeklyConsumption4w": 555.0,
-      "weeksOfCover4w": 48.3,
+      "currentStock": 26350,
+      "avgWeeklyConsumption4w": 344.2,
+      "weeksOfCover4w": 76.5,
       "risk": "ok",
       "leadTimeWeeks": 4,
       "warningThresholdWeeks": 6
     },
     {
       "packageType": "XXL",
-      "currentStock": 3260,
-      "avgWeeklyConsumption4w": 268.8,
-      "weeksOfCover4w": 12.1,
+      "currentStock": 2940,
+      "avgWeeklyConsumption4w": 181.2,
+      "weeksOfCover4w": 16.2,
       "risk": "ok",
       "leadTimeWeeks": 4,
       "warningThresholdWeeks": 6
@@ -106,7 +106,7 @@
     {
       "packageType": "OVERSIZE",
       "currentStock": 0,
-      "avgWeeklyConsumption4w": 26.2,
+      "avgWeeklyConsumption4w": 13.0,
       "weeksOfCover4w": 0.0,
       "risk": "high",
       "leadTimeWeeks": 4,
@@ -2561,31 +2561,161 @@
         }
       ],
       "sourceFile": "Spotr_eba_obalove_ho_materia_lu_30.11-06.12.2026---a21c0611-975b-46bc-a585-a7913defeac4.xlsx"
+    },
+    {
+      "weekKey": "2026-12-07_2026-12-13",
+      "label": "7. 12. - 13. 12. 2026",
+      "startDate": "2026-12-07",
+      "endDate": "2026-12-13",
+      "totalConsumed": 2510,
+      "byPackage": [
+        {
+          "packageType": "S",
+          "currentStock": 16880,
+          "consumed": 101
+        },
+        {
+          "packageType": "M",
+          "currentStock": 12540,
+          "consumed": 1121
+        },
+        {
+          "packageType": "L",
+          "currentStock": 22375,
+          "consumed": 913
+        },
+        {
+          "packageType": "XL",
+          "currentStock": 26575,
+          "consumed": 245
+        },
+        {
+          "packageType": "XXL",
+          "currentStock": 3040,
+          "consumed": 125
+        },
+        {
+          "packageType": "OVERSIZE",
+          "currentStock": 0,
+          "consumed": 5
+        }
+      ],
+      "topPackage": "M",
+      "carriers": [
+        {
+          "name": "Česká pošta",
+          "shipments": 2084
+        },
+        {
+          "name": "PACKETA",
+          "shipments": 409
+        },
+        {
+          "name": "DPD",
+          "shipments": 17
+        }
+      ],
+      "customers": [
+        {
+          "name": "TIANDE_CZ",
+          "shipments": 2280
+        },
+        {
+          "name": "TIANDE_SK",
+          "shipments": 230
+        }
+      ],
+      "sourceFile": "Spotr_eba_obalove_ho_materia_lu_07-13.12.2026---42dcca6b-12e9-449a-b2ad-f8510149a2ce.xlsx"
+    },
+    {
+      "weekKey": "2026-12-14_2026-12-20",
+      "label": "14. 12. - 20. 12. 2026",
+      "startDate": "2026-12-14",
+      "endDate": "2026-12-20",
+      "totalConsumed": 2499,
+      "byPackage": [
+        {
+          "packageType": "S",
+          "currentStock": 16880,
+          "consumed": 57
+        },
+        {
+          "packageType": "M",
+          "currentStock": 11075,
+          "consumed": 1274
+        },
+        {
+          "packageType": "L",
+          "currentStock": 22375,
+          "consumed": 819
+        },
+        {
+          "packageType": "XL",
+          "currentStock": 26350,
+          "consumed": 218
+        },
+        {
+          "packageType": "XXL",
+          "currentStock": 2940,
+          "consumed": 124
+        },
+        {
+          "packageType": "OVERSIZE",
+          "currentStock": 0,
+          "consumed": 7
+        }
+      ],
+      "topPackage": "M",
+      "carriers": [
+        {
+          "name": "Česká pošta",
+          "shipments": 2081
+        },
+        {
+          "name": "PACKETA",
+          "shipments": 402
+        },
+        {
+          "name": "DPD",
+          "shipments": 16
+        }
+      ],
+      "customers": [
+        {
+          "name": "TIANDE_CZ",
+          "shipments": 2247
+        },
+        {
+          "name": "TIANDE_SK",
+          "shipments": 252
+        }
+      ],
+      "sourceFile": "Spotr_eba_obalove_ho_materia_lu_14-20.12.2026---019352ca-2be7-4a6e-b4ea-8932e6711e7b.xlsx"
     }
   ],
   "shipmentsByCarrier": [
     {
       "name": "Česká pošta",
-      "shipments": 74152,
-      "sharePct": 78.3,
+      "shipments": 78317,
+      "sharePct": 78.5,
       "topPackage": "M"
     },
     {
       "name": "PACKETA",
-      "shipments": 12160,
-      "sharePct": 12.8,
+      "shipments": 12971,
+      "sharePct": 13.0,
       "topPackage": "M"
     },
     {
       "name": "GLS",
       "shipments": 5664,
-      "sharePct": 6.0,
+      "sharePct": 5.7,
       "topPackage": "M"
     },
     {
       "name": "DPD",
-      "shipments": 2764,
-      "sharePct": 2.9,
+      "shipments": 2797,
+      "sharePct": 2.8,
       "topPackage": "M"
     },
     {
@@ -2598,13 +2728,13 @@
   "shipmentsByCustomer": [
     {
       "name": "TIANDE_CZ",
-      "shipments": 85779,
+      "shipments": 90306,
       "sharePct": 90.5,
       "topPackage": "M"
     },
     {
       "name": "TIANDE_SK",
-      "shipments": 8961,
+      "shipments": 9443,
       "sharePct": 9.5,
       "topPackage": "M"
     },
@@ -2624,6 +2754,7 @@
     "Spotr_eba_obalove_ho_materia_lu_06-12.04.2026---3661c957-b59a-40b3-9d1c-0dc79f43e3f9.xlsx",
     "Spotr_eba_obalove_ho_materia_lu_06.07-12.07.2026---63510b76-a8e5-4f86-8a73-4a0a612a15b0.xlsx",
     "Spotr_eba_obalove_ho_materia_lu_07-13.09.2026---3256c179-93ee-48ec-b525-aaf8792d0fdf.xlsx",
+    "Spotr_eba_obalove_ho_materia_lu_07-13.12.2026---42dcca6b-12e9-449a-b2ad-f8510149a2ce.xlsx",
     "Spotr_eba_obalove_ho_materia_lu_08-14.06.2026---d1283ced-106d-4d3b-bf73-ceed4320c6c6.xlsx",
     "Spotr_eba_obalove_ho_materia_lu_09.03-15.03.2026---3291ff3c-f756-4f73-ba97-99c8de9a6d52.xlsx",
     "Spotr_eba_obalove_ho_materia_lu_10.08-16.08.2026---a8ffa6d9-2f89-4ed1-a542-8961746f3ace.xlsx",
@@ -2631,6 +2762,7 @@
     "Spotr_eba_obalove_ho_materia_lu_13-19.04.2026---96c22998-653e-410c-8bd6-fc5e84626757.xlsx",
     "Spotr_eba_obalove_ho_materia_lu_13.07-19.07.2026---c3c4862d-ea9f-46f7-bf7b-85e93b155abf.xlsx",
     "Spotr_eba_obalove_ho_materia_lu_14-20.09.2026---27fdf680-fe64-4118-972b-8fbc094e23c1.xlsx",
+    "Spotr_eba_obalove_ho_materia_lu_14-20.12.2026---019352ca-2be7-4a6e-b4ea-8932e6711e7b.xlsx",
     "Spotr_eba_obalove_ho_materia_lu_15-21.06.2026---3d83bd04-8643-4e7e-905b-f085393c298f.xlsx",
     "Spotr_eba_obalove_ho_materia_lu_16-22.02.2026---5d195c51-dea7-4938-b5c3-d247c9f373fa.xlsx",
     "Spotr_eba_obalove_ho_materia_lu_16-22.11.2026---58d133f5-aaab-497e-8091-fb77d030b292.xlsx",
